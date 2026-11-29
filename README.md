@@ -22,10 +22,12 @@
 
 Распакуйте архив и откройте `game/index.html` в браузере. Чтобы продолжить, нажмите на реплику, Enter или пробел. Прогресс сохраняется автоматически.
 
-<p align="center">
-  <img src="docs/screenshots/dinner.png" width="270" alt="Илья и Вера за ужином">
-  <img src="docs/screenshots/gallery.png" width="270" alt="Портрет Елены в галерее усадьбы">
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/dinner.png" width="270" height="432" alt="Илья и Вера за ужином"></td>
+    <td align="center" valign="top"><img src="docs/screenshots/gallery.png" width="270" height="432" alt="Портрет Елены в галерее усадьбы"></td>
+  </tr>
+</table>
 
 ## Авторы
 

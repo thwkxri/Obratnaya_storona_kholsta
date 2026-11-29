@@ -1,0 +1,214 @@
+{
+  "project": "Обратная сторона холста",
+  "date": "2026-11-28",
+  "tool": "Встроенный ImageGen",
+  "original_asset_folder": "backgrounds_v1",
+  "assets": [
+    {
+      "id": "BG53",
+      "path": "game/assets/backgrounds/BG53.png",
+      "references": [
+        "Исходный BG53",
+        "BG50"
+      ],
+      "prompt": "Use case: precise-object-edit. Edit image 1 (vertical daytime overhead view of a handwritten route plan on Ilya's desk). Change only the clock in image 1. Replace its misplaced round brass clock with the same compact rectangular dark walnut digital alarm clock from the night view of the very same desk in image 2. The small subdued green display of that clock at this daytime angle can be blank from glare, with no readable time. Keep exact room illumination and geometry, existing route diagram and door arcs intact, exact plants and lamp, all other stationery and hands-free composition. Clock sits convincingly on the wood with contact shadow, normal perspective, no new writing. No people or interface."
+    },
+    {
+      "id": "BG60",
+      "path": "game/assets/backgrounds/BG60.png",
+      "references": [
+        "Исходный BG60",
+        "BG58"
+      ],
+      "prompt": "Use case: lighting-weather. Precisely relight image 1 of this same study to match image 2's cool diffuse daytime. The exterior through the rainy side window should have natural cloudy daylight, not blue dusk or sunset, with the same gray-green wall, pale patterned curtains, brass desk lamp and muted rusty couch. Light falls softly onto the same rug. Keep the exact room geometry and position of window, closed door, frames, side table, cover-free sofa, partially visible desk, and the olive green jacket at its original hook to the right of the door. Jacket remains visible above mid-frame. No furniture change, props, extra coat or people. Full original narrow portrait framing."
+    },
+    {
+      "id": "BG61",
+      "path": "game/assets/backgrounds/BG61.png",
+      "references": [
+        "Исходный BG61",
+        "BG58"
+      ],
+      "prompt": "Use case: lighting-weather. Edit only the lighting of image 1 for continuity with image 2: the same study in cloudy rainy daylight, soft blue-grey window on left, muted sage wall. Keep the olive wool jacket on the same hanger at the same hook, exact shape, buttons and existing area of pale dusty rubbing on sleeve and back. No invented white paint shapes, no second jacket, no new objects or writing. Keep framing, approved palette and original realistic hand-painted graphic novel style."
+    },
+    {
+      "id": "BG69",
+      "path": "game/assets/backgrounds/BG69.png",
+      "references": [
+        "Прежний BG69",
+        "BG74",
+        "Ранний ракурс мест у окна (BG81)"
+      ],
+      "prompt": "Use case: precise-object-edit. Edit Image 1, retaining its 9:16 composition and geometry. Preserve one wide oak doorway flush with corridor floor, original window and landscape, six walnut side chairs and food setups, table outline and size, pendant and far-right sideboard. Add one coherent matching walnut slatted-back HEAD chair at the far short end on the central table axis; show only the very top of its back above the far horizontal table edge plus any side physically visible, seat behind the wood. This is host's place. The same single broad solid oak leaf can be glimpsed just SLIM at the right jamb swung fully back against hall wall, with a small realistic right turn through corridor. Make the existing pendant light pale ivory warm, concentrated under shade on central portion of table. The overall evening color is softly gray-neutral and cool at the window, similar wall tone and walnut as daylight in Image 2. Tone down strong orange in hall, ceiling and floor, preserve recognizable sage and room atmosphere. Geometry, frames, side props, table edge and perspective intact, no extra door or people, full portrait image."
+    },
+    {
+      "id": "BG70",
+      "path": "game/assets/backgrounds/BG70.png",
+      "references": [
+        "Прежний BG70",
+        "BG74",
+        "Ранний ракурс мест у окна (BG81)"
+      ],
+      "prompt": "Use case: precise-object-edit. Preserve the tilted 9:16 view toward the right walnut sideboard, its small plan sheet, the matching existing table and chairs, windows on left, olive/sage wall, birch painting, and one broad matching doorway to hall with its trim and flush threshold. Match the same muted sage and walnut materials in daylight reference Image 2; only replace excessive amber tint with subdued neutral evening lighting, cool rain in the window and gentle ivory-warm pendant glow that reflects only in a small part of tabletop underneath. Add a real seventh matching walnut slatted-back head chair centered at the originally EMPTY far short end of the table (Image 3 shows its adjacent conversational style), with only upper back visible above tabletop and natural join to floor behind. Preserve right sideboard plan and the six original side places. Right doorway has a single solid open door tucked flush along right hall wall with tiny visible slim hinge edge; keep the passage clear and wall to left clean. No other changes, no people or text."
+    },
+    {
+      "id": "BG71",
+      "path": "game/assets/backgrounds/BG71.png",
+      "references": [
+        "Исходный BG71",
+        "BG19"
+      ],
+      "prompt": "Use case: precise-object-edit. Keep the composition of image 1, its wood table, the separate small card with original exact Cyrillic text «Картины не снимать без согласования», drawing paper size and scene lighting. Change only the architectural drawing on the larger piece of paper. Replace the fictitious dining room view on the page with a plain pencil front elevation of the actual gallery from image 2: tall plain left window, a single short brass picture light and clean wall with simple empty outlined pencil rectangles as suggested locations for paintings. The central frame footprint is the largest. Drawing should look like an ordinary quick wall elevation with weak color wash and pencil, no second light, no doors, no copied portrait or figures, no printed letters besides the unchanged card. Keep everything outside that drawing identical, narrow portrait framing for the game."
+    },
+    {
+      "id": "BG72",
+      "path": "game/assets/backgrounds/BG72.png",
+      "references": [
+        "Исходный BG72",
+        "BG81"
+      ],
+      "prompt": "Use case: precise-object-edit. Continuity repair for the same room as image 2. Work only on image 1, the close drawing of four chronology papers on the dining table. Behind the tabletop and chair, remove the incorrectly visible closed dark door behind the window curtain and high wooden wainscot. Restore an uninterrupted flat sage wall, copying the left side of image 2 exactly, from the existing patterned curtain to the right edge of visible rear wall. The only actual hall entrance is farther right outside this close camera crop; no door, recessed outline or wall panels visible. Match the soft grey overcast morning of this rainy house: slightly soften the direct highlights from the left window without changing the drawing style or wood finish. Keep the existing chair, bowl, ceramic service, four papers and their exact unlettered time marks, placement and focal point. Same perspective, original vertical image, no new objects, text or people."
+    },
+    {
+      "id": "BG74",
+      "path": "game/assets/backgrounds/BG74.png",
+      "references": [
+        "Прежний BG74",
+        "BG69"
+      ],
+      "prompt": "Use case: precise-object-edit. Add ONLY the little upper back of ONE existing-style oak slatted chair centered directly on the axis at the far short end behind this same long table, just above its far edge, with the lower seat and legs naturally tucked behind wood. Reference Image 2 is the same layout and host's end seat placement. Its small upper back should appear about the same height as the two far side chairs in this perspective. The SIX existing side chairs stay exactly in place and keep their shape. Every other pixel of image 1, room and door state, casing, wall corner, finish, focal length, windows, rug, plate/folder/phone/cups and their locations, daylight and subdued color, stays precisely as it was. No change to light or mood, no extra decoration, alternate doors, figures or writing. Full original 9:16 portrait painting."
+    },
+    {
+      "id": "BG75",
+      "path": "game/assets/backgrounds/BG75.png",
+      "references": [
+        "Прежний BG75",
+        "BG69"
+      ],
+      "prompt": "Use case: precise-object-edit. Add ONLY the little upper back of ONE existing-style oak slatted chair centered directly on the axis at the far short end behind this same long table, just above its far edge, with the lower seat and legs naturally tucked behind wood. Reference Image 2 is the same layout and host's end seat placement. Its small upper back should appear about the same height as the two far side chairs in this perspective. The SIX existing side chairs stay exactly in place and keep their shape. Every other pixel of image 1, room and door state, casing, wall corner, finish, focal length, windows, rug, plate/folder/phone/cups and their locations, daylight and subdued color, stays precisely as it was. No change to light or mood, no extra decoration, alternate doors, figures or writing. Full original 9:16 portrait painting."
+    },
+    {
+      "id": "BG76",
+      "path": "game/assets/backgrounds/BG76.png",
+      "references": [
+        "Правка BG76 с закрытой створкой",
+        "BG69"
+      ],
+      "prompt": "Use case: precise-object-edit. Add ONLY the little upper back of ONE existing-style oak slatted chair centered directly on the axis at the far short end behind this same long table, just above its far edge, with the lower seat and legs naturally tucked behind wood. Reference Image 2 is the same layout and host's end seat placement. Its small upper back should appear about the same height as the two far side chairs in this perspective. The SIX existing side chairs stay exactly in place and keep their shape. Every other pixel of image 1, room and door state, casing, wall corner, finish, focal length, windows, rug, plate/folder/phone/cups and their locations, daylight and subdued color, stays precisely as it was. No change to light or mood, no extra decoration, alternate doors, figures or writing. Full original 9:16 portrait painting."
+    },
+    {
+      "id": "BG78",
+      "path": "game/assets/backgrounds/BG78.png",
+      "references": [
+        "Прежний BG78",
+        "BG69"
+      ],
+      "prompt": "Use case: precise-object-edit. Add ONLY the little upper back of ONE existing-style oak slatted chair centered directly on the axis at the far short end behind this same long table, just above its far edge, with the lower seat and legs naturally tucked behind wood. Reference Image 2 is the same layout and host's end seat placement. Its small upper back should appear about the same height as the two far side chairs in this perspective. The SIX existing side chairs stay exactly in place and keep their shape. Every other pixel of image 1, room and door state, casing, wall corner, finish, focal length, windows, rug, plate/folder/phone/cups and their locations, daylight and subdued color, stays precisely as it was. No change to light or mood, no extra decoration, alternate doors, figures or writing. Full original 9:16 portrait painting."
+    },
+    {
+      "id": "BG79",
+      "path": "game/assets/backgrounds/BG79.png",
+      "references": [
+        "Прежний BG79",
+        "BG69"
+      ],
+      "prompt": "Use case: precise-object-edit. Add ONLY the little upper back of ONE existing-style oak slatted chair centered directly on the axis at the far short end behind this same long table, just above its far edge, with the lower seat and legs naturally tucked behind wood. Reference Image 2 is the same layout and host's end seat placement. Its small upper back should appear about the same height as the two far side chairs in this perspective. The SIX existing side chairs stay exactly in place and keep their shape. Every other pixel of image 1, room and door state, casing, wall corner, finish, focal length, windows, rug, plate/folder/phone/cups and their locations, daylight and subdued color, stays precisely as it was. No change to light or mood, no extra decoration, alternate doors, figures or writing. Full original 9:16 portrait painting."
+    },
+    {
+      "id": "BG80",
+      "path": "game/assets/backgrounds/BG80.png",
+      "references": [
+        "Прежний BG80",
+        "BG69"
+      ],
+      "prompt": "Use case: precise-object-edit. Add ONLY the little upper back of ONE existing-style oak slatted chair centered directly on the axis at the far short end behind this same long table, just above its far edge, with the lower seat and legs naturally tucked behind wood. Reference Image 2 is the same layout and host's end seat placement. Its small upper back should appear about the same height as the two far side chairs in this perspective. The SIX existing side chairs stay exactly in place and keep their shape. Every other pixel of image 1, room and door state, casing, wall corner, finish, focal length, windows, rug, plate/folder/phone/cups and their locations, daylight and subdued color, stays precisely as it was. No change to light or mood, no extra decoration, alternate doors, figures or writing. Full original 9:16 portrait painting."
+    },
+    {
+      "id": "BG81",
+      "path": "game/assets/backgrounds/BG81.png",
+      "references": [
+        "Черновик BG81 с местами у окна на основе BG74"
+      ],
+      "prompt": "Use case: precise-object-edit. Architectural correction in this full square painting. Rebuild only the geometry in the extreme right 8–12% from the ceiling to floor, including any needed small horizontal shift of the door unit. Clearly depict the junction of TWO perpendicular room walls, with a visible continuous straight vertical inside corner at x around 95% of canvas width, starting from the same inside corner where the ceiling crown molding miters and continuing exactly down to the point where the floor baseboard miters. The two miters must be vertically aligned at the very same x. The back wall is the wall with the doorway and birch painting, continuous from the window corner, all its molding runs to that exact vertical corner. The short visible right wall turns toward the camera at 90 degrees. Both the right-side crown molding and right-side baseboard extend diagonally out toward the right edge from that single vertical corner, occupying a visibly separate wall plane. The back wall sage is lit by the window; the narrow right plane of the same paint has a slightly cooler deeper diffuse value and a subtle contact shadow along the junction. No floating crease, broken crown or optical ambiguity. The broad doorway belongs entirely to the back wall to the left of that corner, with clear wall space between oak casing and corner. If necessary shift the existing entire doorway as one object a little left, keeping its width and height and the original single open oak leaf tucked in the short hallway. Keep both sides of hallway all level with the original parquet. No buffet or furniture on the exposed sliver of right wall. Preserve the table perfectly, including its two straight far edges, table corner, all three existing chair backs and centers, all unaffected floor, the window, original olive grey color, daylight, hanging cream glass shade, painting and overall framing. The result is a physically plausible painted scene, never a renovation with new furniture. Full square canvas without labels or people."
+    },
+    {
+      "id": "BG82",
+      "path": "game/assets/backgrounds/BG82.png",
+      "references": [
+        "BG81",
+        "BG90"
+      ],
+      "prompt": "Use case: precise-object-edit. Image 1 is the final painting of the dining room and its geometry must stay exactly as given, including the visible corner at the far right. Both the upper crown and lower baseboard meet at the same vertical seam, marking two different perpendicular walls. The door casing belongs to the back wall left of that corner, the narrow right wall is a subtly cooler sage tone, the parquet and table geometry and perspective remain. Retain the three chair backs, chair centers, outline, foreground tabletop edge, floor, the window and pendant with the exact same camera, scale and color of the room materials. The buffet remains outside this angle. Evening: cool gray-blue rain beyond window glass. The shade is quietly lit in low-saturation cream, small pale honey reflection on center of the walnut directly underneath. Keep the rest of the scene especially sage walls and short corridor neutral and visually at the same colors as image 1. A soft, slightly darker indirect room light. The door leaf remains swung fully into the hall in exactly the same position. Add two small cream plates and restrained little water glasses just forward of the two chair backs on the left of the table and one small plate at right short end well WITHIN tabletop, no glass or props overlapping silhouettes. Image 2 for subtle light only. No people, letters, architectural changes or excess orange, one square image."
+    },
+    {
+      "id": "BG83",
+      "path": "game/assets/backgrounds/BG83.png",
+      "references": [
+        "BG35"
+      ],
+      "prompt": "Use case: illustration-story. Square close dialogue camera in this exact library. Same daylight and wall texture, window and flower vases on the left, closed bookcase with brass oval handle behind on right, same reading desk and olive upholstered chair materials. Camera moves around to near end of existing desk, looking towards the seated reader on its far side, rotated only enough that we can see across the broader corner/edge of that desk. Keep the left curtain and right bookcase visible in the center of the frame, with a few ordinary books. A horizontal back edge of the clear walnut tabletop spans at least the middle 55% of the frame at 70–72% frame height and the rest of surface runs off the bottom. Behind it, center the upper back of this same olive upholstered reading chair, in realistic proportions and partly visible above the tabletop. The furniture resting naturally on the same floor. Subdued cool overcast day with muted warm walnut, same recognizable architectural elements and attached trim, honest 2-point perspective, no geometric distortions. No people, no hands, no letters or interface, no loose objects in the center of the tabletop; the open book and brass task lamp can be seen at left edge only. Soft realistic hand-painted graphic-novel background with moderate details."
+    },
+    {
+      "id": "BG84",
+      "path": "game/assets/backgrounds/BG84.png",
+      "references": [
+        "BG84 в промежуточной вечерней редакции",
+        "BG47"
+      ],
+      "prompt": "Use case: lighting-weather. The first image is the installed seated dialogue camera in this same guest bedroom, seen across the writing desk. Keep exact square camera and placement of its bed, closed oak door, two gold landscapes, right window, lamp, single slatted chair and clean tabletop. Preserve the straight edge of desktop within half a percent of the original height. This is during a cloudy day, so reduce tungsten, turn lamp off yet retain unmistakable cream shade, bring subtle cool diffuse window light to the right. Match the muted grey-blue wall, walnut and plaid in the room reference. Nothing moves, no new decorations, modern objects, lettering or people."
+    },
+    {
+      "id": "BG85",
+      "path": "game/assets/backgrounds/BG85.png",
+      "references": [
+        "BG68"
+      ],
+      "prompt": "Use case: illustration-story. Square close dialogue camera from the near side of the small walnut table in this exact existing study. Same recognizable warm grey-sage painted walls, matching closed oak door left of the hydrangeas, cream patterned window curtain toward left, rust-colored sofa on right, and same modest framed landscapes. Use the brown armchair with muted olive fabric from the reference as the empty seat opposite the camera, centered and partly visible behind the foreground table. Move the camera to normal seated eye-height, looking across the existing low rectangular table at that chair. The far horizontal tabletop edge crosses under the seat at approximately 77–79% of frame height, with its front walnut surface extending down out of frame. Chair, tabletop and legs make physical sense and have contact with the floor, with no duplicated armchair. Cool diffuse daytime with soft warm wood, same painterly realism and rain outside. Nothing on tabletop. No people or lettering, no uncanny lens or mirror effects, no invented architectural details. Keep important room motifs within center 60% width."
+    },
+    {
+      "id": "BG86",
+      "path": "game/assets/backgrounds/BG86.png",
+      "references": [
+        "BG81",
+        "BG76 с одной створкой"
+      ],
+      "prompt": "Use case: precise-object-edit. Image 1 is the final painting of the dining room and its geometry must stay exactly as given, including the visible corner at the far right. Both the upper crown and lower baseboard meet at the same vertical seam, marking two different perpendicular walls. The door casing belongs to the back wall left of that corner, the narrow right wall is a subtly cooler sage tone, the parquet and table geometry and perspective remain. Retain the three chair backs, chair centers, outline, foreground tabletop edge, floor, the window and pendant with the exact same camera, scale and color of the room materials. The buffet remains outside this angle. Change only the state of the one broad solid oak leaf in the exact existing frame, now shut. Four inset panels, muted natural oak (as in Image 2), ONE visible handle on the left and right-side hinges. No center seam or split, threshold at same height no sill. Keep the right wall corner, trim and crown perfectly unchanged from image 1. Daylight untouched. Put two tiny cream cups and saucers forward of the two left-side chairs, fitting the actual tabletop position. No other changes, no people or letters, one square image.",
+      "final_pass": "Use case: precise-object-edit. Slide the two existing cream teacups with their saucers a small distance TOWARD the camera on the same tabletop, straight downward by about 6 percent of the square canvas height. Their x positions stay in front of the same two chairs. Both cups with their handles and saucers must be entirely BELOW the far tabletop edge, with the top rims about y=.80–.82, a visible uninterrupted strip of walnut between the table edge and the cups. Each has a small matching contact shadow, no floating, and objects maintain the same design, sizes and angle. The position change keeps both cups completely in front of the future seated figures. Preserve exactly every other element and image geometry: the original three chairs, table outline, corner, floor, two perpendicular muted sage walls and their molding, the one closed oak door with one handle, the painting, rain window and light, existing neutral colors and framing. Single complete square game background, no people, letters or additional items."
+    },
+    {
+      "id": "BG87",
+      "path": "game/assets/backgrounds/BG87.png",
+      "references": [
+        "BG47",
+        "Исходный BG53"
+      ],
+      "prompt": "Use case: lighting-weather. Convert image 1 exactly, the established small guest bedroom, from blue evening to late cloudy daylight, using image 2 only for the natural daylight and the walnut desk details of the very same room. Keep the door, same gray-blue walls, two landscape frames, right window and matching patterned curtains, one chair at desk, bed with blue checked blanket at left, same pale shaded lamp and all fixed elements. The lamp is switched off, subtle cool cloudy light mainly from window on right, rain has eased. Make no camera, furniture, position changes or distortions. Calm low-contrast grey wood and blue textiles. No new objects, text, people or neon effects. Full original portrait framing."
+    },
+    {
+      "id": "BG88",
+      "path": "game/assets/backgrounds/BG88.png",
+      "references": [
+        "BG48",
+        "Исходный BG53"
+      ],
+      "prompt": "Use case: lighting-weather. Precisely relight the first image from evening to cloudy daylight as in the second image of the same small bedroom's same desk. Preserve exactly the olive-green book with burgundy bookmark, black notebook, folded neutral cloth, lamp position and distinctive wood details. Switch off the cream-shaded lamp, slightly cool the window light to neutral daylight, match the second image's walnut and ordinary blue-gray drape without warm orange wash. Keep scene's hand-painted graphic-novel style and original camera geometry, no added objects, text or people. Full vertical frame."
+    },
+    {
+      "id": "BG89",
+      "path": "game/assets/backgrounds/BG89.png",
+      "references": [
+        "BG74",
+        "Прежний BG81"
+      ],
+      "prompt": "Use case: illustration-story. The shot-reverse-shot of this exact illustrated manor dining room, camera moved to window side of the same table looking across its width TOWARDS the existing walnut sideboard wall. No mirrored window, the window is now behind the observer. Faithful muted sage painted walls, original light oak boundary trim, walnut sideboard with white hydrangeas in its blue-and-white vase and clock on the right long wall, matching framed landscape on that wall, that same cream unlit pendant at top (can crop top). Same size, material and position of the one rectangular walnut table. A carefully framed square medium seated-height image. The broad, continuous walnut tabletop fills foreground and extends off the bottom, so its far edge is a simple horizontal line around y=.70 of frame. Immediately behind that edge, two clearly distinct vacant matching original oak slat-back dining chairs on the sideboard side of the long table. Put their centers at 0.375 and 0.625 of image width, separate by about a shoulder width; backs rise a small amount above the edge (tops around y=.55–.60, backs ~.14 width each and normal symmetry), legs naturally hidden by table. The back wall beyond furniture remains understated realistic original painted sage. Leave the entrance outside this shot rather than add a different door onto this wall. Frame the tops and centers of both chairs in middle half, centered single pendant. Empty wood tabletop. Quiet neutral soft overcast daytime, moderate contrast. Absolutely no people, people in paintings, text or UI. Realistic soft historic painterly graphic-novel illustration identical to reference. Same right-side buffet and finish, no obvious mirrored artifacts."
+    },
+    {
+      "id": "BG90",
+      "path": "game/assets/backgrounds/BG90.png",
+      "references": [
+        "BG89"
+      ],
+      "prompt": "Use case: lighting-weather. The exact supplied square image during a quiet evening supper. Preserve all pixels' geometry including top of the table at the same y, chair backs and centers, single buffet along sage wall, hydrangeas, portrait orientation and gold picture frame. Turn on the cream pendant with natural SOFT low-saturation pale ivory light, gently darken ambient light in room and give room an ordinary cool-neutral evening shade with tiny amber reflection localized on tabletop below lamp only. Match the same sage paint, walnut shade and overall brightness; no orange flood on the wall or furnishings. Add only two modest cream dinner plates and a couple normal clear glasses at the same two places in front of the existing chairs. No people, new decor, text nor shifted woodworking. One square portrait-usable soft realistic illustration."
+    }
+  ]
+}

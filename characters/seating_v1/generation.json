@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-28",
+  "tool": "Built-in ImageGen",
+  "assets": [
+    {
+      "path": "characters/seating_v1/chair.png",
+      "references": [
+        "characters/ilya_sokolov/staging_v1/full/i04_normal.png",
+        "game/assets/backgrounds/BG78.png"
+      ],
+      "prompt": "Create a standalone TRANSPARENT PNG game prop: ONLY ONE EMPTY WOODEN CHAIR, a separate compositing underlay for the seated man in reference 1. Reference 1 defines the exact camera angle and seating geometry. Reference 2 defines the house furniture style, warm medium-dark walnut and understated muted upholstery, soft realistic hand-painted 2D illustration. Do not output the man or any part of a person. Do not output a room, floor, table or scene. Output the chair alone on true transparent alpha. Canvas portrait 1024x1536. Imagine reference 1 pasted on the very same canvas without moving or resizing him: design the chair immediately behind his back and under his buttocks. Its backrest starts around y420 behind his lower shoulder blades, upper back no higher than his shoulders. Seat is underneath his buttocks near x240..680 y950, with a seat cushion visible as a very narrow strip beside the left hip; its front edge below the hips and behind the thighs. Chair four legs continue down to y1450, matching the man's shoes' floor level. The man faces forward with knees pointing a little toward the viewer's right, so chair is viewed from slightly above and very slightly three quarters. Chair back may be seen beside the sides of the torso, but must not be as wide as the man's outstretched elbows. No arms on the chair. Clean alpha edges, no surrounding halo, no text, no checkerboard, no hands or clothing. Keep all four chair feet inside the canvas. Match the understated old manor dining chairs in reference 2. This prop will be placed BEHIND the unchanged character pixels."
+    },
+    {
+      "path": "game/assets/backgrounds/BG81.png",
+      "references": [
+        "game/assets/backgrounds/BG78.png"
+      ],
+      "prompt": "A new conversational camera angle in the EXACT same old manor dining room shown in the reference. Portrait full-bleed game background. Preserve the recognizable tall windows and curtains on the left, patterned sage walls, dark oak wall panelling, same wood doors and doorway to the hall, brass pendant and framed landscape, sideboard and hydrangeas. Soft realistic hand-painted 2D illustration, restrained muted colours, same detail and materials. Reposition camera beside the near end of the dining table so it looks diagonally into the room, NOT from the end looking straight down the table. Frame the dining table receding along the LEFT edge in the middle distance, with chairs gathered beside it behind the actor area. The entire CENTER and lower foreground must be clear floor, empty carpet from x20% to x80% and y45% to the bottom, reserved for a large seated person on their own chair to be added later. No central chair, no object crossing the empty center. Furniture stays along the edges and back wall. Natural daytime window light, lamp softly lit, damp overcast outdoors. Normal eye-level perspective suitable for a foreground seated person with their head at upper20% and chair feet at90%. No humans, silhouettes, text, overlays or borders. Render just the empty room, same grounded understated art style as reference."
+    },
+    {
+      "path": "game/assets/backgrounds/BG82.png",
+      "references": [
+        "game/assets/backgrounds/BG69.png"
+      ],
+      "prompt": "A new conversational camera angle in the EXACT same old manor dining room shown in the reference. Portrait full-bleed game background. Preserve the recognizable tall windows and curtains on the left, patterned sage walls, dark oak wall panelling, same wood doors and doorway to the hall, brass pendant and framed landscape, sideboard and hydrangeas. Soft realistic hand-painted 2D illustration, restrained muted colours, same detail and materials. Reposition camera beside the near end of the dining table so it looks diagonally into the room, NOT from the end looking straight down the table. Frame the dining table receding along the LEFT edge in the middle distance, with chairs gathered beside it behind the actor area. The entire CENTER and lower foreground must be clear floor, empty carpet from x20% to x80% and y45% to the bottom, reserved for a large seated person on their own chair to be added later. No central chair, no object crossing the empty center. Furniture stays along the edges and back wall. EVENING blue rainy window light and warm soft amber pendant light, consistent with reference. Normal eye-level perspective suitable for a foreground seated person with their head at upper20% and chair feet at90%. No humans, silhouettes, text, overlays or borders. Render just the empty room, same grounded understated art style as reference."
+    }
+  ]
+}

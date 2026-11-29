@@ -1,11 +1,14 @@
 const {chromium}=require('./test_runtime/node_modules/playwright-core');
-const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
+const fs=require('fs'),path=require('path');
 const verified=JSON.parse(fs.readFileSync(path.join(__dirname,'verification.json'),'utf8'));
 const manifest=require('./build_manifest.json');
 const general=manifest.backgrounds_planned.filter(bg=>bg.type==='Общий вид').map(bg=>bg.id);
 const optionalScripts=['/story360.js','/license-key.js','/user.js'];
+const serveGame=require('./test_runtime/serve_game.cjs');
 (async()=>{
  const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});
+ const source=fs.readFileSync(path.join(__dirname,'story.dsl.txt'),'utf8').replace(/^transitionMs = 250$/m,'transitionMs = 0');
+ const server=await serveGame(source);
  const results=[];
  try{
  for(const [name,example] of Object.entries(verified.examples)){
@@ -18,13 +21,9 @@ const optionalScripts=['/story360.js','/license-key.js','/user.js'];
   // Skip animation timing for the scripted walkthrough.
   await page.addInitScript(()=>{
     let testNow=Date.now();Date.now=()=>testNow+=350;
-    let story;
-    Object.defineProperty(window,'STORY_TEXT',{get:()=>story,set(value){
-      story=typeof value==='string'?value.replace(/^transitionMs = 250$/m,'transitionMs = 0'):value;
-    }});
   });
   const sequence=example.choices_to_final_menu;
-  await page.goto(pathToFileURL(path.resolve(__dirname,'../game/index.html')).href);
+  await page.goto(server.url);
   await page.waitForFunction(()=>window.VN_ENGINE_READY===true);
   const outcome=await page.evaluate(async ({sequence,general,checkAllFiles})=>{
     const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
@@ -34,7 +33,9 @@ const optionalScripts=['/story360.js','/license-key.js','/user.js'];
     let textVersion=0;
     new MutationObserver(()=>textVersion++).observe(textBox,{childList:true,subtree:true,characterData:true});
     if(checkAllFiles){
-      for(const file of Object.values(window.STORY.assets.backgrounds)){
+      const files=new Set(Object.values(window.STORY.assets.backgrounds)
+        .map(asset=>typeof asset==='string'?asset:asset.file));
+      for(const file of files){
         const image=new Image();
         image.src=file;
         await image.decode();
@@ -87,5 +88,5 @@ const optionalScripts=['/story360.js','/license-key.js','/user.js'];
  }
  const reportName='browser_investigation_routes_report.json';
  fs.writeFileSync(path.join(__dirname,reportName),JSON.stringify({status:'passed',runtime:'Microsoft Edge, real engine and DOM controls; animations and click cooldown accelerated',decoded_backgrounds:manifest.active_backgrounds,results},null,2));
- }finally{await browser.close();}
+ }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exit(1)});

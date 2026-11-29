@@ -6,9 +6,10 @@ DEV=ROOT/'prototype_dev'
 GAME=ROOT/'game'
 manifest=json.loads((DEV/'build_manifest.json').read_text('utf8'))
 active={bg['id'] for bg in manifest['backgrounds_planned'] if (GAME/bg['path']).is_file()}
+background_files={bg['path'] for bg in manifest['backgrounds_planned'] if bg['id'] in active}
 assert len(active)==manifest['active_backgrounds'], 'Rebuild story.js after changing the background files'
 lines=['# Реестр фоновых изображений','',
-       f'Подключено {len(active)} фонов. Статус «Резерв» отмечает планы из постановочного реестра, которые сейчас не используются в игре.','',
+       f'Подключено {len(background_files)} изображений для {len(active)} ракурсов. Статус «Резерв» отмечает планы из постановочного реестра, которые сейчас не используются в игре.','',
        'Для правки существующего фона замените PNG в игровом каталоге. Сохраните ID и имя файла, чтобы сцены подхватили новую версию.','',
        '| ID | Тип | Содержание | Путь от папки игры | Статус |','|---|---|---|---|---|']
 for bg in manifest['backgrounds_planned']:
@@ -35,6 +36,6 @@ with zipfile.ZipFile(temporary) as z:
 temporary.replace(archive)
 with archive.open('rb') as file:
     digest=hashlib.file_digest(file,'sha256').hexdigest()
-report={'archive':archive.name,'size_bytes':archive.stat().st_size,'sha256':digest,'unchanged_system_files':verified,'character_pngs':len(manifest['characters']),'scene_ready_pngs':104,'background_pngs':len(active)}
+report={'archive':archive.name,'size_bytes':archive.stat().st_size,'sha256':digest,'unchanged_system_files':verified,'character_pngs':len(manifest['characters']),'scene_ready_pngs':104,'background_pngs':len(background_files)}
 (DEV/'package_manifest.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf8')
 print(json.dumps({k:v for k,v in report.items() if k!='unchanged_system_files'}))

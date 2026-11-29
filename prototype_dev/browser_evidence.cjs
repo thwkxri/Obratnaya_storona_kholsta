@@ -2,10 +2,9 @@ const {chromium}=require('./test_runtime/node_modules/playwright-core');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
-const {pathToFileURL}=require('node:url');
+const serveGame=require('./test_runtime/serve_game.cjs');
 
 const checked=require('./verification.json');
-const url=pathToFileURL(path.resolve(__dirname,'../game/index.html')).href+'?nosave=1';
 const required=['Портрет в нише','Сверенный экземпляр альбома',
   'Объяснение ночного визита','Показание Никиты о свёртке'];
 const cases=[
@@ -20,24 +19,22 @@ const cases=[
 
 async function verifyCase(browser,test){
   const page=await browser.newPage({viewport:{width:390,height:844}});
+  let story=fs.readFileSync(path.join(__dirname,'story.dsl.txt'),'utf8')
+    .replace(/^startScene = s01$/m,'startScene = final_menu')
+    .replace(/^transitionMs = 250$/m,'transitionMs = 0')
+    .replace(/^scene final_menu$/m,'scene final_menu\nhide all\nbg BG79\nset background_slot = "BG79"\nset conversation_slot = "BG79"\nset conversation_room = "Столовая"');
+  for(const [key,seen] of Object.entries(test.facts)){
+    if(seen)story=story.replace(new RegExp('^'+key+' = false$','m'),key+' = true');
+  }
+  const server=await serveGame(story);
   const errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   try{
-    await page.addInitScript(facts=>{
+    await page.addInitScript(()=>{
       let now=Date.now();
       Date.now=()=>now+=350;
-      let story;
-      Object.defineProperty(window,'STORY_TEXT',{get:()=>story,set(value){
-        story=value;
-        if(typeof value!=='string')return;
-        story=story.replace(/^startScene = s01$/m,'startScene = final_menu')
-          .replace(/^transitionMs = 250$/m,'transitionMs = 0');
-        for(const [key,seen] of Object.entries(facts)){
-          if(seen)story=story.replace(new RegExp('^'+key+' = false$','m'),key+' = true');
-        }
-      }});
-    },test.facts);
-    await page.goto(url);
+    });
+    await page.goto(server.url);
     await page.waitForFunction(()=>window.VN_ENGINE_READY===true);
     const report=await page.evaluate(async({take,result})=>{
       const opened=new Set(),marked=new Set(),seen=new Set();
@@ -80,7 +77,7 @@ async function verifyCase(browser,test){
     assert.equal(report.marked.length,test.take.filter(title=>!(test.absent||[]).includes(title)).length);
     console.log(test.name,report.result);
     return {test:test.name,ending:report.result,selected:report.marked,unseen:test.absent||[]};
-  }finally{await page.close()}
+  }finally{await page.close();server.close()}
 }
 
 (async()=>{

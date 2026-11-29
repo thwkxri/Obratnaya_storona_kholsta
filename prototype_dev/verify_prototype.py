@@ -5,12 +5,26 @@ from itertools import product
 from build_prototype import ARGUMENTS, BG, CARDS, SUSPECTS
 from collections import Counter
 from functools import lru_cache
+from PIL import Image, ImageChops, ImageOps
+from scene_staging import (
+    DINING_FOCUS, FLOOR_MARKS, FULL_SOURCE_WIDTH, GROUND_PAD, SEATED_POSES, TABLE_VIEWS,
+    dialogue_camera, opaque_shape, seated_crop_bottom, seated_image, shoe_profiles, silhouette_floor, table_seat,
+)
 ROOT=Path(__file__).resolve().parent
 story=json.loads((ROOT/'parsed_story.json').read_text('utf8'))
 initial_vars=story['vars']
 scenes={s['id']:s['actions'] for s in story['scenes']}
 backgrounds=story['assets']['backgrounds']
 seen_backgrounds=set()
+visual_states={}
+rendered_assets={item['destination']:item for item in json.loads((ROOT/'build_manifest.json').read_text('utf8'))['characters']}
+
+@lru_cache(maxsize=None)
+def image_size(path):
+    with Image.open(path) as image:
+        return image.size
+
+
 @lru_cache(maxsize=None)
 def compile_expression(s):
     s=s.replace('&&',' and ').replace('||',' or ')
@@ -44,7 +58,55 @@ def execute(actions,v,seen=None,texts=None):
             if t=='say':
                 assert v.get('_shown_character')==a['charVar'],('speaker portrait missing',a)
                 bg=v.get('_shown_background')
-                assert bg==v['conversation_slot'] and BG[bg]['type']=='Общий вид',('wrong conversation background',a,bg)
+                visual=v['_visual']
+                image_path=story['assets']['characters'][visual['charId']]['images'][visual['emotion']]
+                image=rendered_assets[image_path]
+                group=image.get('layers')
+                if group:
+                    assert bg==image['camera'] and bg in TABLE_VIEWS,(bg,image)
+                    assert image['speaker'] in {layer['character'] for layer in group},image
+                    assert abs(visual['scale']-1/.85)<.0001 and abs(visual['focusY']-.5/.85)<.0001,visual
+                    seat=None
+                else:
+                    pose=image['pose']
+                    assert bg==dialogue_camera(pose,v['conversation_slot']) and BG[bg]['type']=='Общий вид',('wrong conversation background',a,bg,visual,v['conversation_slot'])
+                    assert (pose in SEATED_POSES)==(bg in TABLE_VIEWS),(pose,bg)
+                    seat=table_seat(pose,bg) if bg in TABLE_VIEWS else None
+                rim_ratio=None
+                foot_ratio=None
+                floor_y=None
+                offset_x=0
+                top=1-.85*visual['focusY']-.425*visual['scale']
+                if seat is not None:
+                    crop=image['seating']
+                    height=seated_crop_bottom(crop['row'],crop['slope'])-crop['top']
+                    rim_ratio=(crop['row']-crop['top'])/height
+                    rim=top+.85*visual['scale']*rim_ratio
+                    offset_x=(.5-visual['focusX'])*.85*visual['scale']*FULL_SOURCE_WIDTH/height
+                    assert abs(rim-seat.rim_y)<.0001 and abs(offset_x-seat.x)<.0001,(bg,pose,rim,offset_x,seat)
+                elif not group:
+                    source=ROOT.parent/Path(image['source'])
+                    width,height=image_size(source)
+                    mark=FLOOR_MARKS.get(bg)
+                    expected_x=mark.x/2 if mark else 0
+                    if image['grounded']:
+                        height+=GROUND_PAD
+                        foot_ratio=silhouette_floor(source)/height
+                        floor_y=mark.y
+                        expected_x=mark.x
+                        assert abs(top+.85*visual['scale']*foot_ratio-floor_y)<.0001, (bg,visual)
+                    else:
+                        assert top>=.1419 and top+.85*visual['scale']>=.9939, (bg,visual)
+                    offset_x=(.5-visual['focusX'])*.85*visual['scale']*width/height
+                    assert abs(offset_x-expected_x)<.0001,(bg,visual)
+                key=(bg,visual['charId'],visual['emotion'],visual['scale'])
+                visual_states[key]={
+                    'background':bg,'backgroundPath':BG[bg]['path'],
+                    'backgroundFocus':DINING_FOCUS.get(bg),'show':visual,'text':a['text'],
+                    'tableEdge':seat.rim_y if seat else None,'rimRatio':rim_ratio,
+                    'footY':floor_y,'footRatio':foot_ratio,
+                    'top':top,'seatX':offset_x,'group':bool(group),
+                }
             if a['text']=='Осмотр предмета.':
                 bg=v['_shown_background']
                 assert BG[bg]['type']!='Общий вид' and v['detail_shot'] and not v.get('_shown_character'),bg
@@ -52,6 +114,7 @@ def execute(actions,v,seen=None,texts=None):
         elif t=='char':
             v['_shown_character']=a.get('charId')
             if a.get('charId'):
+                v['_visual']=a
                 assert not v['detail_shot'], 'sprite overlaps a detail shot'
                 assert a['emotion'] in story['assets']['characters'][a['charId']]['images']
 
@@ -185,14 +248,52 @@ def verify():
 
     manifest=json.loads((ROOT/'build_manifest.json').read_text('utf8'))
     assert len(backgrounds)==manifest['active_backgrounds']
-    for bg,path in backgrounds.items():
+    for bg,asset in backgrounds.items():
+        path=asset['file'] if isinstance(asset,dict) else asset
         assert path==BG[bg]['path'] and (ROOT.parent/'game'/path).is_file(),bg
+        if bg in TABLE_VIEWS:
+            with Image.open(ROOT.parent/'game'/path) as image:
+                assert image.width/image.height >= 10/16, (bg,image.size)
     for item in manifest['characters']:
         dst=ROOT.parent/'game'/item['destination']
         assert hashlib.sha256(dst.read_bytes()).hexdigest()==item['sha256']
-    registered={item['destination']:item['sha256'] for item in manifest['characters']}
+        if 'layers' in item:
+            assert [rendered_assets[layer['path']]['sha256'] for layer in item['layers']]==item['layer_hashes']
+            with Image.open(dst) as group:
+                assert group.mode=='RGBA' and group.size==(item['canvas_height'],)*2
+                assert group.getchannel('A').getbbox() is not None
+            continue
+        source=ROOT.parent/Path(item['source'].replace('\\','/'))
+        assert hashlib.sha256(source.read_bytes()).hexdigest()==item['source_sha256'],source
+        with Image.open(source) as original,Image.open(dst) as rendered:
+            seating=item.get('seating')
+            if seating:
+                full_path=ROOT.parent/seating['full']
+                assert hashlib.sha256(full_path.read_bytes()).hexdigest()==seating['full_sha256']
+                alpha=seated_image(full_path,seating['top'],seating['row'],
+                                   seating['slope'],seating['mirrored']).getchannel('A')
+                assert alpha.size==rendered.size
+                assert ImageChops.difference(alpha,rendered.getchannel('A')).getbbox() is None,dst
+            else:
+                source_alpha=original.getchannel('A')
+                rendered_alpha=rendered.getchannel('A')
+                if item['grounded']:
+                    assert rendered.size==(original.width,original.height+GROUND_PAD),dst
+                    source_alpha=ImageOps.expand(source_alpha,(0,0,0,GROUND_PAD))
+                    shadow=ImageChops.subtract(rendered_alpha,source_alpha)
+                    added=shadow.getbbox()
+                    assert ImageChops.subtract(source_alpha,rendered_alpha).getbbox() is None,dst
+                    assert added and added[1] > original.height * .75,dst
+                    shape=opaque_shape(original)
+                    for profile in shoe_profiles(shape,shape.getbbox()[3]):
+                        assert any(shadow.getpixel((x,y+3))>=48 for x,y in profile),dst
+                else:
+                    assert original.size==rendered.size
+                    assert ImageChops.difference(source_alpha,rendered_alpha).getbbox() is None,dst
     approved=json.loads((ROOT.parent/'characters/scene_ready_v1/manifest.json').read_text('utf8'))
-    assert all(registered[a['path']]==a['sha256'] for a in approved['assets'])
+    for asset in approved['assets']:
+        original=ROOT.parent/'characters/scene_ready_v1'/asset['path']
+        assert hashlib.sha256(original.read_bytes()).hexdigest()==asset['sha256'],original
     report={'status':'passed','block_combinations':len(examples),'story_moments_per_route':30,
             'planned_consequential_decisions':22,'random_investigations':256,
             'endings':dict(endings),'final_verdicts_checked':sum(endings.values()),
@@ -200,6 +301,7 @@ def verify():
             'registered_backgrounds':len(backgrounds),'backgrounds_seen_on_test_routes':len(seen_backgrounds),
             'examples':examples}
     (ROOT/'verification.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf8')
+    (ROOT/'visual_states.json').write_text(json.dumps(list(visual_states.values()),ensure_ascii=False,indent=2),encoding='utf8')
     print(json.dumps({k:v for k,v in report.items() if k!='examples'},ensure_ascii=False))
 
 if __name__=='__main__':
