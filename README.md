@@ -23,13 +23,8 @@
 Распакуйте архив и откройте `game/index.html` в браузере. Чтобы продолжить, нажмите на реплику, Enter или пробел. Прогресс сохраняется автоматически.
 
 <p align="center">
-  <img src="docs/screenshots/hall.png" width="270" alt="Вера в холле усадьбы">
-  <img src="docs/screenshots/gallery.png" width="270" alt="Портрет Елены в галерее усадьбы">
-</p>
-
-<p align="center">
   <img src="docs/screenshots/dinner.png" width="270" alt="Илья и Вера за ужином">
-  <img src="docs/screenshots/dinner_other_side.png" width="270" alt="Никита и Софья за ужином, Тамара стоит рядом">
+  <img src="docs/screenshots/gallery.png" width="270" alt="Портрет Елены в галерее усадьбы">
 </p>
 
 ## Авторы
