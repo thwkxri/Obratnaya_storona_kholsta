@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/thwkxri/Obratnaya_storona_kholsta/archive/refs/heads/main.zip"><strong>Скачать игру</strong></a>
+  <a href="https://github.com/thwkxri/Obratnaya_storona_kholsta/releases/download/prototype-2026-11-30/Obratnaya_storona_kholsta.zip"><strong>Скачать игру</strong></a>
 </p>
 
 ## О чём игра
@@ -20,7 +20,7 @@
 
 ## Как играть
 
-Распакуйте архив и откройте `game/index.html` в браузере. Чтобы продолжить, нажмите на реплику, Enter или пробел. Прогресс сохраняется автоматически.
+Распакуйте архив целиком и откройте `index.html` в папке `Obratnaya_storona_kholsta`. Чтобы продолжить, нажмите на реплику, Enter или пробел. Прогресс сохраняется автоматически.
 
 <table align="center">
   <tr>
