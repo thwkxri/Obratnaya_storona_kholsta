@@ -63,7 +63,7 @@ def execute(actions,v,seen=None,texts=None):
                 image=rendered_assets[image_path]
                 group=image.get('layers')
                 if group:
-                    assert bg==image['camera'] and bg in TABLE_VIEWS,(bg,image)
+                    assert bg==image['camera'] and BG[bg]['type']=='Общий вид',(bg,image)
                     assert image['speaker'] in {layer['character'] for layer in group},image
                     assert abs(visual['scale']-1/.85)<.0001 and abs(visual['focusY']-.5/.85)<.0001,visual
                     seat=None
@@ -107,7 +107,7 @@ def execute(actions,v,seen=None,texts=None):
                     'footY':floor_y,'footRatio':foot_ratio,
                     'top':top,'seatX':offset_x,'group':bool(group),
                 }
-            if a['text']=='Осмотр предмета.':
+            if a['text'].startswith('Осмотр · '):
                 bg=v['_shown_background']
                 assert BG[bg]['type']!='Общий вид' and v['detail_shot'] and not v.get('_shown_character'),bg
             if texts is not None:texts.append(a['text'])
@@ -123,6 +123,7 @@ def walk(start, route, variables=None, rng=None, stop=()):
     visited=[]; clicks=[]; texts=[]; sid=start
     for _ in range(400):
         if sid in stop:return sid,v,visited,clicks,texts
+        v['_shown_character']=None  # gotoScene hides the character in the native engine.
         visited.append(sid)
         result=execute(scenes[sid],v,texts=texts)
         if not result:

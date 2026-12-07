@@ -1,7 +1,7 @@
 """Compile the complete v9 staging script into the teacher's unmodified DSL."""
 from pathlib import Path
 import re, json, hashlib
-from PIL import Image
+from PIL import Image, ImageChops, ImageDraw
 from functools import lru_cache
 from scene_staging import (
     CONVERSATION_VIEWS, DINING_FOCUS, DINING_HEAD_SHOTS, DINING_VIEWS, FLOOR_MARKS, FULL_SOURCE_WIDTH,
@@ -148,6 +148,10 @@ def staged_portrait(asset, bg):
         # Keep the speaking character and emotion from the approved artwork.
         asset=resolve_asset(asset['character'],'base',asset['emotion'],'waist')
     camera=dialogue_camera(asset['pose'],bg)
+    if camera in DINING_VIEWS and asset['pose'] in ('A04','V04'):
+        return register_table_portrait(asset,camera,'solo',[
+            dining_featured_seat(asset['character'],asset['emotion'],camera),
+        ])
     if asset['pose'] in SEATED_POSES and camera in GLASS_FOREGROUNDS:
         key=lit_asset(asset,lighting_for(camera),camera)
         return register_table_portrait(asset,camera,'solo',[seated_layer(key,camera,camera)])
@@ -161,14 +165,14 @@ def staged_portrait(asset, bg):
 
 DINERS = dict(zip(('Илья', 'Вера', 'Аркадий', 'Никита', 'Софья'), ('I04', 'V04', 'A04', 'N04', 'S04')))
 # Match the approved seated art to the scale of the neighboring chair.
-DINING_SPRITE_SCALE = {'Вера': .92, 'Софья': .94}
+DINING_SPRITE_SCALE = {'Софья': .94}
 DINING_CAST = {
     'BG81': ('Илья', 'Вера'), 'BG82': ('Илья', 'Вера'), 'BG86': ('Илья', 'Вера'),
     'BG91': ('Вера', 'Аркадий'), 'BG92': ('Вера', 'Аркадий'),
     'BG89': ('Тамара', 'Никита', 'Софья'), 'BG90': ('Тамара', 'Никита', 'Софья'),
 }
 PARTY_BACKGROUNDS = {
-    'dinner': {'BG69', 'BG70'}, 'breakfast': {'BG74'}, 'private': {'BG76'},
+    'dinner': {'BG69', 'BG70'}, 'breakfast': {'BG74'}, 'approach': {'BG78'}, 'private': {'BG76','BG78'},
     'public': {'BG79', 'BG80'}, 'public_after_vera': {'BG80'},
 }
 GROUP_HEIGHT = 1254
@@ -182,10 +186,47 @@ GLASS_FOREGROUNDS = {
 }
 
 
+# Rooms where both investigators can be framed together on unobstructed floor.
+# The camera retains a separate single-speaker shot at a desk or in a doorway.
+FLOOR_CONVERSATIONS = {
+    'Никита': {
+        'BG13': ('09','09A','09B','09_after','r09','r09A','r09B'),
+        'BG43': ('r16A','r16C','r22_n','r23_n','r23_secret','s24B','s24_secret','s27_nikita_night'),
+        'BG18': ('03','03A','03B','03_after'),
+    },
+    'Тамара': {
+        'BG13': ('10','10A','10B','10C','10_after','r10','r10A','r10B'),
+        'BG58': ('18','18A','18B','r18','r18A','r18B','s24C','s27_tamara_cover'),
+    },
+    'Софья': {
+        'BG19': ('11','11A','11_after','12','12A','12B','16','16A','16B','16_after'),
+        'BG21': ('11','11A','11_after','12','12A','12B','16','16A','16B','16_after'),
+        'BG35': ('20','20A','20B','s24A','s24D'),
+        'BG36': ('20A','s24A','s24D'),
+    },
+    'Вера': {
+        'BG13': ('13','13A','13B','r13','r13A','r13B','r17B'),
+        'BG24': ('17A','17_after','17_shared','r17A','s27_vera_path'),
+        'BG31': ('futureA','futureB','s27_vera_plan'),
+    },
+    'Аркадий': {'BG66': ('19','22B','s27A','s27B')},
+}
+FLOOR_CAST = {(scene,bg):name for name,rooms in FLOOR_CONVERSATIONS.items()
+              for bg,contexts in rooms.items() for scene in contexts}
+FLOOR_SCENES = {scene for scene,_ in FLOOR_CAST}
+
 def party_for_scene(context):
+    if context in FLOOR_SCENES and context not in ('17_shared','17_after'): return context
+    if context.startswith('reconstruction'): return 'night_walk'
+    if context in ('discrepancy','discrepancyA'): return 'tamara_walk'
+    if context=='discrepancyB': return 'nikita_walk'
+    if context == '01': return 'hall'
+    if context in ('29_private','E7_private','bridge'): return 'office'
     if context in ('04', '04A', '04B', '04_after'):
         return 'dinner'
-    if context in ('17', '17C'):
+    if context=='future': return 'private'
+    if context=='h16': return 'approach'
+    if context in ('17', '17B', '17_shared', '17_after', '17C', 'r17'):
         return 'private'
     if context == '14':
         return 'breakfast'
@@ -195,14 +236,31 @@ def party_for_scene(context):
     return None
 
 
+HEAD_VIEW_ASPECT = 453/350
+
+
+def dining_featured_seat(name, emotion, camera):
+    head_view = camera in DINING_HEAD_SHOTS.values()
+    if head_view:
+        pan = (.65-DINING_FOCUS[camera]) * HEAD_VIEW_ASPECT
+        if name == 'Аркадий':
+            return actor_layer(name,'A04',emotion,camera,.056+pan,.402,.685,mirrored=True)
+    seat = table_seat('V04',camera)
+    # Keep the table edge on the same row of Vera's drawing when scaling it.
+    height = .625
+    top = seat.rim_y - .564*height
+    x = -.194+pan if head_view else seat.x
+    return actor_layer(name,'V04',emotion,camera,x,top,height,seat.rim_y,mirrored=head_view)
+
+
 def group_portrait(asset, bg, party):
     speaker = asset['character']
     if speaker == 'Тамара':
         camera = 'BG90' if party == 'dinner' else 'BG89'
-    elif speaker == 'Илья' and party.startswith('public'):
+    elif speaker == 'Илья' and (party.startswith('public') or party=='approach'):
         camera = 'BG81'
     else:
-        camera = seated_camera(DINERS[speaker], bg)
+        camera = 'BG81' if bg == 'BG78' else seated_camera(DINERS[speaker], bg)
     members = [name for name in DINING_CAST[camera] if party != 'public_after_vera' or name != 'Вера']
     assert speaker in members, (speaker, bg, party)
     layers = []
@@ -210,13 +268,16 @@ def group_portrait(asset, bg, party):
         emotion = asset['emotion'] if name == speaker else 'normal'
         bottom = None
         # Tamara serves by the buffet. Ilya addresses the final gathering standing.
-        if name == 'Тамара' or (name == 'Илья' and party.startswith('public')):
+        if name == 'Тамара' or (name == 'Илья' and (party.startswith('public') or party=='approach')):
             standing = resolve_asset(name, 'base', emotion, 'full')
             key = lit_asset(standing, lighting_for(camera), camera)
-            x, top, bottom = (0., .24, .766) if name == 'Тамара' else (-.055, .16, .756)
-            gain = .765*(.84 if name == 'Тамара' else .99)/1536
+            x, top, bottom = (0., .24, .766) if name == 'Тамара' else (-.126, .245, .756)
+            gain = (.643 if name == 'Тамара' else .600)/1536
         else:
             pose = DINERS[name]
+            if name in ('Вера','Аркадий'):
+                layers.append(dining_featured_seat(name,emotion,camera))
+                continue
             seated = resolve_asset(name, pose, emotion, 'waist')
             if seated['pose'] != pose:
                 seated = resolve_asset(name, pose, 'normal', 'waist')
@@ -227,7 +288,109 @@ def group_portrait(asset, bg, party):
             continue
         layers.append({'character': name, 'path': ASSETS[key]['path'], 'x': x, 'top': top,
                        'gain': gain, 'bottom': bottom})
+        if camera == 'BG81' and name == 'Илья':
+            layers[-1]['behind_window_chair'] = True
     return register_table_portrait(asset,camera,party,layers)
+
+
+def actor_layer(name, pose, emotion, camera, x, top, height, bottom=None, mirrored=False):
+    """Scale a complete drawing once per floor or chair mark."""
+    if pose == 'A04' and camera in ('BG85','BG97'):
+        pose_key='arkady_chair'
+        source=DEV/'december_art/arkady_chair.png'
+    elif pose == 'turn_left':
+        pose_key = PEOPLE[name][0]+'_left'
+        source = DEV/'december_art'/('vera_standing.png' if name=='Вера' else PEOPLE[name][0]+'.png')
+    elif name == 'Вера' and pose == 'V04':
+        source = DEV/'december_art/vera_seated_reposed.png'
+        pose_key = 'v04_reposed'
+    elif pose in SEATED_POSES:
+        folder, row = SOURCE_BANK.get((name, pose, emotion), SOURCE_BANK[(name, pose, 'normal')])
+        source = ROOT/'characters'/folder/'staging_v1'/row['full']
+        pose_key = source.stem
+    else:
+        asset = resolve_asset(name, pose, emotion, 'full')
+        source = ROOT/asset['source_file']
+        pose_key = asset['resource_key']
+    cid = PEOPLE[name][0]
+    key = f'{cid}_{pose_key}_uncropped'
+    if key not in ASSETS:
+        ASSETS[key] = dict(character=name, pose='layer', emotion=emotion, crop='full', resource_key=key,
+                           source_file=str(source.relative_to(ROOT)), sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+                           path=f'assets/characters/{cid}/{key}.png', resolution='staging_layer')
+    reference={'BG93':'BG83','BG95':'BG01','BG96':'BG01','BG97':'BG68'}.get(camera,camera)
+    lit = lit_asset(ASSETS[key], lighting_for(reference), reference,
+                    grounded=camera in ('BG24','BG68','BG85','BG93','BG97'))
+    layer = dict(character=name,path=ASSETS[lit]['path'],x=x,top=top,gain=height/1536,bottom=bottom)
+    if mirrored:
+        layer['mirrored'] = True
+    return layer
+
+
+def room_group(asset, camera, marks, label):
+    speaker = asset['character']
+    layers = [actor_layer(name, pose, asset['emotion'] if name == speaker else 'normal',
+                          camera, *mark) for name,pose,mark in marks]
+    return register_table_portrait(asset,camera,label,layers)
+
+
+def conversation_group(asset, bg, party):
+    name = asset['character']
+    guest=FLOOR_CAST.get((party,bg))
+    if bg=='BG24' and party=='private': guest='Вера'
+    if guest and name in ('Илья',guest):
+        left_pose=asset['pose'] if name=='Илья' and asset['pose'] not in SEATED_POSES else 'I03'
+        other_pose='turn_left'
+        if bg=='BG24':
+            left_pose = 'I01'
+            marks=[('Илья',left_pose,(-.055,.389,.398)),(guest,other_pose,(.052,.407,.355))]
+        elif bg=='BG58' or bg=='BG66' or bg=='BG31':
+            marks=[('Илья',left_pose,(-.115,.285,.97)),(guest,other_pose,(.126,.30,.93))]
+        else:
+            marks=[('Илья',left_pose,(-.115,.17,.665)),(guest,other_pose,(.123,.19,.642))]
+        return room_group(asset,bg,marks,'pair_'+PEOPLE[guest][0]+'_'+left_pose.lower())
+    if party in ('night_walk','tamara_walk','nikita_walk') and bg=='BG13':
+        guest = 'Тамара' if party=='tamara_walk' else 'Никита'
+        if name in ('Илья',guest):
+            marks=[('Илья','I02',(-.126,.165,.67)),(guest,'turn_left',(.122,.19,.64))]
+            return room_group(asset,bg,marks,party)
+    if party == 'hall' and bg == 'BG01':
+        pairs = (
+            (('Вера','V01'),('Аркадий','turn_left')),
+            (('Илья','I01'),('Тамара','turn_left')),
+            (('Никита','N03'),('Софья','turn_left')),
+        )
+        pair = next(pair for pair in pairs if any(person == name for person,_ in pair))
+        camera = {'Вера':'BG95','Илья':'BG01','Никита':'BG96'}[pair[0][0]]
+        return room_group(asset,camera,[(person,pose,(x,.225,.62)) for (person,pose),x in zip(pair,(-.112,.115))],'hall')
+    if party == 'private' and bg == 'BG31':
+        return room_group(asset,'BG93',[('Илья','I04',(-.094,.399,.445)),
+                                        ('Вера','V04',(.120,.431,.398))],'library')
+    if bg=='BG68' and party and party.startswith('guest_'):
+        other=party.removeprefix('guest_')
+        marks = {
+            'Вера': (.149,.297,.384),
+            'Никита': (.132,.282,.400),
+            'Софья': (.121,.299,.397),
+            'Тамара': (.122,.200,.485),
+        }
+        guest_pose = DINERS.get(other, 'T01')
+        return room_group(asset,'BG68',[('Илья','I04',(-.117,.263,.419)),
+                                        (other,guest_pose,marks[other])],
+                          'guest_'+PEOPLE[other][0])
+    if bg == 'BG68' and name=='Аркадий' and party=='public':
+        return room_group(asset,'BG85',[('Аркадий','A04',(.017,.234,.690))],'armchair')
+    if bg == 'BG68' and party in ('office','public') and name in ('Илья','Аркадий'):
+        return room_group(asset,'BG97',[('Илья','I04',(-.117,.263,.419)),
+                                        ('Аркадий','A04',(.106,.286,.413))],'office')
+    if bg == 'BG24':
+        pose = 'I03' if name == 'Илья' else asset['pose']
+        if pose in SEATED_POSES:
+            pose = 'base'
+        return room_group(asset,'BG24',[(name,pose,(.004,.347,.467))],'threshold_'+pose.lower())
+    if bg in PARTY_BACKGROUNDS.get(party, ()):
+        return group_portrait(asset,bg,party)
+    return staged_portrait(asset,bg)
 
 
 def seated_layer(key, native_camera, camera):
@@ -260,6 +423,45 @@ def glass_foreground(filename):
         return image.convert('RGBA'), hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+# Traces of the furniture in the existing backgrounds. Pixel coordinates use
+# the indicated reference width and height, before camera focus is applied.
+FURNITURE_OCCLUSION = {
+    'BG91': (1254, 1254, (
+        ((0,947),(875,944),(892,956),(971,1033),(1054,1114),(1205,1254),(0,1254)),
+    )),
+    'BG92': (1254, 1254, (
+        ((0,947),(875,944),(892,956),(971,1033),(1054,1114),(1205,1254),(0,1254)),
+    )),
+    'BG93': (992, 1586, (
+        # The near arms include the entire upholstered sides down to the
+        # wooden frame. Stop along the cushion seam, before the free legs.
+        ((171,970),(175,963),(186,959),(206,963),(229,975),(247,984),
+         (259,995),(266,1014),(270,1044),(274,1065),(275,1085),
+         (275,1107),(274,1127),(272,1142),(254,1144),
+         (234,1132),(215,1119),(193,1105),(187,1079),(183,1050),
+         (180,1021),(175,995),(170,982)),
+        ((855,968),(850,962),(838,960),(824,963),(804,971),(783,981),
+         (765,990),(753,1003),(747,1024),(743,1046),(740,1067),
+         (739,1089),(740,1115),(744,1139),(756,1144),
+         (772,1141),(795,1128),(819,1114),(835,1103),(840,1071),
+         (843,1043),(849,1010),(856,989),(857,977)),
+    )),
+}
+
+
+@lru_cache(maxsize=None)
+def furniture_mask(camera):
+    width, height, polygons = FURNITURE_OCCLUSION[camera]
+    scale = GROUP_HEIGHT * 3 / height
+    offset = .5 - (width / height) * DINING_FOCUS.get(camera, .5)
+    matte = Image.new('L', (GROUP_HEIGHT * 3, GROUP_HEIGHT * 3))
+    draw = ImageDraw.Draw(matte)
+    for polygon in polygons:
+        draw.polygon([(round(x*scale + offset*matte.width), round(y*scale))
+                      for x,y in polygon], fill=255)
+    return ImageChops.invert(matte.resize((GROUP_HEIGHT, GROUP_HEIGHT),Image.Resampling.LANCZOS))
+
+
 def write_group_portraits(previous, copies, copied, header):
     hashes = {item['destination']: item['sha256'] for item in copies}
     for key, group in sorted(GROUP_ASSETS.items()):
@@ -267,12 +469,22 @@ def write_group_portraits(previous, copies, copied, header):
         layer_hashes = [hashes[layer['path']] for layer in group['layers']]
         entry = dict(group, layer_hashes=layer_hashes, canvas_height=GROUP_HEIGHT)
         camera = group['camera']
+        if camera in FURNITURE_OCCLUSION:
+            mask = furniture_mask(camera)
+            entry['furniture_mask_sha256'] = hashlib.sha256(mask.tobytes()).hexdigest()
         if camera in GLASS_FOREGROUNDS:
             filename, (x, y) = GLASS_FOREGROUNDS[camera]
             glass, glass_hash = glass_foreground(filename)
-            x += round((.5 - DINING_FOCUS.get(camera, .5))*GROUP_HEIGHT)
+            # The glass masks were traced in the original .35 and .68 pans.
+            if camera == 'BG92':
+                x += round((.5-.68 + (.68-DINING_FOCUS[camera])*HEAD_VIEW_ASPECT)*GROUP_HEIGHT)
+            else:
+                x += round((.5 - DINING_FOCUS.get(camera, .5))*GROUP_HEIGHT)
             glass_box = (x, y, x + glass.width, y + glass.height)
             entry['foreground_glass'] = {'sha256': glass_hash, 'box': list(glass_box)}
+        if any(layer.get('behind_window_chair') for layer in group['layers']):
+            chair_path=DEV/'foreground/BG81-chair-mask.png'
+            entry['chair_mask_sha256']=hashlib.sha256(chair_path.read_bytes()).hexdigest()
         cached = previous.get(group['destination'], {})
         if (any(cached.get(name) != value for name,value in entry.items())
                 or not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != cached.get('sha256')):
@@ -282,11 +494,20 @@ def write_group_portraits(previous, copies, copied, header):
                     gain = layer['gain'] * GROUP_HEIGHT
                     width, height = (round(dimension*gain) for dimension in image.size)
                     portrait = image.convert('RGBA').resize((width,height),Image.Resampling.LANCZOS)
+                if layer.get('mirrored'):
+                    portrait = portrait.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
                 if layer['bottom'] is not None:
                     edge = round((layer['bottom']-layer['top'])*GROUP_HEIGHT)
                     portrait = portrait.crop((0,0,width,min(height,edge)))
                 left = round((.5+layer['x'])*GROUP_HEIGHT-width/2)
                 canvas.alpha_composite(portrait,(left,round(layer['top']*GROUP_HEIGHT)))
+                if layer.get('behind_window_chair'):
+                    # Let the original wooden rails show through this figure.
+                    x = 176 + round((.5-DINING_FOCUS[camera])*GROUP_HEIGHT)
+                    with Image.open(chair_path) as mask:
+                        canvas.paste((0,0,0,0),(x,770,x+mask.width,770+mask.height),mask)
+            if 'furniture_mask_sha256' in entry:
+                canvas.putalpha(ImageChops.multiply(canvas.getchannel('A'), mask))
             if 'foreground_glass' in entry:
                 # The backdrop already contains both glasses. Bring back their
                 # reflections over the figures without changing any sprite alpha.
@@ -306,16 +527,19 @@ def write_group_portraits(previous, copies, copied, header):
         header.append(f'{cid} emotion={key} file={group["destination"]} name="{name}" color={color}')
 
 
-def staged_show(cid, asset, known_bg=None, party=None):
+DYNAMIC_SHOTS=[]
+
+def staged_show(cid, asset, known_bg=None, party=None, possible=None):
+    if not known_bg and possible is None:
+        DYNAMIC_SHOTS.append((cid,asset,party))
+        return [f'@shot {len(DYNAMIC_SHOTS)-1}']
     def portrait(bg):
-        if bg in PARTY_BACKGROUNDS.get(party, ()):
-            return group_portrait(asset,bg,party)
-        return staged_portrait(asset,bg)
+        return conversation_group(asset,bg,party)
     if known_bg:
         camera,key,position=portrait(known_bg)
         return ['if background_slot != '+quote(camera),*sets('background_slot='+quote(camera)),
                 'bg '+camera,'end',f'show {cid} {key} {position}']
-    views={bg:portrait(bg) for bg in original_view_ids()}
+    views={bg:portrait(bg) for bg in sorted(possible)}
     out=sets('portrait_camera=conversation_slot')
     cameras={}
     for bg,(camera,_,_) in views.items():
@@ -329,7 +553,7 @@ def staged_show(cid, asset, known_bg=None, party=None):
     out+=['end','end']
     groups={}
     # A solo and a group portrait can share the same camera.
-    by_slot=party is not None
+    by_slot=True
     for bg,(camera,key,position) in views.items():
         group=groups.setdefault((key,position),[])
         shot=bg if by_slot else camera
@@ -341,6 +565,56 @@ def staged_show(cid, asset, known_bg=None, party=None):
         out+=['if '+condition if i==0 else 'elif '+condition,
               f'show {cid} {key} {position}']
     return out+['end']
+
+def inherited_values(body, assignments, first):
+    """Propagate possible room IDs across choices, jumps and conditional blocks."""
+    from collections import deque
+    scenes={line[6:]:i for i,line in enumerate(body) if line.startswith('scene ')}
+    edges=[set() for _ in body]
+    blocks=[]
+    for i,line in enumerate(body):
+        if i+1<len(body) and not body[i+1].startswith('scene '):
+            edges[i].add(i+1)
+        if line.startswith('goto '):
+            edges[i]={scenes[line[5:]]}
+        elif line.startswith(('if ','choice ')) and ' -> ' in line:
+            edges[i].add(scenes[line.rsplit(' -> ',1)[1]])
+        elif line.startswith(('if ','menu ')):
+            blocks.append([i])
+        elif line.startswith(('elif ','else')):
+            edges[blocks[-1][0]].add(i+1)
+            blocks[-1].append(i)
+        elif line=='end':
+            for branch in blocks.pop():
+                edges[branch].add(i+1)
+    assert not blocks
+    reached=[set() for _ in body]
+    start=scenes['s01']
+    reached[start].add(first)
+    pending=deque([start])
+    while pending:
+        i=pending.popleft()
+        rooms={assignments[body[i]]} if body[i] in assignments else reached[i]
+        for j in edges[i]:
+            if j<len(body) and not rooms.issubset(reached[j]):
+                reached[j].update(rooms)
+                pending.append(j)
+    return reached
+
+def resolve_inherited_rooms(body):
+    changes={line:match[1] for line in body
+             if (match:=re.fullmatch(r'set conversation_slot = "(BG[0-9]+)"',line))}
+    reached=inherited_values(body,changes,'BG01')
+    result=[]
+    for i,line in enumerate(body):
+        if line.startswith('@shot '):
+            cid,asset,party=DYNAMIC_SHOTS[int(line.split()[1])]
+            rooms=reached[i] or set(original_view_ids())
+            known=next(iter(rooms)) if len(rooms)==1 else None
+            result+=staged_show(cid,asset,known,party,rooms)
+        else:
+            result.append(line)
+    return result
 
 def expr(s):
     s = s.replace('`','').replace(' или ', ' or ').replace(' и ', ' and ')
@@ -419,15 +693,20 @@ for bg,description in {
     'BG82': 'Столовая: вечерний разговор, места у окна и во главе стола',
     'BG83': 'Библиотека: разговор через читальный стол у закрытого шкафа',
     'BG84': 'Комната Ильи: дневной ракурс через письменный стол',
-    'BG85': 'Кабинет: кресло за низким столиком',
+    'BG85': 'Кабинет: Аркадий перед диваном, крупный план',
     'BG86': 'Столовая: разговор с Верой через стол, дверь в холл закрыта',
     'BG87': 'Комната Ильи: дневной общий вид от двери',
     'BG88': 'Комната Ильи: дневной крупный план альбома и блокнота на столе',
+    'BG93': 'Библиотека: два кресла рядом с читальным столом у окна и закрытой секцией',
+    'BG97': 'Кабинет: Илья и Аркадий сидят друг напротив друга',
     'BG89': 'Столовая: дневной встречный ракурс, места со стороны буфета',
     'BG90': 'Столовая: вечерний встречный ракурс, места со стороны буфета',
 }.items():
     BG[bg]={'id':bg,'type':'Предметный план' if bg=='BG88' else 'Общий вид',
             'description':description,'path':f'assets/backgrounds/{bg}.png'}
+
+for camera,description in [('BG95','проход к галерее'),('BG96','нижняя ступень лестницы')]:
+    BG[camera]=dict(id=camera,type='Общий вид',description='Холл: '+description,path=f'assets/backgrounds/{camera}.png')
 
 for source,camera in DINING_HEAD_SHOTS.items():
     time='днём' if source=='BG81' else 'вечером'
@@ -441,7 +720,7 @@ DETAIL_CAMERAS = {
 @lru_cache(maxsize=1)
 def original_view_ids():
     return tuple(b['id'] for b in BG.values() if b['type']=='Общий вид'
-                 and b['id'] not in TABLE_VIEWS and (GAME/b['path']).is_file())
+                 and b['id'] not in ('BG93','BG95','BG96','BG97') and b['id'] not in TABLE_VIEWS and (GAME/b['path']).is_file())
 
 def quote(s):
     return json.dumps(s, ensure_ascii=False)
@@ -449,6 +728,58 @@ def quote(s):
 def room_of(bg):
     description=BG[bg]['description']
     return next((room for room in ('Холл','Галерея','Библиотека','Комната Ильи','Кабинет','Столовая') if description.startswith(room)),'')
+
+def item_caption(bg):
+    return 'Осмотр · '+ITEM_TITLES[bg]+'.'
+
+ITEM_TITLES = {
+    'BG03': 'Телефон и каталог',
+    'BG06': 'Сумка Никиты',
+    'BG07': 'Ключ и телефон',
+    'BG08': 'Сундук в холле',
+    'BG09': 'Открытый сундук',
+    'BG10': 'Хозяйственный список',
+    'BG11': 'Корзина у консоли',
+    'BG12': 'Фрагменты записки',
+    'BG17': 'Угол рамы',
+    'BG20': 'Настенные крепления',
+    'BG22': 'Набросок рамы',
+    'BG23': 'Линия обзора',
+    'BG25': 'Рабочая фотография',
+    'BG26': 'Письмо мастерской',
+    'BG27': 'Упаковочные материалы',
+    'BG28': 'Бирки и ведомость',
+    'BG29': 'Бумажный макет',
+    'BG32': 'Пол у шкафа',
+    'BG33': 'Край секции',
+    'BG34': 'Переплёты и полка',
+    'BG37': 'Свёрток в нише',
+    'BG38': 'Макет у шкафа',
+    'BG39': 'Угол покрывала',
+    'BG40': 'Край покрывала',
+    'BG44': 'Ручка секции',
+    'BG45': 'Открытая ниша',
+    'BG48': 'Альбом на столе',
+    'BG50': 'Часы и блокнот',
+    'BG51': 'Телефон',
+    'BG52': 'Переписка',
+    'BG53': 'Схема ночного пути',
+    'BG54': 'Форзац альбома',
+    'BG55': 'Закладка и запись',
+    'BG56': 'Страница наблюдений',
+    'BG59': 'Лоскут на столе',
+    'BG61': 'Пиджак',
+    'BG62': 'Фотография кабинета',
+    'BG63': 'Книжный каталог',
+    'BG64': 'Форзац каталога',
+    'BG65': 'Лист показания',
+    'BG67': 'Пакет записей',
+    'BG71': 'Лист развески',
+    'BG72': 'Хронология Ильи',
+    'BG73': 'Фотография Софьи',
+    'BG77': 'Предложение Веры',
+    'BG88': 'Альбом и блокнот',
+}
 
 def conversation_after_item(bg):
     room=room_of(bg)
@@ -508,10 +839,20 @@ def compile_body(text, context):
                     # A real item image waits for an ordinary reading click.
                     # No empty placeholder or extra black-screen pause while
                     # the author has not supplied this image yet.
-                    out.append(quote('Осмотр предмета.'))
+                    out.append(quote(item_caption(bg)))
                     COUNTS['item_view_steps']+=1
             COUNTS['background_cues']+=1
         elif p.startswith('Текст:'):
+            if context=='h16' and 'Я убираю со стула' in p:
+                out+=staged_show('ilya',resolve_asset('Илья','I04','normal','waist'),'BG78','private')
+            if context=='29' and p.startswith('Текст: Я сажусь'):
+                out+=staged_show('ilya',resolve_asset('Илья','I04','normal','waist'),'BG74','breakfast')
+                out.append(quote('Я сажусь на своё место у окна. Никита отодвигает чашку.'))
+                out+=staged_show('ilya',resolve_asset('Илья','I03','normal','full'),'BG79','public')
+                p='Текст: Я встаю, оставляя блокнот раскрытым перед своим стулом, и поворачиваюсь к остальным.'
+            if current_bg and party in ('private','hall','approach') and out and out[-1]=='bg '+current_bg:
+                first = 'Вера' if party in ('private','approach') else 'Аркадий'
+                out+=staged_show(PEOPLE[first][0],resolve_asset(first,'base','normal','full'),current_bg,party)
             out.append(quote(p[6:].strip())); COUNTS['narration']+=1
         elif p.startswith('**') and ':**' in p:
             head,speech=p[2:].split(':**',1)
@@ -641,6 +982,49 @@ CARDS = (
     ('niche_access','niche_access','Устройство секции','Я осмотрел ручку. Открыть секцию можно со стороны стола или ближних полок.'),
     ('cloth_scrap','cloth_scrap','Лоскут из корзины','Тамара показала лоскут, который убрала у галереи. Я не установил его происхождение.'),
 )
+BOOK_IDS = {key:f'BG{101+i}' for i,(key,*_) in enumerate(CARDS)}
+for key,bg,title in [('index','BG100','Разделы блокнота')]+[(key,BOOK_IDS[key],title) for key,_,title,_ in CARDS]:
+    BG[bg]=dict(id=bg,type='Страница блокнота',description=title,path=f'assets/backgrounds/{bg}.png')
+
+BOOK_MARKED = {key:f'BG{151+i}' for i,(key,*_) in enumerate(CARDS)}
+for key,bg in BOOK_MARKED.items():
+    BG[bg]=dict(BG[BOOK_IDS[key]], id=bg, path=f'assets/backgrounds/{bg}.png',description=BG[BOOK_IDS[key]]['description']+' · отмечено')
+
+def open_page(bg):
+    return ['if book_open == false',*sets('book_room=background_slot;book_open=true'),'end',
+            '@book_hide',*sets('background_slot='+quote(bg)), 'bg '+bg]
+
+def journal_camera(body):
+    # Save the exact projected pose before an entry to the notebook.
+    poses = {line:hashlib.sha256(line.encode()).hexdigest()[:16] for line in body if line.startswith('show ')}
+    restore = ['if book_open',*sets('book_open=false;background_slot=book_room')]
+    for bg in BG:
+        if (GAME/BG[bg]['path']).is_file() and BG[bg]['type']=='Общий вид':
+            restore += ['if book_room == '+quote(bg),'bg '+bg,'end']
+    restore+=['end']
+    result=[]
+    targets={'s14_menu','s21_menu','s26_after','s27_menu','final_menu','submit_argument'}
+    previous=inherited_values(body,dict(poses, **{'hide all':''}),'')
+    commands={token:line for line,token in poses.items()}
+    for i,line in enumerate(body):
+        if line.startswith('show '):
+            result+=sets('last_pose='+quote(poses[line]))
+        if line=='hide all':
+            result+=sets('last_pose=""')
+        result.append('hide all' if line=='@book_hide' else line)
+        if not line.startswith('scene '): continue
+        name=line[6:]
+        if name in targets:
+            result+=restore
+        elif not name.startswith(('s','h','E','r','accuse_','original_','future','discrepancy','reconstruction','private_bridge')):
+            continue
+        elif name.startswith(('review_','submit_')): continue
+        first=next((x for x in body[i+1:] if x and not x.startswith('//')), '')
+        if first.startswith(('hide all','goto ','scene ')): continue
+        for token in sorted(previous[i]-{''}):
+            result+=['if last_pose == '+quote(token),commands[token],'end']
+    return result
+
 ARGUMENTS = (
     {'found','claim','book_checked','bundle'},
     {'found','claim','book_checked','handover','cover_match'},
@@ -655,11 +1039,11 @@ def evidence_scenes():
     assert sorted(keys)==sorted(k for group in groups for k in group)
     labels=['Предметы и следы','Показания и документы','Ночь и маршруты']
     card_data={k:(guard,title,detail) for k,guard,title,detail in CARDS}
-    out=['scene journal_0', 'hide all',
+    out=['scene journal_0', *open_page('BG100'),
          'if journal_presenting -> evidence_home',
          quote('Блокнот Ильи. Здесь только записи этого прохождения.'),
          *choices([(label,f'journal_open_{i}') for i,label in enumerate(labels)]+[('Закрыть блокнот','journal_exit')]),
-         'scene evidence_home','hide all',
+         'scene evidence_home',*open_page('BG100'),
          quote('Выберите одну доказательную цепочку. Отметки можно менять до подтверждения.'),
          *choices([(label,f'journal_open_{i}') for i,label in enumerate(labels)]+[
              ('Проверить отмеченные записи','review_argument'),('Сменить подозреваемого','final_menu')]),
@@ -678,14 +1062,14 @@ def evidence_scenes():
             back=f'back_{key}'
             forward=f'next_{key}'
             out += [f'scene {card}',f'if {expr(guard)} == false',f'if journal_back -> {prev}',f'goto {nxt}','end',
-                    quote(f'{title}. {detail}'),
+                    f'if journal_presenting && take_{key}',*open_page(BOOK_MARKED[key]),'else',*open_page(BOOK_IDS[key]),'end',quote(f'{title}. {detail}'),
                     'if journal_presenting',
                     f'if take_{key}',
                     *choices([('Снять отметку',f'unpick_{key}'),('Следующая запись',forward),('Предыдущая запись',back),('К разделам','journal_0')],title+' · отмечено'),
                     'else',
                     *choices([('Отметить для предъявления',f'pick_{key}'),('Следующая запись',forward),('Предыдущая запись',back),('К разделам','journal_0')],title),
                     'end','else',
-                    *choices([('Следующая запись',forward),('Предыдущая запись',back),('К разделам','journal_0')],title),'end',
+                    *choices([('Следующая запись',forward),('Предыдущая запись',back),('К разделам','journal_0'),('Закрыть блокнот','journal_exit')],title),'end',
                     f'scene {forward}',*sets('journal_back=false'),f'goto {nxt}',
                     f'scene {back}',*sets('journal_back=true'),f'goto {prev}',
                     f'scene pick_{key}',f'if {expr(guard)} == false -> {card}',*sets(f'take_{key}=true'),f'goto {card}',
@@ -717,7 +1101,7 @@ def evidence_scenes():
     return out
 
 def route_scenes(chunks, hidden):
-    source=(SRC/'10_investigation_routes.md').read_text('utf8')
+    source='\n'.join((SRC/file).read_text('utf8') for file in ('10_investigation_routes.md','11_followups.md'))
     authored={}
     for m in re.finditer(r'^## (\w+)\n(.*?)(?=^## |\Z)',source,re.M|re.S):
         parts=re.split(r'^### ([AB])\. «(.*?)»\s*\n',m[2],flags=re.M)
@@ -767,8 +1151,11 @@ def route_scenes(chunks, hidden):
     out+=choices([('Уточнить рассказ Тамары о покрывале','r18A'),(authored['r18'][1]['B'][0],'r18B')])
     add('r18A',chunks['18A'],'s19',original='18A')
     local('r18','B','s19')
-    start('r19')
-    out+=['goto s20']
+    out+=['scene r19','goto reconstruction']
+    authored_choices('reconstruction','r19_notes',{'A':'tested_view=true','B':'tested_sound=true'})
+    out+=['scene r19_notes',*compile_body(authored['r19'][0],'r19_notes'),'if tested_view',
+          quote('Никита сам заштриховывает ступеньку. Я сохраняю ширину полосы, когда переношу её на чистый лист.'),
+          'else',quote('Я прошу Никиту повторить паузу у двери. В схеме остаются две отдельные строки для звука и движения.'),'end','goto s20']
 
     out+=['scene s23_objects',*compile_body(authored['s23'][0],'s23_objects')]
     out+=choices([('Сверить покрывало с фотографией кабинета','s23_patch'),
@@ -780,10 +1167,17 @@ def route_scenes(chunks, hidden):
     out+=conditional_choices([(label,'r22'+letter) for letter,(label,_) in authored['r22'][1].items()],
                              [('bundle_recorded=false','Записать наблюдение Никиты','r22_n'),
                               ('handover_recorded=false','Записать рассказ Тамары о передаче','r22_t')])
-    local('r22','A','s23')
-    local('r22','B','s23')
-    add('r22_n',chunks['23A'],'s23',original='23A')
-    add('r22_t',chunks['23B'],'s23',original='23B')
+    local('r22','A','discrepancy')
+    local('r22','B','discrepancy')
+    add('r22_n',chunks['23A'],'discrepancy',original='23A')
+    add('r22_t',chunks['23B'],'discrepancy',original='23B')
+    authored_choices('discrepancy','discrepancy_readback',{'A':'read_tamara=true','B':'read_nikita=true'})
+    out+=['scene discrepancy_readback','if read_tamara',
+          quote('Тамара просит зачитать строку с самого начала. Я читаю ей только её слова. Она кивает и возвращается к подносу.'),
+          'else',quote('Никита перечитывает свой исправленный глагол и сам отдаёт мне блокнот.'),'end','goto s23']
+    authored_choices('future','future_return',{'A':'light_note=true','B':'vera_confidence=true'})
+    out+=['scene future_return','if light_note',quote('Я оставляю Софье датированный лист у лампы. Раму мы не трогали.'),
+          'else',quote('У двери Вера просит позволить ей первой заговорить о будущем портрета. Я пропускаю её вперёд.'),'end','goto original_s28']
     start('r23')
     out+=conditional_choices([('Уточнить, какой участок холла был виден','r23_view'),
                               ('Сверить порядок дел со слов Тамары','r23_order')],
@@ -865,6 +1259,8 @@ def build():
             continue
         scene_labels['s'+num]=text.splitlines()[0][3:]
         body += ['','scene s'+num, '// '+scene_labels['s'+num]]
+        if num=='28':
+            body+=['if found && (route_stories || route_night || route_witnesses) -> future','goto original_s28','scene original_s28']
         if num in ('09','10','11','12','13'):
             body+=['if route_stories -> r'+num]
         if num in ('16','17','18','19'):
@@ -959,6 +1355,8 @@ def build():
                 target={'15C':'s16','17C':'s18'}.get(key,'s'+num+'_after')
                 body+=['','scene s'+key]+compile_body(chunk,key)+effects(key)+['goto '+target]
             body+=['','scene s'+num+'_after']
+            if num=='08':
+                body+=compile_body('КАДР BG24.', '08_exit')
             if num=='17':
                 shared=text.split(shared17,1)[1].split('[ОБЩАЯ',1)[0]
                 body+=compile_body(shared,num+'_shared')+conditional('vera_help','claim=true')
@@ -980,11 +1378,16 @@ def build():
     for (_,speech),action in zip(items,actions):
         body+=['','scene accuse_'+action]
         if action in SUSPECTS:
-            body+=['if private_accusation',*compile_body('КАДР BG68.\n\nТекст: Сначала мы разговариваем в кабинете.', '29_private_other'),
-                   'else',*compile_body('КАДР BG80.','29_public_other'),'end']
-        body+=compile_body(speech,'29_'+action)
+            body+=['if private_accusation',*compile_body('КАДР BG68.','29_private_other')]
+            other=SUSPECTS[action]
+            body+=staged_show(action,resolve_asset(other,'base','normal','full'),'BG68','guest_'+other)
+            body+=[quote('Сначала мы разговариваем в кабинете.'),*staged_show('ilya',resolve_asset('Илья','I03','normal','waist'),'BG68','guest_'+other),'ilya: '+quote(speech.split(':**',1)[1].strip()),
+                   'else',*compile_body('КАДР BG80.','29_public_other'),*compile_body(speech,'29_'+action),'end']
+        else:
+            body+=compile_body(speech,'29_'+action)
         if action=='private':
             body+=compile_body('КАДР BG68.','29_private')
+            body+=staged_show('arkady',resolve_asset('Аркадий','A04','normal','waist'),'BG68','office')
         if action!='refuse':
             for key,guard,title,detail in CARDS:
                 body+=['if '+expr(f'take_{key} and {guard}'),quote(f'Илья предъявляет запись «{title}». {detail}'),'end']
@@ -1029,6 +1432,7 @@ def build():
         else: body+=['','scene '+sid]
         body+=compile_body(text,sid)
     # Endings terminate normally; the engine's own restart button resets all flags.
+    body=journal_camera(resolve_inherited_rooms(body))
     flags=set(FLAGS)|{'tact','private_accusation','background_slot'}
     header=['[meta]','title = "Обратная сторона холста"','projectId = propavshaya_kartina_v1','startScene = s01','lang = ru','mode = release','window = vertical','autosave = true','transition = fade','transitionMs = 250','aboutEnabled = true','aboutTitle = "Обратная сторона холста"','aboutText = "Мария Прохоренко и Дмитрий Сухобаевский.[br]Камерный детектив, 12+.[br]Прототип с тремя развилками и блокнотом Ильи."','','[bg]']
     for bg in BG.values():
@@ -1069,7 +1473,7 @@ def build():
         header.append(f'{cid} emotion={key} file={rel} name="{name}" color={color}')
     write_group_portraits(previous_copies,copies,copied,header)
     (GAME/'assets/backgrounds').mkdir(parents=True,exist_ok=True)
-    header+=['','[var]']+[v+' = '+('0' if v=='tact' else '""' if v in ('background_slot','conversation_slot','conversation_room','suspect','journal_return','argument_summary') else 'false') for v in sorted(flags)]+['','[scene]']
+    header+=['','[var]']+[v+' = '+('0' if v=='tact' else '""' if v in ('resume_to','last_pose','book_room','background_slot','conversation_slot','conversation_room','suspect','journal_return','argument_summary') else 'false') for v in sorted(flags)]+['','[scene]']
     dsl='\n'.join('# '+line[3:] if line.startswith('// ') else line for line in header+body)+'\n'
     escaped=dsl.replace('\\','\\\\').replace('`','\\`').replace('${','\\${')
     (GAME/'story.js').write_text('window.STORY_TEXT = `\n'+escaped+'`;\n',encoding='utf8',newline='\n')

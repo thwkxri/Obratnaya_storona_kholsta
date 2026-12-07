@@ -10,7 +10,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
 CONVERSATION_VIEWS = {'BG02': 'BG01'}
 NIGHT_VIEWS = {'BG04', 'BG05', 'BG42', 'BG49'}
 EVENING_VIEWS = {'BG01', 'BG02', 'BG15', 'BG16', 'BG18', 'BG47', 'BG57', 'BG69', 'BG70', 'BG82', 'BG90', 'BG92'}
-COOL_DAY_VIEWS = {'BG13', 'BG14', 'BG19', 'BG21', 'BG24', 'BG30', 'BG84', 'BG87'}
+COOL_DAY_VIEWS = {'BG13', 'BG14', 'BG19', 'BG21', 'BG30', 'BG84', 'BG87'}
 # Coordinates are in stage heights. Mark a clear patch of floor in each
 # camera and set the projected height of the original 1536-pixel sprite.
 class FloorMark(NamedTuple):
@@ -52,10 +52,12 @@ ROOM_LIGHT = {
     'hl': ((1.115, 1.057, .989), (.851, .925, 1.028)),
     'cd': ((1.023, 1.025, 1.035), (.961, .968, .980)),
     'ce': ((1.055, 1.025, .983), (.974, .994, 1.027)),
+    'door': ((.91, .986, 1.105), (1.097, 1.021, .906)),
 }
 ROOM_LIGHT_KEYS = {
     **dict.fromkeys(('BG01', 'BG02', 'BG05', 'BG14'), 'hl'),
-    **dict.fromkeys(('BG15', 'BG16', 'BG24', 'BG57', 'BG66', 'BG69', 'BG70', 'BG82', 'BG92'), 'el'),
+    **dict.fromkeys(('BG15', 'BG16', 'BG57', 'BG66', 'BG69', 'BG70', 'BG82', 'BG92'), 'el'),
+    'BG24': 'door',
     **dict.fromkeys(('BG18', 'BG47'), 'er'),
     **dict.fromkeys(('BG04', 'BG42'), 'nl'),
     'BG49': 'nr',
@@ -83,7 +85,7 @@ SINGLE_CHAIR_POSES = {'BG83': 'I04', 'BG84': 'I04', 'BG85': 'A04'}
 DINING_COUNTERSHOTS = {'BG81': 'BG89', 'BG82': 'BG90'}
 DINING_HEAD_SHOTS = {'BG81': 'BG91', 'BG82': 'BG92'}
 DINING_VIEWS = {'BG81', 'BG82', 'BG86', 'BG89', 'BG90', 'BG91', 'BG92'}
-DINING_FOCUS = {'BG81': .35, 'BG82': .35, 'BG86': .35, 'BG91': .68, 'BG92': .68}
+DINING_FOCUS = {'BG81': .35, 'BG82': .35, 'BG86': .35, 'BG91': .625, 'BG92': .625}
 DINING_EVENING = {'BG69', 'BG70', 'BG82', 'BG90', 'BG92'}
 DINING_DAY = (DINING_VIEWS | {'BG74', 'BG75', 'BG76', 'BG78', 'BG79', 'BG80'}) - DINING_EVENING
 TABLE_VIEWS = DINING_VIEWS | TABLE_EDGE.keys()
@@ -118,6 +120,8 @@ SATURATION = {'Илья': .82, 'Аркадий': .90, 'Вера': .81, 'Ники
 
 
 def lighting_for(bg):
+    if bg == 'BG24':
+        return 'threshold'
     if bg in DINING_EVENING:
         return 'dining_evening'
     if bg in DINING_DAY:
@@ -298,6 +302,31 @@ def lower_fill(size):
     return column.resize((width, height))
 
 
+def vera_seated_palette(image):
+    """Match the new V04 angle to the approved chestnut hair and burgundy."""
+    red, green, blue = image.convert('RGB').split()
+    # Hair and skin have a warm red-green separation. Keep their ramps
+    # continuous where highlights run from the hairline into the forehead.
+    warmth = ImageChops.subtract(green, blue).point(lambda value: min(255, value*28))
+    shadow = red.point(lambda value: max(0, min(255, (145-value)*5)))
+    hair = ImageChops.multiply(warmth, shadow)
+    brow = Image.new('L', image.size)
+    ImageDraw.Draw(brow).rectangle((0, 0, image.width, 294), fill=255)
+    hair = ImageChops.multiply(hair, brow.filter(ImageFilter.GaussianBlur(12)))
+    skin = ImageChops.multiply(warmth, red.point(lambda value: max(0, min(255, (value-115)*8))))
+    burgundy = ImageChops.subtract(blue, green).point(lambda value: min(255, value*60))
+    burgundy = ImageChops.multiply(burgundy, ImageChops.subtract(red, green).point(
+        lambda value: max(0, min(255, (value-18)*12))))
+
+    def adjusted(channel, mask, change):
+        return Image.composite(channel.point(lambda value: max(0, min(255, value+change))), channel, mask)
+
+    red = adjusted(adjusted(red, hair, 8), skin, 2)
+    green = adjusted(adjusted(adjusted(green, hair, 5), skin, -1), burgundy, 1)
+    blue = adjusted(adjusted(adjusted(blue, hair, 2), skin, -4), burgundy, -4)
+    return Image.merge('RGB', (red, green, blue))
+
+
 def grade_character(source, destination, character, lighting, seating=None, grounded=False, room_light=None):
     """Grade the original cutout and crop seated portraits at the table edge."""
     keep_nikita = character == 'Никита' and lighting in {'day', 'cool_day', 'evening'}
@@ -309,7 +338,10 @@ def grade_character(source, destination, character, lighting, seating=None, grou
     else:
         with Image.open(source) as original:
             image = original.convert('RGBA')
-    rgb = ImageEnhance.Color(image.convert('RGB')).enhance(SATURATION[character])
+    revised_vera = source.name == 'vera.png' and source.parent.name == 'december_art'
+    rgb = vera_seated_palette(image) if revised_vera else image.convert('RGB')
+    saturation = SATURATION[character] * (.89 if lighting == 'threshold' else 1.)
+    rgb = ImageEnhance.Color(rgb).enhance(saturation)
     # A fixed pivot keeps the operation independent of the pose's silhouette.
     exposure, contrast, tint = {
             'day': (.93, .935, (.998, 1., 1.002)),
@@ -318,6 +350,7 @@ def grade_character(source, destination, character, lighting, seating=None, grou
             'dining_day': (.91, .935, (1.011, 1., .980)),
             'dining_evening': (.83, .93, (1.026, 1.006, .961)),
             'night': (.66, .92, (.950, .987, 1.037)),
+            'threshold': (.724, .92, (.989, .985, 1.005)),
     }[lighting] if not keep_nikita else (.98, 1., (1., 1., 1.))
     left, right = ROOM_LIGHT.get(room_light, ((1., 1., 1.), (1., 1., 1.)))
     strength = .55 if keep_nikita else 1.

@@ -2,7 +2,7 @@ const {chromium}=require('./test_runtime/node_modules/playwright-core');
 const fs=require('fs'),path=require('path');
 const verified=JSON.parse(fs.readFileSync(path.join(__dirname,'verification.json'),'utf8'));
 const manifest=require('./build_manifest.json');
-const general=manifest.backgrounds_planned.filter(bg=>bg.type==='Общий вид').map(bg=>bg.id);
+const general=manifest.backgrounds_planned.filter(bg=>bg.type==='Общий вид').map(bg=>path.basename(bg.path,'.png'));
 const optionalScripts=['/story360.js','/license-key.js','/user.js'];
 const serveGame=require('./test_runtime/serve_game.cjs');
 (async()=>{
@@ -58,12 +58,19 @@ const serveGame=require('./test_runtime/serve_game.cjs');
         const speaker=document.getElementById('nameBox');
         const character=document.getElementById('charLayer');
         const bgLayer=document.getElementById('bgLayer');
-        const item=caption==='Осмотр предмета.';
+        const item=caption.startsWith('Осмотр · ');
         const who=speaker.classList.contains('hidden')?null:speaker.textContent;
         const backgroundId=()=>bgLayer.src.match(/\/(BG\d+)\.png$/)?.[1];
         const matches=()=>{
           const background=backgroundId();
           const visibleCharacter=!character.classList.contains('hidden');
+          if(caption.startsWith('Люди расходятся') && (background!=='BG24'||visibleCharacter))return false;
+          if(caption.startsWith('На несколько минут разговор') &&
+             (!visibleCharacter||!character.src.includes('_dinner_')))return false;
+          if(caption.startsWith('Я убираю со стула') &&
+             (!visibleCharacter||!character.src.includes('_private_')))return false;
+          if(caption.startsWith('Я встаю, оставляя') &&
+             (!visibleCharacter||!character.src.includes('_public_')))return false;
           return background&&bgLayer.complete&&bgLayer.naturalWidth&&
             (!item||(!visibleCharacter&&!general.includes(background)))&&
             (!who||(general.includes(background)&&visibleCharacter&&character.src.includes('/characters/'+speakers[who]+'/')&&character.complete&&character.naturalWidth));
