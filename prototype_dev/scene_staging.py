@@ -8,7 +8,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
 # BG02 looks down from the stair, with a railing in the foreground. The hall's
 # eye-level view is used for conversations instead of placing actors on it.
 CONVERSATION_VIEWS = {'BG02': 'BG01'}
-NIGHT_VIEWS = {'BG04', 'BG05', 'BG42', 'BG49'}
+NIGHT_VIEWS = {'BG04', 'BG05', 'BG49'}
 EVENING_VIEWS = {'BG01', 'BG02', 'BG15', 'BG16', 'BG18', 'BG47', 'BG57', 'BG69', 'BG70', 'BG82', 'BG90', 'BG92'}
 COOL_DAY_VIEWS = {'BG13', 'BG14', 'BG19', 'BG21', 'BG30', 'BG84', 'BG87'}
 # Coordinates are in stage heights. Mark a clear patch of floor in each
@@ -55,14 +55,14 @@ ROOM_LIGHT = {
     'door': ((.91, .986, 1.105), (1.097, 1.021, .906)),
 }
 ROOM_LIGHT_KEYS = {
-    **dict.fromkeys(('BG01', 'BG02', 'BG05', 'BG14'), 'hl'),
-    **dict.fromkeys(('BG15', 'BG16', 'BG57', 'BG66', 'BG69', 'BG70', 'BG82', 'BG92'), 'el'),
+    **dict.fromkeys(('BG01', 'BG02', 'BG05'), 'hl'),
+    **dict.fromkeys(('BG15', 'BG16', 'BG57', 'BG69', 'BG70', 'BG82', 'BG92'), 'el'),
     'BG24': 'door',
     **dict.fromkeys(('BG18', 'BG47'), 'er'),
-    **dict.fromkeys(('BG04', 'BG42'), 'nl'),
+    **dict.fromkeys(('BG04',), 'nl'),
     'BG49': 'nr',
-    **dict.fromkeys(('BG13', 'BG43', 'BG84', 'BG87', 'BG88'), 'wr'),
-    **dict.fromkeys(('BG19', 'BG21', 'BG30', 'BG31', 'BG35', 'BG36', 'BG46', 'BG58', 'BG60',
+    **dict.fromkeys(('BG13', 'BG14', 'BG43', 'BG84', 'BG87', 'BG88'), 'wr'),
+    **dict.fromkeys(('BG42','BG66','BG19', 'BG21', 'BG30', 'BG31', 'BG35', 'BG36', 'BG46', 'BG58', 'BG60',
                      'BG68', 'BG74', 'BG75', 'BG76', 'BG78', 'BG79', 'BG80', 'BG81', 'BG83',
                      'BG85', 'BG86', 'BG91'), 'wl'),
     'BG89': 'cd',
@@ -80,12 +80,12 @@ TABLE_CAMERAS = {
     **dict.fromkeys(('BG58', 'BG60', 'BG66', 'BG68'), 'BG85'),
     'BG76': 'BG86',
 }
-TABLE_EDGE = {'BG83': .710, 'BG84': .574, 'BG85': .817}
+TABLE_EDGE = {'BG83': .710, 'BG84': .602, 'BG85': .817}
 SINGLE_CHAIR_POSES = {'BG83': 'I04', 'BG84': 'I04', 'BG85': 'A04'}
 DINING_COUNTERSHOTS = {'BG81': 'BG89', 'BG82': 'BG90'}
 DINING_HEAD_SHOTS = {'BG81': 'BG91', 'BG82': 'BG92'}
 DINING_VIEWS = {'BG81', 'BG82', 'BG86', 'BG89', 'BG90', 'BG91', 'BG92'}
-DINING_FOCUS = {'BG81': .35, 'BG82': .35, 'BG86': .35, 'BG91': .625, 'BG92': .625}
+DINING_FOCUS = {'BG81': .44, 'BG82': .44, 'BG86': .44, 'BG91': .5, 'BG92': .5}
 DINING_EVENING = {'BG69', 'BG70', 'BG82', 'BG90', 'BG92'}
 DINING_DAY = (DINING_VIEWS | {'BG74', 'BG75', 'BG76', 'BG78', 'BG79', 'BG80'}) - DINING_EVENING
 TABLE_VIEWS = DINING_VIEWS | TABLE_EDGE.keys()
@@ -102,9 +102,9 @@ class TableSeat(NamedTuple):
 # Sofya are across from them on the sideboard side. Light and props change
 # between scenes, but each person keeps this chair and its projection.
 DINING_SEATS = {
-    'I04': TableSeat(-.123, .756, .98),
-    'V04': TableSeat(.106, .756, .99),
-    'A04': TableSeat(.104, .852, 1.06, .96),
+    'I04': TableSeat(-.160, .836, .98),
+    'V04': TableSeat(.160, .836, .99),
+    'A04': TableSeat(0., .842, 1.06),
     'N04': TableSeat(-.151, .766, .99),
     'S04': TableSeat(.149, .766, .99),
 }
@@ -121,7 +121,7 @@ SATURATION = {'Илья': .82, 'Аркадий': .90, 'Вера': .81, 'Ники
 
 def lighting_for(bg):
     if bg == 'BG24':
-        return 'threshold'
+        return 'cool_day'
     if bg in DINING_EVENING:
         return 'dining_evening'
     if bg in DINING_DAY:
@@ -327,10 +327,10 @@ def vera_seated_palette(image):
     return Image.merge('RGB', (red, green, blue))
 
 
-def grade_character(source, destination, character, lighting, seating=None, grounded=False, room_light=None):
+def grade_character(source, destination, character, lighting, seating=None, grounded=False, room_light=None, reverse=False):
     """Grade the original cutout and crop seated portraits at the table edge."""
-    keep_nikita = character == 'Никита' and lighting in {'day', 'cool_day', 'evening'}
-    if keep_nikita and seating is None and not grounded and room_light is None:
+    keep_nikita = character == 'Никита' and lighting == 'day'
+    if keep_nikita and seating is None and not grounded and room_light is None and not reverse:
         destination.write_bytes(source.read_bytes())
         return
     if seating:
@@ -338,6 +338,8 @@ def grade_character(source, destination, character, lighting, seating=None, grou
     else:
         with Image.open(source) as original:
             image = original.convert('RGBA')
+    if reverse:
+        image = image.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
     revised_vera = source.name == 'vera.png' and source.parent.name == 'december_art'
     rgb = vera_seated_palette(image) if revised_vera else image.convert('RGB')
     saturation = SATURATION[character] * (.89 if lighting == 'threshold' else 1.)
@@ -347,13 +349,14 @@ def grade_character(source, destination, character, lighting, seating=None, grou
             'day': (.93, .935, (.998, 1., 1.002)),
             'cool_day': (.905, .93, (.985, 1., 1.013)),
             'evening': (.87, .93, (1.015, 1., .980)),
+            'gallery_evening': (.81, .93, (1.015, 1., .985)),
             'dining_day': (.91, .935, (1.011, 1., .980)),
             'dining_evening': (.83, .93, (1.026, 1.006, .961)),
             'night': (.66, .92, (.950, .987, 1.037)),
             'threshold': (.724, .92, (.989, .985, 1.005)),
     }[lighting] if not keep_nikita else (.98, 1., (1., 1., 1.))
     left, right = ROOM_LIGHT.get(room_light, ((1., 1., 1.), (1., 1., 1.)))
-    strength = .55 if keep_nikita else 1.
+    strength = .55 if keep_nikita else (.82 if lighting=='night' else .58)
     # The gallery/study's ceiling light and the hall's windows reach the
     # upper body more strongly than the lower part of a standing figure.
     channels = []

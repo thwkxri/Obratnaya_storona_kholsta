@@ -1,0 +1,21 @@
+[
+  {
+    "id": "BG09",
+    "prompt": "Create complete painterly illustrated object inspection shot for visual novel. Vertical PORTRAIT CANVAS 9:16 (width1024 height1792 style framing), do NOT make a wide/square image. Ref1 old open-chest shot is story contents only; ref2 NEW CLOSED CHEST is absolute authority for the chest construction, wood, feet, brass keyhole, location and bundles; ref3 contains the EXACT lamp and fabric objects removed in next shot. Show same chest of ref2 moved20cm forward from same south-wall wood panels so its SAME lid is fully OPEN on TWO matching hinges; camera is closer and higher, looking down inside at about40degrees. Keep chest entirely on floor, no levitating edges, realistic lid thickness and attachment. The wooden bottom is clearly visible in large empty central area. In chest at sides: TWO small rolled woven runners (blue-beige and red-beige exactly ref3), folded pale linen covers, and disassembled electric table lamp: small brass base, detached ivory shade and coiled unplugged cord exactly as ref3. NO glass oil lantern, NO lit bulb, NO portrait or picture frame, NO extra hidden objects. Blue floral tied bundle and checked cream/red parcel remain on floor beside it as ref2, partly visible at lower-left if crop. A sliver of matching bench at right and hanging coat hem can identify position. Same overcast neutral DAY, gray stone floor, blue-grey wallpaper above panels, soft natural contact shadows, refined aged dark wood. All inspected objects within central70% width so phone crop doesn't hide contents; extra wall at top and floor at bottom for PORTRAIT9:16 composition. No entrance door, console or stairs here; this is the chest area on south wall, not where ref1 used to put it. Whole single painting, no people, UI, text or collage.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG09.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG08.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG10.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-f83c98fa-4a03-4961-ba95-ec46c446d5d0.png"
+  },
+  {
+    "id": "BG12",
+    "prompt": "Repaint a whole painterly private-letter close-up for a Russian visual novel in a clearly VERTICAL PORTRAIT9:16 composition (width1024 height1792 framing). Letter must be FULLY VISIBLE within central75% image width, with DARK WALNUT TABLE MARGINS left and right, not cropped words. A modest PORTRAIT A5 ivory sheet, torn into FOUR matching roughly quarter-sheet pieces and neatly reassembled, thin visible seams in irregular cross pattern. Upper-left quarter contains the salutation and beginning; its exposed portion matches the small «Аркадий,» fragment seen in ref2 basket, the rest of that quarter was hidden under scraps in basket. This is ordinary cream stationery with softly torn edges, not giant calligraphy or ancient parchment. Exact neat readable Russian handwriting, wrap into these SHORT lines to keep whole text readable on phone:\n«Аркадий,\nПрости за разговор\nпри гостях.\nЯ не хочу убрать Елену\nиз твоей жизни.\nХочу, чтобы мы вместе\nрешили, как жить\nв этом доме.»\nAll words exact; no omissions/added claims, no arrows/placeholder dashes. Letter sits flat, slight oblique overhead view, soft contact shadows and consistent daylight, fine wood grain of SAME console. A tiny edge of plain linen runner at upper left is okay. Sheet occupies central upper75% height, lower20% is just table so dialogue UI covers no words. Ref1 target text/style, ref2 torn-piece continuity only. NO lace, cup, pen, UI, people or extra notes. Preserve elegant whole painted style, coherent paper perspective. Extra real tabletop around sheet for safe PORTRAIT9:16 framing.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG12.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG11.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-74bc0db2-aefc-49d8-bd84-66c8792c7896.png"
+  }
+]

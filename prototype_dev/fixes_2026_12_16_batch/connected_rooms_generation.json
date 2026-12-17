@@ -1,0 +1,14 @@
+[
+  {
+    "id": "BG36",
+    "prompt": "Edit whole library painting only the RIGHTMOST vertical cabinet bay on north wall. Its hinged service section has swung open slightly toward camera, revealing a SHALLOW maintenance recess containing one flat wrapped rectangular portrait (82x64cm) in old gray cloth, leaning supported safely inside. This is furniture service cavity, NOT a doorway or secret room; depth only35cm. Keep all other room pixels visually identical: window, curtain, radiator, desk, chair by desk, plant stand, painting, parquet, perspective and daytime. No extra foreground armchair or furniture. Empty room, no people/text. Coherent single painted illustration.",
+    "source": "C:\\Users\\Дима\\.codex\\generated_images\\01a2764b-d30a-7f61-824c-eee5f16540a1\\exec-075802f5-e522-4ecf-a665-d960e924fae9.png",
+    "status": "candidate; inspected"
+  },
+  {
+    "id": "BG95",
+    "prompt": "Edit IMAGE1 whole entrance hall painting. Fix ONLY what is visible THROUGH the existing open door on RIGHT. It opens DIRECTLY into the gallery visible in IMAGE2: blue-gray gallery wall, carved .9m oak wainscot, west window with blue floral curtain, radiator, two small stacked landscapes, herringbone parquet and rug. There is NO long corridor, no row of lamps or extra doorways, no sofa/archway inside opening. Keep doorway/jambs and same open single door leaf, stairs left, hall picture/lamp, stone floor, camera and all IMAGE1 hall architecture unchanged. IMAGE2 is only gallery identity guide, adjust real oblique perspective naturally inside existing opening. Same evening lighting. One whole cohesive painted image, no pasted panels, no people/text.",
+    "source": "C:\\Users\\Дима\\.codex\\generated_images\\01a2764b-d30a-7f61-824c-eee5f16540a1\\exec-30ad46c5-d2e2-4bbb-882e-dcdd6e753e45.png",
+    "status": "candidate; inspected"
+  }
+]

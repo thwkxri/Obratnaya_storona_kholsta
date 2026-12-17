@@ -1,0 +1,1396 @@
+{
+  "active_background_ids": 229,
+  "used_image_files": 430,
+  "active_character_states": 285,
+  "retire_by_kind": {
+    "backgrounds": 12,
+    "characters": 178
+  },
+  "retire_bytes": 179523444,
+  "archive": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423",
+  "moved": [
+    {
+      "path": "assets/backgrounds/BG02.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG02.png",
+      "sha256": "844f760c9380d53519c17b02f0620f7822968cf80c07788a38befb10e9e4ef9d"
+    },
+    {
+      "path": "assets/backgrounds/BG201.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG201.png",
+      "sha256": "86b34bd6af669607f22b8d18160e5c1b8be9295af8de0aaa92ad76ef624fda01"
+    },
+    {
+      "path": "assets/backgrounds/BG204.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG204.png",
+      "sha256": "5877f77424e2deafa522cefcb7168cc90fc6ef6b2f25823372f90b8ad673f4c3"
+    },
+    {
+      "path": "assets/backgrounds/BG207.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG207.png",
+      "sha256": "bdcae879bb8572cfe3f06088de96fdadba2a36cc27a285252a5992c60f3e934a"
+    },
+    {
+      "path": "assets/backgrounds/BG208.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG208.png",
+      "sha256": "009257875f818b1377df265dff152a1ae1d8e6a0ef861b3d64752f2d688e958c"
+    },
+    {
+      "path": "assets/backgrounds/BG210.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG210.png",
+      "sha256": "1f29d137379bf10900bb8eadcd3a7b1604926d003f7d59487e1e86ec391db0e0"
+    },
+    {
+      "path": "assets/backgrounds/BG211.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG211.png",
+      "sha256": "10e25f939e1b3611ddb8a7d708de69df041f1a9954daace704b1670632b7f980"
+    },
+    {
+      "path": "assets/backgrounds/BG215.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG215.png",
+      "sha256": "ec410f7ba5899f2700c0d6887fe25167900355c02a887dc5e1064a870106def6"
+    },
+    {
+      "path": "assets/backgrounds/BG222.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG222.png",
+      "sha256": "7f90ef1d1c9ce9ab6babaa64e76f05b1fca9ca7d54b3529bd31abf4d2babfc06"
+    },
+    {
+      "path": "assets/backgrounds/BG229.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG229.png",
+      "sha256": "ee0cd8f9cf598f969e109ddbe709307d82469e65ac557965da90a71cec40880f"
+    },
+    {
+      "path": "assets/backgrounds/BG83.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG83.png",
+      "sha256": "43c41616f9fa60db962ea0a75abb8547d5a0ab08f0e0ed7d195c9e8b1da74e16"
+    },
+    {
+      "path": "assets/backgrounds/BG85.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/backgrounds/BG85.png",
+      "sha256": "86b34bd6af669607f22b8d18160e5c1b8be9295af8de0aaa92ad76ef624fda01"
+    },
+    {
+      "path": "assets/characters/arkady/a01_normal_full_cool_day_wl_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/a01_normal_full_cool_day_wl_reverse.png",
+      "sha256": "3000af6f5fd2026b940f59ff8552d57639f8edea604195ea2b9dbafeb020a776"
+    },
+    {
+      "path": "assets/characters/arkady/a01_sad_full_cool_day_wl_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/a01_sad_full_cool_day_wl_reverse.png",
+      "sha256": "1a14a1762523f720cd2401fa4c6f5b4e67a39032214955ea23b67e4fc1a50849"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_angry_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_angry_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "37f4d6bce7cacc74d0f3e62c33c07e85ea5c0190df1ed511ab6c682e524a277c"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_happy_full_uncropped_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_happy_full_uncropped_evening_floor_el.png",
+      "sha256": "4916b73cc55102bed886b0af13d6b010897334fa240fd7dea01225c7bb5f4ef6"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_happy_full_uncropped_gallery_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_happy_full_uncropped_gallery_evening_floor_el.png",
+      "sha256": "20de61fae51c65cd52506834afb42de5cde73c011078f0fd74a3deeb4b274651"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_normal_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_normal_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "7efa0b7b4a87dbe30870730514c1192290f7a7e138abd970df17c18c8edf7500"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_normal_full_uncropped_cool_day_wl_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_normal_full_uncropped_cool_day_wl_reverse.png",
+      "sha256": "3000af6f5fd2026b940f59ff8552d57639f8edea604195ea2b9dbafeb020a776"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_normal_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_normal_full_uncropped_day_floor_wl.png",
+      "sha256": "863b8e07dad06712fb0c6e209d611c502e14e76fbe9ef4ee36b897188b410669"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_normal_full_uncropped_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_normal_full_uncropped_evening_floor_el.png",
+      "sha256": "625f4579cd0718ef92ae2a36bc1ae117751da356351d81a28b67e411faeec31a"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_normal_full_uncropped_gallery_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_normal_full_uncropped_gallery_evening_floor_el.png",
+      "sha256": "b7158fcfa313f9bc45a3ce3d98ed2d717499b3e03e1c3c826a96984e691b4790"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_sad_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_sad_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "37dcb6865b2d05b5a8d85f0d1b407b2212a8e764d767451fff7c79e406c52d85"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_sad_full_uncropped_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_sad_full_uncropped_evening_floor_el.png",
+      "sha256": "ced05883715fae2130b27a5c1f2817cb87c04ee7913ac777928e39867962ad55"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_sad_full_uncropped_gallery_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_sad_full_uncropped_gallery_evening_floor_el.png",
+      "sha256": "1785d62662c884abd6fa2a1f05e5285fb781acd2665c7b34911df73f16a07390"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a01_surprised_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a01_surprised_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "c5458d3f4c7b40fcf945f00ac722049213ea44ffee1bb4cb645375723e2d5bd3"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a04_angry_uncropped_dining_day_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a04_angry_uncropped_dining_day_wl.png",
+      "sha256": "9ceabcdabd305febf47043d64070459668ab3d4254abe4f81cfc4f36f248c5d7"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a04_angry_uncropped_dining_evening_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a04_angry_uncropped_dining_evening_el.png",
+      "sha256": "e560191c5ec86e927abcb4c5e5fa5bed602f1349a4816d8735d7eca7d3ab25db"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a04_normal_uncropped_dining_day_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a04_normal_uncropped_dining_day_wl.png",
+      "sha256": "5192418e8e310b65e9992a31414ab2ea2c71a9add2ae4a6b0946bbda37e636c0"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a04_normal_uncropped_dining_evening_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a04_normal_uncropped_dining_evening_el.png",
+      "sha256": "16a5dbe9c7bc73c152a4a559c82b2622a321b79070d740178089f4bd6e1879b1"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a04_sad_uncropped_dining_day_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a04_sad_uncropped_dining_day_wl.png",
+      "sha256": "473c6274545d0a0e285c9e3a4ef7b75f4401f7c1769d1ca1fb5c3a4324d3b854"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a04_sad_uncropped_dining_evening_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a04_sad_uncropped_dining_evening_el.png",
+      "sha256": "a81bc50e15173f9aaf22bb15427037a0a204025afbfbb6fdc56b9bef1e1baf85"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a05_normal_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a05_normal_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "74c4040c3b5abcc7817d16cc8618061d50b4065ee45d86ae40a575fd0d3978f9"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_a05_sad_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_a05_sad_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "1c22e54d4e1b0ab41f5eb80340006c526d658c829a5da0a99ab26632f33affdb"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_arkady_chair_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_arkady_chair_uncropped_day_floor_wl.png",
+      "sha256": "34031123b944e9b672d1cbe9b4a224a90e1577f91562feae39c1fce351fc1dc9"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_arkady_left_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_arkady_left_uncropped_evening_floor_hl.png",
+      "sha256": "6deb52045daa68f2dbcb2166f57a01f78142dc06229f755614bcbc14e984c7c6"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_arkady_quiet_sad_uncropped_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_arkady_quiet_sad_uncropped_evening_floor_el.png",
+      "sha256": "ced05883715fae2130b27a5c1f2817cb87c04ee7913ac777928e39867962ad55"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_arkady_shirt_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_arkady_shirt_full_uncropped_day_floor_wl.png",
+      "sha256": "01e9aa6326521b3b8c804a16c7a267fe4918e7cae19eb1026e1384c6ebb37ac1"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_bg15_gallery_evening_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_bg15_gallery_evening_normal.png",
+      "sha256": "64c8b739205b401d0a5cb613f9dbbc51e608be67692b16a6f4dc053db952e9dc"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_bg15_gallery_evening_sad.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_bg15_gallery_evening_sad.png",
+      "sha256": "6fa5f4351ec8adcd107da668b91a3d9e04376c46da8499ed74956060785a5550"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_bg19_gallery_morning_angry.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_bg19_gallery_morning_angry.png",
+      "sha256": "03c1c882b92691f8c1b0aebdc45448a494e71a8b67ed3b6ddd92e935863f5eef"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_bg19_gallery_morning_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_bg19_gallery_morning_normal.png",
+      "sha256": "fa9c25022ca92a2d67ffa83d9726b8bd2751edec3efa739ec7a8f312fd152ecd"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_bg19_gallery_morning_sad.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_bg19_gallery_morning_sad.png",
+      "sha256": "cfa471c5894b242004ed53a528903824873c5c77de8321a286367cb0c95b924b"
+    },
+    {
+      "path": "assets/characters/arkady/arkady_bg19_gallery_morning_surprised.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/arkady/arkady_bg19_gallery_morning_surprised.png",
+      "sha256": "a4997a21746b0d5d0df924370ac253844b12354000412538d6f788ff1e760943"
+    },
+    {
+      "path": "assets/characters/ilya/i04_normal_waist_day_dining_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/i04_normal_waist_day_dining_wl.png",
+      "sha256": "8e36aa14880fd6ade054459df8852c0f046eeac7a929fda52632758ee4457254"
+    },
+    {
+      "path": "assets/characters/ilya/i04_normal_waist_evening_dining_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/i04_normal_waist_evening_dining_el.png",
+      "sha256": "d0c22927f6be889b8dacfdb83cafa71df51b48af19998503ddba8a4e356a8b5a"
+    },
+    {
+      "path": "assets/characters/ilya/i04_sad_waist_day_dining_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/i04_sad_waist_day_dining_wl.png",
+      "sha256": "0c46268510e46b8bbe2969812eea931f992305090fd730ba668951609b758c9d"
+    },
+    {
+      "path": "assets/characters/ilya/i04_sad_waist_evening_dining_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/i04_sad_waist_evening_dining_el.png",
+      "sha256": "ed1dadfde5470a5b91fa8e2ad12fb44ce923d68adcea020e70ff61c7ffd9397d"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_bg19_pair_sofya_i01_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_bg19_pair_sofya_i01_normal.png",
+      "sha256": "ea0d5ad9e003e6745ffcd5fd7a6b340b2a6ceb57c390e1ef2b5f231d6e71f334"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_bg19_pair_sofya_i01_sad.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_bg19_pair_sofya_i01_sad.png",
+      "sha256": "7e0a54dc6e3df2dac7247e1ea2fd429337cb99e2df4602c08863ddd08c58b3ba"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_bg19_pair_sofya_i02_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_bg19_pair_sofya_i02_normal.png",
+      "sha256": "ad89ad2b7097fa93a17134b533b782ed3263f1ea8a58cc057dbf6e69c1f9409d"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_bg203_threshold_i03_reverse_bg24_i02_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_bg203_threshold_i03_reverse_bg24_i02_normal.png",
+      "sha256": "f0c50bbc953c0e79091b5a5f63e66cd436d6f88dbfc19070755f10bbd35964fa"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_bg203_threshold_i03_reverse_bg24_i02_sad.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_bg203_threshold_i03_reverse_bg24_i02_sad.png",
+      "sha256": "da70e7261176fea48fa190897233f6a30e903be3961ffc180867b4788491e3a9"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_bg21_pair_sofya_i02_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_bg21_pair_sofya_i02_normal.png",
+      "sha256": "ad89ad2b7097fa93a17134b533b782ed3263f1ea8a58cc057dbf6e69c1f9409d"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_bg220_single_reverse_bg21_i02_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_bg220_single_reverse_bg21_i02_normal.png",
+      "sha256": "f0c50bbc953c0e79091b5a5f63e66cd436d6f88dbfc19070755f10bbd35964fa"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_bg220_threshold_i03_sad.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_bg220_threshold_i03_sad.png",
+      "sha256": "0fbcd3d7d805675ad679669e5d92013a7178924d3cdb4c6817aec842acf97cfa"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_angry_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_angry_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "8690249b785313e662339a17c62d123eff7063ad4aeac8af9cfb88562e605f5c"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_happy_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_happy_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "b1768be74d6395ffa951741db2b05a29806a60bfe1db6f7405e1a9c7fec87a7d"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_happy_full_uncropped_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_happy_full_uncropped_evening_floor_el.png",
+      "sha256": "fbbc9d24cef7b2a266c27e8db5c200b0a2f4f26067b4f977392319b9b283ca72"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_happy_full_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_happy_full_uncropped_evening_floor_hl.png",
+      "sha256": "be893197cfd344cf8507f84fe6e3e0dd5ae386cc1da2b240edeb52edba2bab36"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_happy_full_uncropped_gallery_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_happy_full_uncropped_gallery_evening_floor_el.png",
+      "sha256": "110e32c25d4e76afd3a353eacf51724f3f1d1a261ba81c203146ab21f8a1c489"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_normal_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_normal_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "277197cb113513aef34f4cb5508fd738104ec5bf175947db6d29b0888edcb73e"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_normal_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_normal_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "24bb0ff199c211006cdc280f870717848659a4ffe8765f0611a30e6d65bfbbb6"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_normal_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_normal_full_uncropped_day_floor_wl.png",
+      "sha256": "8c25cc5e3b3800c4de9a302384ddd86d36846aa8e0c92409509e0b28c4dec340"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_normal_full_uncropped_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_normal_full_uncropped_evening_floor_el.png",
+      "sha256": "51f15364e0f604bf55e9a7345498564dd4d964b09df44489bea6eabd02bb30b8"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_normal_full_uncropped_evening_floor_er.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_normal_full_uncropped_evening_floor_er.png",
+      "sha256": "c24282563c2bf95ff8aa4f78e392303a038aab868c4547f7c2d76848d00512b9"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_normal_full_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_normal_full_uncropped_evening_floor_hl.png",
+      "sha256": "bb5194c94966a7a394e53f19f9c855a62a14f3a2ec29916051311d75b4231fbb"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_normal_full_uncropped_gallery_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_normal_full_uncropped_gallery_evening_floor_el.png",
+      "sha256": "ebe29a27f10d81821fb0ad40704059657cb1d9e8717ddd747f01f56bf671c6f9"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_normal_full_uncropped_gallery_evening_floor_er.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_normal_full_uncropped_gallery_evening_floor_er.png",
+      "sha256": "1e079df78ee6ff7deee53f99989e0d9202080db6e89b170ca904bd5e5ce58e42"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_normal_full_uncropped_night_floor_nl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_normal_full_uncropped_night_floor_nl.png",
+      "sha256": "d787237eb5882d46184b2bf664c3718a66f7fb55e854909808382070ecc07a19"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_sad_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_sad_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "77afecff2ece92d1a964fbc0e0b4f6803da863fd0166794e380aab83a5bee7df"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_sad_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_sad_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "fb5328de0b8f534528dc59eb5e97d6a00e5830ffdc2afc041eed60d6834cde6e"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_sad_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_sad_full_uncropped_day_floor_wl.png",
+      "sha256": "a8084d87c965fa5502d8cdef600039898207d01e8c1bd035bc13facd29266435"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_sad_full_uncropped_gallery_evening_floor_er.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_sad_full_uncropped_gallery_evening_floor_er.png",
+      "sha256": "d378ecbd01d9d1020860c7b8f1f71091ef52020276ae8a54e2a39a7c89c1af62"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i01_surprised_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i01_surprised_full_uncropped_day_floor_wl.png",
+      "sha256": "a1fcc627d1271222fbc47210eed4eb22b5f6f80161078707f32442b2590835e9"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "57e7943ffd30eb1dc1afa20eb6fd76f17d2d0bca05f138a5e79348ec32612a13"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_wl.png",
+      "sha256": "1d84b5dff533f0bde7bd926483a8efc81b5b931be09473119ee60e2ae14dfd28"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_wr.png",
+      "sha256": "23eeaaf7734858af8d003e42fba9efcd07c070598abacc88f1e5d0575da3dbf9"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i02_normal_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i02_normal_full_uncropped_day_floor_wl.png",
+      "sha256": "d3f83f980b82983df7f15734ed04d0d5e66d4a342038426402eb115215786668"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i02_normal_full_uncropped_night_nr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i02_normal_full_uncropped_night_nr.png",
+      "sha256": "35d1109743494bb5a69bf1a412f65b8bdb9027d70dd3d069cd376f9b954f74ef"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i02_sad_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i02_sad_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "49b102157528de72050220ee981057cbdf3c98f0ac1a95c584eae181801f6868"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i02_sad_full_uncropped_cool_day_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i02_sad_full_uncropped_cool_day_wr.png",
+      "sha256": "0a7638520b0bb598b88a04d16961600eb69be3d5766a3a570bf796d3dce091bc"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i02_sad_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i02_sad_full_uncropped_day_floor_wl.png",
+      "sha256": "f4c72143c6aefecb54362e5da96c181a2ca1790025fc92e010bb7bdd9cf77daa"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i02_surprised_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i02_surprised_full_uncropped_day_floor_wl.png",
+      "sha256": "b88315b0341de869f66c0816a52726d23adfd72eed548d3ce0b183e01c7d35b6"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i02_surprised_full_uncropped_night_nr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i02_surprised_full_uncropped_night_nr.png",
+      "sha256": "b54bbdaa8ee3d77941bf204a4fb77ab4c183d598575576fc8202ec2b202eeca2"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i03_normal_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i03_normal_full_uncropped_day_floor_wl.png",
+      "sha256": "7e328dc594349beaef4e98c61ca593c5ea284a0e9b1d6ee4e6b3296475978c15"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i03_normal_full_uncropped_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i03_normal_full_uncropped_day_floor_wr.png",
+      "sha256": "5b697653e6671344c72cbb3561ab03edd1af77ee8d18dd8db38b3d4a50bb2665"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i04_normal_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i04_normal_uncropped_day_floor_wl.png",
+      "sha256": "08be39da8503e2df09d756e0f6abccdb8a6b9db8c535aa37b1cc4ef8d9636c56"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i04_sad_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i04_sad_uncropped_day_floor_wl.png",
+      "sha256": "7d649d302ad1095f631455ce9c3d71f11b0521b046b719ee7148e3738a3c5f20"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i05_normal_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i05_normal_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "cb0cfa7e43de68bd63e558565dc9e36ffb8bc5889013bd5966cf239214cbcaed"
+    },
+    {
+      "path": "assets/characters/ilya/ilya_i05_normal_full_uncropped_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/ilya/ilya_i05_normal_full_uncropped_day_floor_wr.png",
+      "sha256": "f9e7bf2c27324750cbb91182581983442f43f45456fe4f0204e38f711d5fa64e"
+    },
+    {
+      "path": "assets/characters/nikita/n04_angry_waist_day_dining_cd.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/n04_angry_waist_day_dining_cd.png",
+      "sha256": "c91ce1266bc51c443074167f8cc0a1b74937e97c7ff6ae300043b6dfdb936a57"
+    },
+    {
+      "path": "assets/characters/nikita/n04_happy_waist_evening_dining_ce.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/n04_happy_waist_evening_dining_ce.png",
+      "sha256": "57d5978c47861acb975200cbacaa418ed679c6a65926277ab87ffe758e380fd7"
+    },
+    {
+      "path": "assets/characters/nikita/n04_normal_waist_day_dining_cd.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/n04_normal_waist_day_dining_cd.png",
+      "sha256": "1d10eee81081cf34f3b6f374c3605a15352b600fc61c8706f4ce571215db48d3"
+    },
+    {
+      "path": "assets/characters/nikita/n04_normal_waist_evening_dining_ce.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/n04_normal_waist_evening_dining_ce.png",
+      "sha256": "57af16f8584ae14c4f982274db14f2875dec80a2c83b84399b2330c956030724"
+    },
+    {
+      "path": "assets/characters/nikita/n04_sad_waist_day_dining_cd.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/n04_sad_waist_day_dining_cd.png",
+      "sha256": "156399645ae8d7b0f574ae5cae66db774502ee5c3f0e6f14610adba11f2e4188"
+    },
+    {
+      "path": "assets/characters/nikita/n04_surprised_waist_day_dining_cd.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/n04_surprised_waist_day_dining_cd.png",
+      "sha256": "d433f1e2186c9a4e60189481f0648e7b54d11c750d5508b2c7a92b1170624ebc"
+    },
+    {
+      "path": "assets/characters/nikita/n04_surprised_waist_evening_dining_ce.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/n04_surprised_waist_evening_dining_ce.png",
+      "sha256": "1a850db3fda5e79360857e9b15e72f54403f2d56780c7d774d50df3e157cd6a2"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_angry_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_angry_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "060329d093532571f3d39392eba83fc197743f3fc585eb6f1f8ad9785df6dc1e"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_angry_full_uncropped_gallery_evening_floor_er.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_angry_full_uncropped_gallery_evening_floor_er.png",
+      "sha256": "8d9e21b87cad16e9104ca980450e92ab32a8fd528b9481193bc1724122e74119"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_happy_full_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_happy_full_uncropped_evening_floor_hl.png",
+      "sha256": "4aa914b42a625fef12535e29ee0907abfb7250e0dfbabf11c0e9e18d50f7f053"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_happy_full_uncropped_gallery_evening_floor_er.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_happy_full_uncropped_gallery_evening_floor_er.png",
+      "sha256": "ca8fcba31bf7a8f93f6787ecfdfb8d0eb7850411ceff13b036efabd2519d6d97"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_normal_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_normal_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "01dd469460e1f17c823eaaf01a50670417b7d28538c298b2edf87ca3d2845641"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_normal_full_uncropped_cool_day_wl_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_normal_full_uncropped_cool_day_wl_reverse.png",
+      "sha256": "5e4ed0df47f7c0e6247811c4b219c4331d0afbb83a94b29c27985d654bc44acf"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_normal_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_normal_full_uncropped_day_floor_wl.png",
+      "sha256": "fc83d3a2ecd4304d86c5e140cab8b4643be844eebea4547310eee0abbfce20d4"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_normal_full_uncropped_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_normal_full_uncropped_day_floor_wr.png",
+      "sha256": "7ded54c66face1564dc3c43f9744a2438feddf3b79e234f01dad6486c220e56a"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_normal_full_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_normal_full_uncropped_evening_floor_hl.png",
+      "sha256": "e9ce09ec2cf8fdfaf8b25d87939349a6db8607d2e9020004a8f924308e247e1b"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_normal_full_uncropped_gallery_evening_floor_er.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_normal_full_uncropped_gallery_evening_floor_er.png",
+      "sha256": "0d6c90f6616aafd6de140dda9045b718f654b2386a8906bd8fb9262c18424bc6"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_sad_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_sad_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "c6228828d7ecdac7a5c83051f9d7743d642e8d99c21b818787c513a03ca51e66"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_sad_full_uncropped_cool_day_wl_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_sad_full_uncropped_cool_day_wl_reverse.png",
+      "sha256": "abfea67e33c9ab434d375c9286630636fdd3860333406ed9bc1f6de7ef5fc275"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_sad_full_uncropped_gallery_evening_floor_er.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_sad_full_uncropped_gallery_evening_floor_er.png",
+      "sha256": "1b0a8df2f08c506f24d62e8121f42b07f41becd32412e3d2b1ca968f59e624f1"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_surprised_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_surprised_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "88fcf0c6973493bf187c1e31da1dfd448a21a042dd9457a0c9797f2a6c6f6747"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_surprised_full_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_surprised_full_uncropped_evening_floor_hl.png",
+      "sha256": "5079d37855ab8cf17b8af45a652860be19b855bfbc9c901d050d51c1c518e23e"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_n03_surprised_full_uncropped_gallery_evening_floor_er.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_n03_surprised_full_uncropped_gallery_evening_floor_er.png",
+      "sha256": "604d6f3b19709e77c8c78470ccc235c1228ba36bb571acfeda1f093bccbf85f6"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_nikita_listening_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_nikita_listening_uncropped_day_floor_wl.png",
+      "sha256": "2b91774c11f381078bd1b00e359ae6f201da043a7df0097e053c4dab059d79b4"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_nikita_listening_uncropped_dining_day_cd.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_nikita_listening_uncropped_dining_day_cd.png",
+      "sha256": "532a99e1f3e8a5f13aafce4e34ce7ce39c6b30c45a9dcb58a87d41f16641a8b5"
+    },
+    {
+      "path": "assets/characters/nikita/nikita_nikita_listening_uncropped_dining_evening_ce.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/nikita/nikita_nikita_listening_uncropped_dining_evening_ce.png",
+      "sha256": "4c75d483d88ce97de0ed4b39650ab3c49d0a8a0b56c004909cf4f0d30174f056"
+    },
+    {
+      "path": "assets/characters/sofia/s04_normal_waist_day_dining_cd.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofia/s04_normal_waist_day_dining_cd.png",
+      "sha256": "e3ed6d4026e60cb5e585e6dbe219ea53190b376ed8b2072e31642df8b1c2a8df"
+    },
+    {
+      "path": "assets/characters/sofia/s04_normal_waist_evening_dining_ce.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofia/s04_normal_waist_evening_dining_ce.png",
+      "sha256": "1207e936dfeba5a8622fca53ba21b0bba76cbe4b1819afed5bf6c11f576887b4"
+    },
+    {
+      "path": "assets/characters/sofia/sofya_bg19_pair_sofya_i01_angry.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofia/sofya_bg19_pair_sofya_i01_angry.png",
+      "sha256": "ea0d5ad9e003e6745ffcd5fd7a6b340b2a6ceb57c390e1ef2b5f231d6e71f334"
+    },
+    {
+      "path": "assets/characters/sofia/sofya_bg19_pair_sofya_i01_happy.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofia/sofya_bg19_pair_sofya_i01_happy.png",
+      "sha256": "ea0d5ad9e003e6745ffcd5fd7a6b340b2a6ceb57c390e1ef2b5f231d6e71f334"
+    },
+    {
+      "path": "assets/characters/sofia/sofya_bg19_pair_sofya_i01_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofia/sofya_bg19_pair_sofya_i01_normal.png",
+      "sha256": "ea0d5ad9e003e6745ffcd5fd7a6b340b2a6ceb57c390e1ef2b5f231d6e71f334"
+    },
+    {
+      "path": "assets/characters/sofia/sofya_bg19_pair_sofya_i01_sad.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofia/sofya_bg19_pair_sofya_i01_sad.png",
+      "sha256": "ea0d5ad9e003e6745ffcd5fd7a6b340b2a6ceb57c390e1ef2b5f231d6e71f334"
+    },
+    {
+      "path": "assets/characters/sofia/sofya_bg19_pair_sofya_i01_surprised.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofia/sofya_bg19_pair_sofya_i01_surprised.png",
+      "sha256": "ea0d5ad9e003e6745ffcd5fd7a6b340b2a6ceb57c390e1ef2b5f231d6e71f334"
+    },
+    {
+      "path": "assets/characters/sofia/sofya_bg21_pair_sofya_i01_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofia/sofya_bg21_pair_sofya_i01_normal.png",
+      "sha256": "ea0d5ad9e003e6745ffcd5fd7a6b340b2a6ceb57c390e1ef2b5f231d6e71f334"
+    },
+    {
+      "path": "assets/characters/sofia/sofya_bg21_pair_sofya_i01_sad.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofia/sofya_bg21_pair_sofya_i01_sad.png",
+      "sha256": "ea0d5ad9e003e6745ffcd5fd7a6b340b2a6ceb57c390e1ef2b5f231d6e71f334"
+    },
+    {
+      "path": "assets/characters/sofia/sofya_bg220_single_reverse_bg30_s03_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofia/sofya_bg220_single_reverse_bg30_s03_normal.png",
+      "sha256": "6d51c1abda0cf7adcbfa231a2ffd35edca8ae31e00aca167a86cb5d0e7114e2a"
+    },
+    {
+      "path": "assets/characters/sofya/sofya_s01_normal_full_uncropped_cool_day_wr_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofya/sofya_s01_normal_full_uncropped_cool_day_wr_reverse.png",
+      "sha256": "caabe87185370d9371d43074b2bb69f950a5ce21c2ddc4a47349d4766717b993"
+    },
+    {
+      "path": "assets/characters/sofya/sofya_s02_normal_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofya/sofya_s02_normal_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "761879e56d7813d5743554cc9f4ba4ac56a79eaf6e7a32d26b1b102ed7f2f167"
+    },
+    {
+      "path": "assets/characters/sofya/sofya_s03_angry_full_uncropped_cool_day_wr_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofya/sofya_s03_angry_full_uncropped_cool_day_wr_reverse.png",
+      "sha256": "4504f25f2d89ea81d1ab113d4a51d918746441b5492c0998315228075a7b3e8c"
+    },
+    {
+      "path": "assets/characters/sofya/sofya_s03_happy_full_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofya/sofya_s03_happy_full_uncropped_evening_floor_hl.png",
+      "sha256": "e9a917ad6ce82ee004c2d718232f7daebd14a67a4f16f2ebd6a32ec0d17c61b5"
+    },
+    {
+      "path": "assets/characters/sofya/sofya_s03_happy_full_uncropped_gallery_evening_floor_er.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofya/sofya_s03_happy_full_uncropped_gallery_evening_floor_er.png",
+      "sha256": "f447a338777f9f822ecc6882f2d9937c4375a0a0854a3e6495886acabe72896b"
+    },
+    {
+      "path": "assets/characters/sofya/sofya_s03_normal_full_uncropped_cool_day_wr_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofya/sofya_s03_normal_full_uncropped_cool_day_wr_reverse.png",
+      "sha256": "0db07e116c7f681d56fe72f63783e3490bd35fb9aae2f1c277d0355e35b79009"
+    },
+    {
+      "path": "assets/characters/sofya/sofya_s03_normal_full_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofya/sofya_s03_normal_full_uncropped_evening_floor_hl.png",
+      "sha256": "697152f771d270821b96c0c02c4107a1b852a17f9bcb86371419b1b4c17eb279"
+    },
+    {
+      "path": "assets/characters/sofya/sofya_s03_normal_full_uncropped_gallery_evening_floor_er.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofya/sofya_s03_normal_full_uncropped_gallery_evening_floor_er.png",
+      "sha256": "b725589c9df52028eae2cea55163a46e8b2ec3e45dada121a4e0cee6893166cf"
+    },
+    {
+      "path": "assets/characters/sofya/sofya_s04_normal_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofya/sofya_s04_normal_uncropped_day_floor_wl.png",
+      "sha256": "fc9ca9ae221aa0c71a1ff3fc371602784b3a0b6f4bed99d99e0dd65a6ef7f9ce"
+    },
+    {
+      "path": "assets/characters/sofya/sofya_sofya_left_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofya/sofya_sofya_left_uncropped_cool_day_floor_wl.png",
+      "sha256": "717485339fc34a7679de214046b12a58b37c64bae49e4dffed3ec887e8ea046e"
+    },
+    {
+      "path": "assets/characters/sofya/sofya_sofya_left_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/sofya/sofya_sofya_left_uncropped_day_floor_wl.png",
+      "sha256": "b29770b21a4385ba4dbe0839da4c133a2b7872bd4124128a5471397d22f5a153"
+    },
+    {
+      "path": "assets/characters/tamara/base_angry_full_dining_day_cd.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/base_angry_full_dining_day_cd.png",
+      "sha256": "a6da9073eb92afb683ab1204e3dbdcecccf28c5e68a463b8d495fd22e02f58c1"
+    },
+    {
+      "path": "assets/characters/tamara/t01_happy_full_dining_evening_ce.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/t01_happy_full_dining_evening_ce.png",
+      "sha256": "ebdcb2fba96b4dbe9ea36cc456d6c4d263bd68ac986951e359e0fa92043b8c48"
+    },
+    {
+      "path": "assets/characters/tamara/t01_normal_full_dining_day_cd.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/t01_normal_full_dining_day_cd.png",
+      "sha256": "3fe399eac1bf464d985a391455485d2ef73213b9ccdc46ad9cf61c28a159db5f"
+    },
+    {
+      "path": "assets/characters/tamara/t01_normal_full_dining_evening_ce.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/t01_normal_full_dining_evening_ce.png",
+      "sha256": "253d36ab9774af28ce8bddca7688b06cab7eae96e3032171308b581a6e3ca578"
+    },
+    {
+      "path": "assets/characters/tamara/t01_sad_full_dining_day_cd.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/t01_sad_full_dining_day_cd.png",
+      "sha256": "b649719dd37b88cb3c2dbafeb945becbf35136e9891424f18e80214a1c0f730e"
+    },
+    {
+      "path": "assets/characters/tamara/t01_surprised_full_dining_day_cd.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/t01_surprised_full_dining_day_cd.png",
+      "sha256": "0ec13bf1bc633f7d6e924b6ca4ed5718e08d70cc67ddece3644319c0bc563ea7"
+    },
+    {
+      "path": "assets/characters/tamara/t04_normal_full_cool_day_wl_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/t04_normal_full_cool_day_wl_reverse.png",
+      "sha256": "3eb500645ee072469a522d988fd677881ef0ebdde8af5b96b7e7fd32bff285ab"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_bg19_gallery_morning_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_bg19_gallery_morning_normal.png",
+      "sha256": "fa9c25022ca92a2d67ffa83d9726b8bd2751edec3efa739ec7a8f312fd152ecd"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_bg19_gallery_morning_surprised.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_bg19_gallery_morning_surprised.png",
+      "sha256": "9b98e33579bf6952f82db1fccefd6671445b64ffc18d5a562b9cd31f2f97a847"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_bg226_threshold_t01_reverse_bg24_t01_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_bg226_threshold_t01_reverse_bg24_t01_normal.png",
+      "sha256": "72bff8661753ae1b777cb772011d97cbda181bf1ba0a875c0a51e81c98d2539f"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_bg226_threshold_t04_reverse_bg24_t04_normal.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_bg226_threshold_t04_reverse_bg24_t04_normal.png",
+      "sha256": "28dde7df19b92f487b1201af4ee969559dccd16654248f379a63c8f4a5c403a9"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t01_normal_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t01_normal_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "f81c0b9227100e91a3307aeb6c41507643c492b1caa9381c895258e0c46f3269"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t01_normal_full_uncropped_cool_day_wl_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t01_normal_full_uncropped_cool_day_wl_reverse.png",
+      "sha256": "77f157915c93e405c52ac9b17a338273168df4e23c591d9dcc2d03e50978a11a"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t01_normal_full_uncropped_cool_day_wr_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t01_normal_full_uncropped_cool_day_wr_reverse.png",
+      "sha256": "2f0cd1f81f03da6b4a788c60e75e446ff4babf8934cb37281e81565fd5b66049"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t03_normal_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t03_normal_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "24c0f934fc0861c16006188e3c20a9284fd02aa98b0c075751e4bc6c9088b549"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_angry_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_angry_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "e9846837bd4100d3bad47f3f9d06eafa99e80d83de5ca72e9b135af89c14032a"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_happy_full_uncropped_evening_hl_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_happy_full_uncropped_evening_hl_reverse.png",
+      "sha256": "88483d30ef0b7562a8e491560f02ca84c45f788240e2bdf814da45850655e1a4"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "9d9510ed4dfc6345245b1c0719964274ef94ab83614253c3fc4920927c3ec0e6"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "7d3d12107717e46d8b990417fd05f7e801747c18537a6a0fcb019d1c8ed41519"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_wl_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_wl_reverse.png",
+      "sha256": "3eb500645ee072469a522d988fd677881ef0ebdde8af5b96b7e7fd32bff285ab"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_wr_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_wr_reverse.png",
+      "sha256": "51eac3d714989424eb10309de14142badb656bd8d3a5f1b1327446ca1c7bf141"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_normal_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_normal_full_uncropped_day_floor_wl.png",
+      "sha256": "fe0fd8f188de857493e3c128a0aeed2c2a742167cb3ef30080072fb3509fd7ee"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_normal_full_uncropped_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_normal_full_uncropped_day_floor_wr.png",
+      "sha256": "4cc092adb3e6e4d750dbb3ff602aa7ca772e65d6b8b668904c736a6decec3b49"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_normal_full_uncropped_evening_floor_er.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_normal_full_uncropped_evening_floor_er.png",
+      "sha256": "64f6c6673b8cbde77bca1b8b35a2ca9a9f0713b820d4273f33530ee49cd73204"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_normal_full_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_normal_full_uncropped_evening_floor_hl.png",
+      "sha256": "3d43b1e84eba93c408a960f8f42efb47de29be57a60680697dabee27ab09e72c"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_normal_full_uncropped_evening_hl_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_normal_full_uncropped_evening_hl_reverse.png",
+      "sha256": "e718abc2cdf5aeb9f824e61ad4aa1c0969ae87a1ab1c2062b3184a9cefcff73b"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_sad_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_sad_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "6a187549ace48811d4ffebd44c0d0878251968df7ae5a5d810bc1aa0c9fae0e9"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_sad_full_uncropped_cool_day_wr_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_sad_full_uncropped_cool_day_wr_reverse.png",
+      "sha256": "de766d55487abde0f97115c1df8a51bd1725414801130be0ffb6b6ab2263fc94"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_sad_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_sad_full_uncropped_day_floor_wl.png",
+      "sha256": "6d9d533496f8d21772ad455e7dce3a0795cde9c3cb55f05368ad6d463dee0c7c"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t04_surprised_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t04_surprised_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "57bb0da6589ca7919cae3a7097c4b3acae97d57b616e3bfd69c7c60c56ebef37"
+    },
+    {
+      "path": "assets/characters/tamara/tamara_t05_normal_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/tamara/tamara_t05_normal_full_uncropped_day_floor_wl.png",
+      "sha256": "ae6076ed36006824f58d1985dcca46a7ba31a8f70cabc77703eac35292ce54e4"
+    },
+    {
+      "path": "assets/characters/vera/vera_v01_angry_full_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v01_angry_full_uncropped_evening_floor_hl.png",
+      "sha256": "d7774026b5e28a2da0b00277c064b21ebaf1fd8149798cf02a2aae92c222fa0c"
+    },
+    {
+      "path": "assets/characters/vera/vera_v01_normal_full_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v01_normal_full_uncropped_evening_floor_hl.png",
+      "sha256": "ba70ddc82cd973dd5915c2d0af5d5c77914827cb3f2b063db464951b41a6b1a1"
+    },
+    {
+      "path": "assets/characters/vera/vera_v01_sad_full_uncropped_evening_floor_hl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v01_sad_full_uncropped_evening_floor_hl.png",
+      "sha256": "c1c496fbe67808cdf4d35ed5c334c4889f27e891074e292452761093f755df0b"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_angry_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_angry_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "baf076076a62fd06f171466ff3fe850dcfe671fd5be913413cc55d9ee1830ce5"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_happy_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_happy_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "14ab1db385dec48fa30b0edab86a96b6ffb222ac8d68db48b45947bb6dd07391"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "2dbfc2b8e90f10f00eb50c0642f1c42bc1af4b5eb9a41cac21f2131e38e3110b"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "f31b7dac4b91464edd7471846f1749408d7636db4b07fb7496fbfda35f47dafd"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_wr_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_wr_reverse.png",
+      "sha256": "be8bb605a8bb2d8582e86b7056740ca4b6ec4070b3c9c8ea5c7c9e26b94d2090"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_normal_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_normal_full_uncropped_day_floor_wl.png",
+      "sha256": "b7ee73f88cd64f4a479635c1e7604f24dca01c8feccdfd4f263338b70a3de98c"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_normal_full_uncropped_gallery_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_normal_full_uncropped_gallery_evening_floor_el.png",
+      "sha256": "8d3dd847abf79b67f7275763672b97dd3374cbd0e5e3fe1fbcffbcafffe69172"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_normal_full_uncropped_night_floor_nl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_normal_full_uncropped_night_floor_nl.png",
+      "sha256": "d6da125ac30bcd46b803310e99591790a46f3d77042f3f4ef8d1162532c5f40d"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_floor_wl.png",
+      "sha256": "031dcedd15042d8120e2ed4353fc5700b1a9754b7b76dbcbc5aac1817b1316ff"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "0981ee17a433cd7925f04ed39540ae5d123e1de0eb11ff789000a672ed89a4fb"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_wr_reverse.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_wr_reverse.png",
+      "sha256": "d5790cab997de5fa312f2de691935a700016994774c8e972d85cfabb0d3f8b08"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_sad_full_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_sad_full_uncropped_day_floor_wl.png",
+      "sha256": "866c267d64db601a82c8e356950a0602e24fe0f4b1dbd595be6242e121e35f90"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_sad_full_uncropped_gallery_evening_floor_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_sad_full_uncropped_gallery_evening_floor_el.png",
+      "sha256": "c676b29cea74ebf5603ceb8e5391619170138462bc8b299e046645ce65cc85ca"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_surprised_full_uncropped_cool_day_floor_wr.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_surprised_full_uncropped_cool_day_floor_wr.png",
+      "sha256": "12885db9a10077e2e2e0a54476f5b91edccaa1eac43a4a9f749d039be92686c1"
+    },
+    {
+      "path": "assets/characters/vera/vera_v03_surprised_full_uncropped_night_floor_nl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v03_surprised_full_uncropped_night_floor_nl.png",
+      "sha256": "b8dc48ef3a29dc31de641f98240624e63630d999e5a0ec292778e4778a7055f6"
+    },
+    {
+      "path": "assets/characters/vera/vera_v04_reposed_uncropped_day_floor_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v04_reposed_uncropped_day_floor_wl.png",
+      "sha256": "917b5643075737d3b3fbec84ccc7f641ae346d2ef1dd41288575d91bfac67877"
+    },
+    {
+      "path": "assets/characters/vera/vera_v04_reposed_uncropped_dining_day_wl.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v04_reposed_uncropped_dining_day_wl.png",
+      "sha256": "bb067426bebd654eaec8c8a242004c125f63141a272ca3133bc301a789e8e168"
+    },
+    {
+      "path": "assets/characters/vera/vera_v04_reposed_uncropped_dining_evening_el.png",
+      "outside_game": "prototype_dev/final_visual_2026_12_16/retired_runtime_images/20261217_013224_560423/assets/characters/vera/vera_v04_reposed_uncropped_dining_evening_el.png",
+      "sha256": "e1949e5c6252c7026196bbf77bcc762467844e31ed028ae7df45745e185a202b"
+    }
+  ],
+  "all_parsed_branch_actions_preserved": true,
+  "remaining_managed_images": [
+    "assets/backgrounds/BG01.png",
+    "assets/backgrounds/BG03.png",
+    "assets/backgrounds/BG04.png",
+    "assets/backgrounds/BG05.png",
+    "assets/backgrounds/BG06.png",
+    "assets/backgrounds/BG07.png",
+    "assets/backgrounds/BG08.png",
+    "assets/backgrounds/BG09.png",
+    "assets/backgrounds/BG10.png",
+    "assets/backgrounds/BG100.png",
+    "assets/backgrounds/BG101.png",
+    "assets/backgrounds/BG102.png",
+    "assets/backgrounds/BG103.png",
+    "assets/backgrounds/BG104.png",
+    "assets/backgrounds/BG105.png",
+    "assets/backgrounds/BG106.png",
+    "assets/backgrounds/BG107.png",
+    "assets/backgrounds/BG108.png",
+    "assets/backgrounds/BG109.png",
+    "assets/backgrounds/BG11.png",
+    "assets/backgrounds/BG110.png",
+    "assets/backgrounds/BG111.png",
+    "assets/backgrounds/BG112.png",
+    "assets/backgrounds/BG113.png",
+    "assets/backgrounds/BG114.png",
+    "assets/backgrounds/BG115.png",
+    "assets/backgrounds/BG116.png",
+    "assets/backgrounds/BG117.png",
+    "assets/backgrounds/BG118.png",
+    "assets/backgrounds/BG119.png",
+    "assets/backgrounds/BG12.png",
+    "assets/backgrounds/BG120.png",
+    "assets/backgrounds/BG121.png",
+    "assets/backgrounds/BG122.png",
+    "assets/backgrounds/BG13.png",
+    "assets/backgrounds/BG14.png",
+    "assets/backgrounds/BG15.png",
+    "assets/backgrounds/BG151.png",
+    "assets/backgrounds/BG152.png",
+    "assets/backgrounds/BG153.png",
+    "assets/backgrounds/BG154.png",
+    "assets/backgrounds/BG155.png",
+    "assets/backgrounds/BG156.png",
+    "assets/backgrounds/BG157.png",
+    "assets/backgrounds/BG158.png",
+    "assets/backgrounds/BG159.png",
+    "assets/backgrounds/BG16.png",
+    "assets/backgrounds/BG160.png",
+    "assets/backgrounds/BG161.png",
+    "assets/backgrounds/BG162.png",
+    "assets/backgrounds/BG163.png",
+    "assets/backgrounds/BG164.png",
+    "assets/backgrounds/BG165.png",
+    "assets/backgrounds/BG166.png",
+    "assets/backgrounds/BG167.png",
+    "assets/backgrounds/BG168.png",
+    "assets/backgrounds/BG169.png",
+    "assets/backgrounds/BG17.png",
+    "assets/backgrounds/BG170.png",
+    "assets/backgrounds/BG171.png",
+    "assets/backgrounds/BG172.png",
+    "assets/backgrounds/BG18.png",
+    "assets/backgrounds/BG19.png",
+    "assets/backgrounds/BG20.png",
+    "assets/backgrounds/BG203.png",
+    "assets/backgrounds/BG205.png",
+    "assets/backgrounds/BG21.png",
+    "assets/backgrounds/BG213.png",
+    "assets/backgrounds/BG219.png",
+    "assets/backgrounds/BG22.png",
+    "assets/backgrounds/BG220.png",
+    "assets/backgrounds/BG223.png",
+    "assets/backgrounds/BG225.png",
+    "assets/backgrounds/BG226.png",
+    "assets/backgrounds/BG227.png",
+    "assets/backgrounds/BG228.png",
+    "assets/backgrounds/BG23.png",
+    "assets/backgrounds/BG230.png",
+    "assets/backgrounds/BG232.png",
+    "assets/backgrounds/BG24.png",
+    "assets/backgrounds/BG25.png",
+    "assets/backgrounds/BG27.png",
+    "assets/backgrounds/BG28.png",
+    "assets/backgrounds/BG29.png",
+    "assets/backgrounds/BG30.png",
+    "assets/backgrounds/BG31.png",
+    "assets/backgrounds/BG32.png",
+    "assets/backgrounds/BG33.png",
+    "assets/backgrounds/BG34.png",
+    "assets/backgrounds/BG35.png",
+    "assets/backgrounds/BG36.png",
+    "assets/backgrounds/BG37.png",
+    "assets/backgrounds/BG38.png",
+    "assets/backgrounds/BG39.png",
+    "assets/backgrounds/BG40.png",
+    "assets/backgrounds/BG42.png",
+    "assets/backgrounds/BG43.png",
+    "assets/backgrounds/BG44.png",
+    "assets/backgrounds/BG45.png",
+    "assets/backgrounds/BG46.png",
+    "assets/backgrounds/BG47.png",
+    "assets/backgrounds/BG48.png",
+    "assets/backgrounds/BG49.png",
+    "assets/backgrounds/BG50.png",
+    "assets/backgrounds/BG52.png",
+    "assets/backgrounds/BG53.png",
+    "assets/backgrounds/BG54.png",
+    "assets/backgrounds/BG55.png",
+    "assets/backgrounds/BG56.png",
+    "assets/backgrounds/BG57.png",
+    "assets/backgrounds/BG58.png",
+    "assets/backgrounds/BG59.png",
+    "assets/backgrounds/BG60.png",
+    "assets/backgrounds/BG61.png",
+    "assets/backgrounds/BG62.png",
+    "assets/backgrounds/BG63.png",
+    "assets/backgrounds/BG64.png",
+    "assets/backgrounds/BG65.png",
+    "assets/backgrounds/BG66.png",
+    "assets/backgrounds/BG68.png",
+    "assets/backgrounds/BG69.png",
+    "assets/backgrounds/BG70.png",
+    "assets/backgrounds/BG71.png",
+    "assets/backgrounds/BG72.png",
+    "assets/backgrounds/BG74.png",
+    "assets/backgrounds/BG75.png",
+    "assets/backgrounds/BG76.png",
+    "assets/backgrounds/BG77.png",
+    "assets/backgrounds/BG78.png",
+    "assets/backgrounds/BG79.png",
+    "assets/backgrounds/BG80.png",
+    "assets/backgrounds/BG81.png",
+    "assets/backgrounds/BG82.png",
+    "assets/backgrounds/BG84.png",
+    "assets/backgrounds/BG86.png",
+    "assets/backgrounds/BG87.png",
+    "assets/backgrounds/BG88.png",
+    "assets/backgrounds/BG89.png",
+    "assets/backgrounds/BG90.png",
+    "assets/backgrounds/BG91.png",
+    "assets/backgrounds/BG92.png",
+    "assets/backgrounds/BG93.png",
+    "assets/backgrounds/BG95.png",
+    "assets/backgrounds/BG96.png",
+    "assets/backgrounds/BG97.png",
+    "assets/characters/arkady/a01_normal_full_cool_day_wr_reverse.png",
+    "assets/characters/arkady/a01_normal_full_day_wl_reverse.png",
+    "assets/characters/arkady/a01_sad_full_cool_day_wr_reverse.png",
+    "assets/characters/arkady/a01_surprised_full_cool_day_wr_reverse.png",
+    "assets/characters/arkady/a03_angry_full_cool_day_wr_reverse.png",
+    "assets/characters/arkady/arkady_bg16_gallery_evening_happy.png",
+    "assets/characters/arkady/arkady_bg16_gallery_evening_normal.png",
+    "assets/characters/arkady/arkady_bg16_gallery_evening_sad.png",
+    "assets/characters/arkady/arkady_bg21_gallery_morning_angry.png",
+    "assets/characters/arkady/arkady_bg21_gallery_morning_normal.png",
+    "assets/characters/arkady/arkady_bg21_gallery_morning_sad.png",
+    "assets/characters/arkady/arkady_bg21_gallery_morning_surprised.png",
+    "assets/characters/arkady/arkady_bg21_gallery_solo_normal.png",
+    "assets/characters/arkady/arkady_bg21_gallery_solo_sad.png",
+    "assets/characters/arkady/arkady_bg226_single_reverse_bg14_a01_normal.png",
+    "assets/characters/arkady/arkady_bg36_return_with_host_normal.png",
+    "assets/characters/arkady/arkady_bg57_pair_arkady_i01_happy.png",
+    "assets/characters/arkady/arkady_bg57_pair_arkady_i01_normal.png",
+    "assets/characters/arkady/arkady_bg57_pair_arkady_i01_surprised.png",
+    "assets/characters/arkady/arkady_bg60_pair_arkady_i01_normal.png",
+    "assets/characters/arkady/arkady_bg91_breakfast_normal.png",
+    "assets/characters/arkady/arkady_bg91_public_angry.png",
+    "assets/characters/arkady/arkady_bg91_public_normal.png",
+    "assets/characters/arkady/arkady_bg91_public_sad.png",
+    "assets/characters/arkady/arkady_bg91_public_surprised.png",
+    "assets/characters/arkady/arkady_bg91_solo_angry.png",
+    "assets/characters/arkady/arkady_bg91_solo_normal.png",
+    "assets/characters/arkady/arkady_bg91_solo_sad.png",
+    "assets/characters/arkady/arkady_bg91_solo_surprised.png",
+    "assets/characters/arkady/arkady_bg92_dinner_angry.png",
+    "assets/characters/arkady/arkady_bg92_dinner_normal.png",
+    "assets/characters/arkady/arkady_bg92_dinner_sad.png",
+    "assets/characters/arkady/arkady_bg95_hall_happy.png",
+    "assets/characters/arkady/arkady_bg95_hall_normal.png",
+    "assets/characters/arkady/arkady_bg97_office_angry.png",
+    "assets/characters/arkady/arkady_bg97_office_normal.png",
+    "assets/characters/arkady/arkady_bg97_office_sad.png",
+    "assets/characters/arkady/arkady_bg97_office_surprised.png",
+    "assets/characters/ilya/i01_normal_full_cool_day_wr.png",
+    "assets/characters/ilya/i02_sad_full_cool_day_wr.png",
+    "assets/characters/ilya/i04_normal_waist_cool_day_table_wr.png",
+    "assets/characters/ilya/i04_sad_waist_cool_day_table_wr.png",
+    "assets/characters/ilya/ilya_bg01_hall_happy.png",
+    "assets/characters/ilya/ilya_bg01_hall_normal.png",
+    "assets/characters/ilya/ilya_bg04_hall_night_i01_normal.png",
+    "assets/characters/ilya/ilya_bg13_night_walk_normal.png",
+    "assets/characters/ilya/ilya_bg13_nikita_walk_normal.png",
+    "assets/characters/ilya/ilya_bg13_pair_nikita_i01_normal.png",
+    "assets/characters/ilya/ilya_bg13_pair_tamara_i02_normal.png",
+    "assets/characters/ilya/ilya_bg13_pair_tamara_i02_sad.png",
+    "assets/characters/ilya/ilya_bg13_pair_vera_i01_normal.png",
+    "assets/characters/ilya/ilya_bg13_pair_vera_i02_sad.png",
+    "assets/characters/ilya/ilya_bg13_tamara_walk_normal.png",
+    "assets/characters/ilya/ilya_bg14_departure_normal.png",
+    "assets/characters/ilya/ilya_bg18_pair_nikita_i01_normal.png",
+    "assets/characters/ilya/ilya_bg18_pair_nikita_i01_sad.png",
+    "assets/characters/ilya/ilya_bg203_single_reverse_bg13_i02_normal.png",
+    "assets/characters/ilya/ilya_bg203_single_reverse_bg13_i02_sad.png",
+    "assets/characters/ilya/ilya_bg205_single_reverse_bg87_i02_normal.png",
+    "assets/characters/ilya/ilya_bg219_gallery_final_happy.png",
+    "assets/characters/ilya/ilya_bg219_gallery_final_normal.png",
+    "assets/characters/ilya/ilya_bg219_gallery_final_sad.png",
+    "assets/characters/ilya/ilya_bg219_gallery_morning_angry.png",
+    "assets/characters/ilya/ilya_bg219_gallery_morning_normal.png",
+    "assets/characters/ilya/ilya_bg219_gallery_solo_normal.png",
+    "assets/characters/ilya/ilya_bg220_pair_tamara_i01_normal.png",
+    "assets/characters/ilya/ilya_bg220_pair_tamara_i01_normal_table_moved.png",
+    "assets/characters/ilya/ilya_bg220_pair_vera_i01_normal.png",
+    "assets/characters/ilya/ilya_bg220_pair_vera_i01_normal_table_moved.png",
+    "assets/characters/ilya/ilya_bg220_threshold_i03_normal.png",
+    "assets/characters/ilya/ilya_bg220_threshold_i03_normal_table_moved.png",
+    "assets/characters/ilya/ilya_bg223_gallery_evening_happy.png",
+    "assets/characters/ilya/ilya_bg223_gallery_evening_normal.png",
+    "assets/characters/ilya/ilya_bg30_pair_sofya_i01_normal.png",
+    "assets/characters/ilya/ilya_bg30_pair_sofya_i01_sad.png",
+    "assets/characters/ilya/ilya_bg30_pair_sofya_i02_normal.png",
+    "assets/characters/ilya/ilya_bg35_library_solo_i02_normal.png",
+    "assets/characters/ilya/ilya_bg35_library_solo_i03_normal.png",
+    "assets/characters/ilya/ilya_bg35_pair_nikita_i01_normal.png",
+    "assets/characters/ilya/ilya_bg35_pair_nikita_i01_sad.png",
+    "assets/characters/ilya/ilya_bg35_pair_sofya_i02_normal.png",
+    "assets/characters/ilya/ilya_bg35_pair_tamara_clear_normal.png",
+    "assets/characters/ilya/ilya_bg35_pair_tamara_i01_normal.png",
+    "assets/characters/ilya/ilya_bg35_pair_vera_i01_normal.png",
+    "assets/characters/ilya/ilya_bg35_pair_vera_i02_normal.png",
+    "assets/characters/ilya/ilya_bg36_library_solo_i02_normal.png",
+    "assets/characters/ilya/ilya_bg36_library_solo_i03_normal.png",
+    "assets/characters/ilya/ilya_bg36_pair_sofya_i01_normal.png",
+    "assets/characters/ilya/ilya_bg36_pair_sofya_i01_surprised.png",
+    "assets/characters/ilya/ilya_bg36_pair_sofya_i02_normal.png",
+    "assets/characters/ilya/ilya_bg36_pair_sofya_i02_surprised.png",
+    "assets/characters/ilya/ilya_bg36_pair_tamara_i01_normal.png",
+    "assets/characters/ilya/ilya_bg36_pair_vera_i01_normal.png",
+    "assets/characters/ilya/ilya_bg36_return_with_host_normal.png",
+    "assets/characters/ilya/ilya_bg43_library_solo_i03_normal.png",
+    "assets/characters/ilya/ilya_bg43_replay_door_normal.png",
+    "assets/characters/ilya/ilya_bg47_pair_tamara_i01_normal.png",
+    "assets/characters/ilya/ilya_bg49_night_room_normal.png",
+    "assets/characters/ilya/ilya_bg49_night_room_surprised.png",
+    "assets/characters/ilya/ilya_bg57_pair_arkady_i01_happy.png",
+    "assets/characters/ilya/ilya_bg57_pair_arkady_i01_normal.png",
+    "assets/characters/ilya/ilya_bg58_pair_tamara_i01_normal.png",
+    "assets/characters/ilya/ilya_bg58_pair_tamara_i02_normal.png",
+    "assets/characters/ilya/ilya_bg58_pair_tamara_i02_sad.png",
+    "assets/characters/ilya/ilya_bg60_pair_arkady_i01_normal.png",
+    "assets/characters/ilya/ilya_bg60_pair_arkady_i02_normal.png",
+    "assets/characters/ilya/ilya_bg60_pair_tamara_i01_normal.png",
+    "assets/characters/ilya/ilya_bg60_study_solo_normal.png",
+    "assets/characters/ilya/ilya_bg66_pair_tamara_i01_normal.png",
+    "assets/characters/ilya/ilya_bg66_pair_tamara_i01_sad.png",
+    "assets/characters/ilya/ilya_bg66_study_solo_normal.png",
+    "assets/characters/ilya/ilya_bg68_guest_nikita_normal.png",
+    "assets/characters/ilya/ilya_bg68_guest_sofya_normal.png",
+    "assets/characters/ilya/ilya_bg68_guest_tamara_normal.png",
+    "assets/characters/ilya/ilya_bg68_guest_vera_normal.png",
+    "assets/characters/ilya/ilya_bg81_approach_normal.png",
+    "assets/characters/ilya/ilya_bg81_breakfast_normal.png",
+    "assets/characters/ilya/ilya_bg81_private_normal.png",
+    "assets/characters/ilya/ilya_bg81_public_after_vera_normal.png",
+    "assets/characters/ilya/ilya_bg81_public_normal.png",
+    "assets/characters/ilya/ilya_bg81_public_sad.png",
+    "assets/characters/ilya/ilya_bg81_solo_normal.png",
+    "assets/characters/ilya/ilya_bg81_solo_sad.png",
+    "assets/characters/ilya/ilya_bg81_table_return_normal.png",
+    "assets/characters/ilya/ilya_bg82_dinner_normal.png",
+    "assets/characters/ilya/ilya_bg82_dinner_sad.png",
+    "assets/characters/ilya/ilya_bg86_private_normal.png",
+    "assets/characters/ilya/ilya_bg87_pair_nikita_i01_normal.png",
+    "assets/characters/ilya/ilya_bg93_library_normal.png",
+    "assets/characters/ilya/ilya_bg97_office_normal.png",
+    "assets/characters/ilya/ilya_bg97_office_sad.png",
+    "assets/characters/nikita/nikita_bg13_night_walk_normal.png",
+    "assets/characters/nikita/nikita_bg13_nikita_walk_normal.png",
+    "assets/characters/nikita/nikita_bg13_pair_nikita_i01_angry.png",
+    "assets/characters/nikita/nikita_bg13_pair_nikita_i01_normal.png",
+    "assets/characters/nikita/nikita_bg13_pair_nikita_i01_sad.png",
+    "assets/characters/nikita/nikita_bg13_pair_nikita_i01_surprised.png",
+    "assets/characters/nikita/nikita_bg18_gallery_evening_happy.png",
+    "assets/characters/nikita/nikita_bg18_gallery_evening_normal.png",
+    "assets/characters/nikita/nikita_bg18_pair_nikita_i01_angry.png",
+    "assets/characters/nikita/nikita_bg18_pair_nikita_i01_happy.png",
+    "assets/characters/nikita/nikita_bg18_pair_nikita_i01_normal.png",
+    "assets/characters/nikita/nikita_bg18_pair_nikita_i01_sad.png",
+    "assets/characters/nikita/nikita_bg18_pair_nikita_i01_surprised.png",
+    "assets/characters/nikita/nikita_bg220_gallery_morning_normal.png",
+    "assets/characters/nikita/nikita_bg220_gallery_morning_normal_table_moved.png",
+    "assets/characters/nikita/nikita_bg220_gallery_morning_sad.png",
+    "assets/characters/nikita/nikita_bg220_gallery_morning_sad_table_moved.png",
+    "assets/characters/nikita/nikita_bg228_single_reverse_bg14_n03_normal.png",
+    "assets/characters/nikita/nikita_bg228_single_reverse_bg14_n03_sad.png",
+    "assets/characters/nikita/nikita_bg35_pair_nikita_i01_normal.png",
+    "assets/characters/nikita/nikita_bg43_replay_door_normal.png",
+    "assets/characters/nikita/nikita_bg68_guest_nikita_normal.png",
+    "assets/characters/nikita/nikita_bg87_pair_nikita_i01_normal.png",
+    "assets/characters/nikita/nikita_bg87_pair_nikita_i01_sad.png",
+    "assets/characters/nikita/nikita_bg89_breakfast_normal.png",
+    "assets/characters/nikita/nikita_bg89_breakfast_sad.png",
+    "assets/characters/nikita/nikita_bg89_breakfast_surprised.png",
+    "assets/characters/nikita/nikita_bg89_public_angry.png",
+    "assets/characters/nikita/nikita_bg89_public_normal.png",
+    "assets/characters/nikita/nikita_bg89_public_sad.png",
+    "assets/characters/nikita/nikita_bg89_public_surprised.png",
+    "assets/characters/nikita/nikita_bg89_solo_angry.png",
+    "assets/characters/nikita/nikita_bg89_solo_normal.png",
+    "assets/characters/nikita/nikita_bg89_solo_sad.png",
+    "assets/characters/nikita/nikita_bg90_dinner_happy.png",
+    "assets/characters/nikita/nikita_bg90_dinner_normal.png",
+    "assets/characters/nikita/nikita_bg90_dinner_surprised.png",
+    "assets/characters/nikita/nikita_bg96_landing_happy.png",
+    "assets/characters/nikita/nikita_bg96_landing_normal.png",
+    "assets/characters/nikita/nikita_bg96_landing_surprised.png",
+    "assets/characters/sofia/sofya_bg18_gallery_evening_happy.png",
+    "assets/characters/sofia/sofya_bg18_gallery_evening_normal.png",
+    "assets/characters/sofia/sofya_bg203_single_reverse_bg14_s01_normal.png",
+    "assets/characters/sofia/sofya_bg220_gallery_morning_angry.png",
+    "assets/characters/sofia/sofya_bg220_gallery_morning_angry_table_moved.png",
+    "assets/characters/sofia/sofya_bg220_gallery_morning_normal.png",
+    "assets/characters/sofia/sofya_bg220_gallery_morning_normal_table_moved.png",
+    "assets/characters/sofia/sofya_bg220_gallery_solo_normal.png",
+    "assets/characters/sofia/sofya_bg220_gallery_solo_normal_table_moved.png",
+    "assets/characters/sofia/sofya_bg227_landing_happy.png",
+    "assets/characters/sofia/sofya_bg227_landing_normal.png",
+    "assets/characters/sofia/sofya_bg30_pair_sofya_i01_angry.png",
+    "assets/characters/sofia/sofya_bg30_pair_sofya_i01_happy.png",
+    "assets/characters/sofia/sofya_bg30_pair_sofya_i01_normal.png",
+    "assets/characters/sofia/sofya_bg30_pair_sofya_i01_sad.png",
+    "assets/characters/sofia/sofya_bg30_pair_sofya_i01_surprised.png",
+    "assets/characters/sofia/sofya_bg35_pair_sofya_i01_normal.png",
+    "assets/characters/sofia/sofya_bg36_pair_sofya_i01_normal.png",
+    "assets/characters/sofia/sofya_bg68_guest_sofya_normal.png",
+    "assets/characters/sofia/sofya_bg89_breakfast_normal.png",
+    "assets/characters/sofia/sofya_bg89_public_angry.png",
+    "assets/characters/sofia/sofya_bg89_public_normal.png",
+    "assets/characters/sofia/sofya_bg89_public_sad.png",
+    "assets/characters/sofia/sofya_bg89_public_surprised.png",
+    "assets/characters/sofia/sofya_bg89_solo_normal.png",
+    "assets/characters/sofia/sofya_bg89_table_return_normal.png",
+    "assets/characters/sofia/sofya_bg90_dinner_normal.png",
+    "assets/characters/tamara/t04_normal_full_cool_day_wr_reverse.png",
+    "assets/characters/tamara/tamara_bg13_pair_tamara_i01_angry.png",
+    "assets/characters/tamara/tamara_bg13_pair_tamara_i01_normal.png",
+    "assets/characters/tamara/tamara_bg13_pair_tamara_i01_sad.png",
+    "assets/characters/tamara/tamara_bg13_tamara_walk_normal.png",
+    "assets/characters/tamara/tamara_bg213_hall_reverse_bg01_t04_happy.png",
+    "assets/characters/tamara/tamara_bg213_hall_reverse_bg01_t04_normal.png",
+    "assets/characters/tamara/tamara_bg21_gallery_morning_normal.png",
+    "assets/characters/tamara/tamara_bg21_gallery_morning_surprised.png",
+    "assets/characters/tamara/tamara_bg21_gallery_solo_normal.png",
+    "assets/characters/tamara/tamara_bg220_pair_tamara_i01_normal.png",
+    "assets/characters/tamara/tamara_bg220_pair_tamara_i01_normal_table_moved.png",
+    "assets/characters/tamara/tamara_bg220_threshold_t01_normal.png",
+    "assets/characters/tamara/tamara_bg220_threshold_t01_normal_table_moved.png",
+    "assets/characters/tamara/tamara_bg220_threshold_t04_normal.png",
+    "assets/characters/tamara/tamara_bg220_threshold_t04_normal_table_moved.png",
+    "assets/characters/tamara/tamara_bg225_single_reverse_bg13_t01_normal.png",
+    "assets/characters/tamara/tamara_bg225_single_reverse_bg13_t04_normal.png",
+    "assets/characters/tamara/tamara_bg225_single_reverse_bg13_t04_sad.png",
+    "assets/characters/tamara/tamara_bg225_single_reverse_bg14_t01_normal.png",
+    "assets/characters/tamara/tamara_bg35_library_solo_t04_normal.png",
+    "assets/characters/tamara/tamara_bg35_pair_tamara_clear_normal.png",
+    "assets/characters/tamara/tamara_bg35_pair_tamara_i01_normal.png",
+    "assets/characters/tamara/tamara_bg36_pair_tamara_i01_normal.png",
+    "assets/characters/tamara/tamara_bg43_library_solo_t04_normal.png",
+    "assets/characters/tamara/tamara_bg47_pair_tamara_i01_normal.png",
+    "assets/characters/tamara/tamara_bg58_pair_tamara_i01_normal.png",
+    "assets/characters/tamara/tamara_bg58_pair_tamara_i01_sad.png",
+    "assets/characters/tamara/tamara_bg58_study_solo_normal.png",
+    "assets/characters/tamara/tamara_bg60_pair_tamara_i01_normal.png",
+    "assets/characters/tamara/tamara_bg66_pair_tamara_i01_normal.png",
+    "assets/characters/tamara/tamara_bg66_study_solo_normal.png",
+    "assets/characters/tamara/tamara_bg68_guest_tamara_normal.png",
+    "assets/characters/tamara/tamara_bg89_breakfast_normal.png",
+    "assets/characters/tamara/tamara_bg89_public_angry.png",
+    "assets/characters/tamara/tamara_bg89_public_normal.png",
+    "assets/characters/tamara/tamara_bg89_public_sad.png",
+    "assets/characters/tamara/tamara_bg89_public_surprised.png",
+    "assets/characters/tamara/tamara_bg89_solo_normal.png",
+    "assets/characters/tamara/tamara_bg90_dinner_happy.png",
+    "assets/characters/tamara/tamara_bg90_dinner_normal.png",
+    "assets/characters/vera/v01_normal_full_cool_day_wr_reverse.png",
+    "assets/characters/vera/v03_normal_full_cool_day_wr_reverse.png",
+    "assets/characters/vera/v03_sad_full_cool_day_wr_reverse.png",
+    "assets/characters/vera/v05_normal_full_cool_day_floor_wr.png",
+    "assets/characters/vera/vera_bg04_hall_night_v03_normal.png",
+    "assets/characters/vera/vera_bg04_hall_night_v03_surprised.png",
+    "assets/characters/vera/vera_bg13_pair_vera_i01_normal.png",
+    "assets/characters/vera/vera_bg13_pair_vera_i01_sad.png",
+    "assets/characters/vera/vera_bg13_pair_vera_i01_surprised.png",
+    "assets/characters/vera/vera_bg219_gallery_final_angry.png",
+    "assets/characters/vera/vera_bg219_gallery_final_happy.png",
+    "assets/characters/vera/vera_bg219_gallery_final_normal.png",
+    "assets/characters/vera/vera_bg219_gallery_final_sad.png",
+    "assets/characters/vera/vera_bg219_gallery_morning_angry.png",
+    "assets/characters/vera/vera_bg219_gallery_morning_normal.png",
+    "assets/characters/vera/vera_bg219_gallery_morning_sad.png",
+    "assets/characters/vera/vera_bg220_pair_vera_i01_normal.png",
+    "assets/characters/vera/vera_bg220_pair_vera_i01_normal_table_moved.png",
+    "assets/characters/vera/vera_bg220_pair_vera_i01_sad.png",
+    "assets/characters/vera/vera_bg220_pair_vera_i01_sad_table_moved.png",
+    "assets/characters/vera/vera_bg223_gallery_evening_normal.png",
+    "assets/characters/vera/vera_bg223_gallery_evening_sad.png",
+    "assets/characters/vera/vera_bg35_pair_vera_i01_normal.png",
+    "assets/characters/vera/vera_bg35_pair_vera_i01_sad.png",
+    "assets/characters/vera/vera_bg36_pair_vera_i01_normal.png",
+    "assets/characters/vera/vera_bg36_return_with_host_normal.png",
+    "assets/characters/vera/vera_bg68_guest_vera_normal.png",
+    "assets/characters/vera/vera_bg81_approach_normal.png",
+    "assets/characters/vera/vera_bg81_breakfast_normal.png",
+    "assets/characters/vera/vera_bg81_breakfast_sad.png",
+    "assets/characters/vera/vera_bg81_private_normal.png",
+    "assets/characters/vera/vera_bg81_public_angry.png",
+    "assets/characters/vera/vera_bg81_public_normal.png",
+    "assets/characters/vera/vera_bg81_public_sad.png",
+    "assets/characters/vera/vera_bg81_public_surprised.png",
+    "assets/characters/vera/vera_bg82_dinner_angry.png",
+    "assets/characters/vera/vera_bg82_dinner_happy.png",
+    "assets/characters/vera/vera_bg82_dinner_normal.png",
+    "assets/characters/vera/vera_bg82_dinner_sad.png",
+    "assets/characters/vera/vera_bg86_private_normal.png",
+    "assets/characters/vera/vera_bg86_private_sad.png",
+    "assets/characters/vera/vera_bg93_library_normal.png",
+    "assets/characters/vera/vera_bg93_library_sad.png",
+    "assets/characters/vera/vera_bg95_hall_angry.png",
+    "assets/characters/vera/vera_bg95_hall_normal.png",
+    "assets/characters/vera/vera_bg95_hall_sad.png"
+  ]
+}

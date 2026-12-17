@@ -1,0 +1,346 @@
+{
+  "entry": {
+    "ids": [
+      "BG01"
+    ],
+    "aspect": 0.7076,
+    "actors": {
+      "Илья": {
+        "world": [
+          2.05,
+          0,
+          3.01
+        ],
+        "height": 1.8,
+        "head": {
+          "x": 0.3721,
+          "y": 0.2024,
+          "depth": 2.613
+        },
+        "feet": {
+          "x": 0.387,
+          "y": 0.836,
+          "depth": 2.9581
+        },
+        "stageHeightX": -0.08,
+        "projectedHeight": 0.6336,
+        "fullyFramed": true
+      },
+      "Тамара": {
+        "world": [
+          2.15,
+          0,
+          2.48
+        ],
+        "height": 1.692,
+        "head": {
+          "x": 0.6641,
+          "y": 0.2427,
+          "depth": 2.529
+        },
+        "feet": {
+          "x": 0.6455,
+          "y": 0.8555,
+          "depth": 2.8534
+        },
+        "stageHeightX": 0.103,
+        "projectedHeight": 0.6128,
+        "fullyFramed": true
+      }
+    }
+  },
+  "gallery": {
+    "ids": [
+      "BG04",
+      "BG95",
+      "BG203"
+    ],
+    "aspect": 0.7076,
+    "actors": {
+      "Вера": {
+        "world": [
+          3.66,
+          0,
+          2.07
+        ],
+        "height": 1.737,
+        "head": {
+          "x": 0.3176,
+          "y": 0.1644,
+          "depth": 2.1031
+        },
+        "feet": {
+          "x": 0.349,
+          "y": 0.8445,
+          "depth": 2.5403
+        },
+        "stageHeightX": -0.1068,
+        "projectedHeight": 0.6801,
+        "fullyFramed": true
+      },
+      "Аркадий": {
+        "world": [
+          3.75,
+          0,
+          2.65
+        ],
+        "height": 1.836,
+        "head": {
+          "x": 0.6802,
+          "y": 0.1221,
+          "depth": 2.1574
+        },
+        "feet": {
+          "x": 0.6484,
+          "y": 0.8267,
+          "depth": 2.6195
+        },
+        "stageHeightX": 0.105,
+        "projectedHeight": 0.7046,
+        "fullyFramed": true
+      }
+    }
+  },
+  "furnitureWide": {
+    "ids": [
+      "BG225"
+    ],
+    "aspect": 0.6667,
+    "actors": {
+      "Илья": {
+        "world": [
+          3.34,
+          0,
+          3.04
+        ],
+        "height": 1.8,
+        "head": {
+          "x": 0.367,
+          "y": 0.3504,
+          "depth": 1.7592
+        },
+        "feet": {
+          "x": 0.3896,
+          "y": 0.7373,
+          "depth": 2.1205
+        },
+        "stageHeightX": -0.0736,
+        "projectedHeight": 0.3869,
+        "fullyFramed": true
+      },
+      "Тамара": {
+        "world": [
+          2.56,
+          0,
+          3.08
+        ],
+        "height": 1.692,
+        "head": {
+          "x": 0.6468,
+          "y": 0.3794,
+          "depth": 1.8567
+        },
+        "feet": {
+          "x": 0.6241,
+          "y": 0.7261,
+          "depth": 2.1963
+        },
+        "stageHeightX": 0.0827,
+        "projectedHeight": 0.3467,
+        "fullyFramed": true
+      }
+    }
+  },
+  "furnitureOblique": {
+    "ids": [
+      "BG226"
+    ],
+    "aspect": 0.6667,
+    "actors": {
+      "Илья": {
+        "world": [
+          2.03,
+          0,
+          3
+        ],
+        "height": 1.8,
+        "head": {
+          "x": 0.2529,
+          "y": 0.2876,
+          "depth": 1.6363
+        },
+        "feet": {
+          "x": 0.3271,
+          "y": 0.7968,
+          "depth": 2.3391
+        },
+        "stageHeightX": -0.1153,
+        "projectedHeight": 0.5092,
+        "fullyFramed": true
+      },
+      "Аркадий": {
+        "world": [
+          1.29,
+          0,
+          3.08
+        ],
+        "height": 1.836,
+        "head": {
+          "x": 0.6674,
+          "y": 0.2706,
+          "depth": 1.7269
+        },
+        "feet": {
+          "x": 0.6183,
+          "y": 0.7727,
+          "depth": 2.4437
+        },
+        "stageHeightX": 0.0789,
+        "projectedHeight": 0.5021,
+        "fullyFramed": true
+      }
+    }
+  },
+  "stair": {
+    "ids": [
+      "BG227"
+    ],
+    "aspect": 0.6667,
+    "actors": {
+      "Тамара": {
+        "world": [
+          1.51,
+          0,
+          2.04
+        ],
+        "height": 1.692,
+        "head": {
+          "x": 0.1962,
+          "y": 0.2088,
+          "depth": 1.481
+        },
+        "feet": {
+          "x": 0.2821,
+          "y": 0.7835,
+          "depth": 2.0643
+        },
+        "stageHeightX": -0.1453,
+        "projectedHeight": 0.5747,
+        "fullyFramed": true
+      },
+      "Никита": {
+        "world": [
+          2.02,
+          0,
+          1.95
+        ],
+        "height": 1.773,
+        "head": {
+          "x": 0.5273,
+          "y": 0.1742,
+          "depth": 1.5253
+        },
+        "feet": {
+          "x": 0.5195,
+          "y": 0.7659,
+          "depth": 2.1365
+        },
+        "stageHeightX": 0.013,
+        "projectedHeight": 0.5917,
+        "fullyFramed": true
+      },
+      "Софья": {
+        "world": [
+          2.44,
+          0,
+          2.01
+        ],
+        "height": 1.719,
+        "head": {
+          "x": 0.8,
+          "y": 0.1962,
+          "depth": 1.4775
+        },
+        "feet": {
+          "x": 0.7141,
+          "y": 0.782,
+          "depth": 2.0702
+        },
+        "stageHeightX": 0.1427,
+        "projectedHeight": 0.5858,
+        "fullyFramed": true
+      }
+    }
+  },
+  "stairDay": {
+    "ids": [
+      "BG228"
+    ],
+    "aspect": 0.6667,
+    "actors": {
+      "Тамара": {
+        "world": [
+          1.51,
+          0,
+          2.04
+        ],
+        "height": 1.692,
+        "head": {
+          "x": 0.2111,
+          "y": 0.2169,
+          "depth": 1.5127
+        },
+        "feet": {
+          "x": 0.2901,
+          "y": 0.7842,
+          "depth": 2.0813
+        },
+        "stageHeightX": -0.1399,
+        "projectedHeight": 0.5673,
+        "fullyFramed": true
+      },
+      "Никита": {
+        "world": [
+          2.02,
+          0,
+          1.95
+        ],
+        "height": 1.773,
+        "head": {
+          "x": 0.5377,
+          "y": 0.1817,
+          "depth": 1.5333
+        },
+        "feet": {
+          "x": 0.5271,
+          "y": 0.7727,
+          "depth": 2.1291
+        },
+        "stageHeightX": 0.0181,
+        "projectedHeight": 0.591,
+        "fullyFramed": true
+      },
+      "Софья": {
+        "world": [
+          2.44,
+          0,
+          2.01
+        ],
+        "height": 1.719,
+        "head": {
+          "x": 0.8108,
+          "y": 0.2026,
+          "depth": 1.4648
+        },
+        "feet": {
+          "x": 0.7229,
+          "y": 0.794,
+          "depth": 2.0425
+        },
+        "stageHeightX": 0.1486,
+        "projectedHeight": 0.5914,
+        "fullyFramed": true
+      }
+    }
+  }
+}

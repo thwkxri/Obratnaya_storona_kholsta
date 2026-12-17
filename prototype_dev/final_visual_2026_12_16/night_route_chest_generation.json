@@ -1,0 +1,20 @@
+[
+  {
+    "id": "BG53",
+    "prompt": "Repaint entire portrait visual-novel object shot. Use reference1 for SAME daylight bedroom desk, window, lamp, clock, books, simple chair, soft wood/paint style. Replace impossible two-room winding map on the paper with NIKITA'S HAND-DRAWN ROUTE NOTES, a clear honest schematic, not a detailed made-up complete floor plan. One centered cream sheet, readable at phone scale. At TOP of sheet a small graphite plan of JUST THE ENTRANCE HALL exactly from ref2: horizontal rectangle; WEST entrance opening on left by lower stairs; EAST gallery door on right lower part (label «Галерея»); upper/north L-shaped stairs with short flight near left then turning right; along lower/south wall three small footprints in correct order left-to-right «столик», «скамья», «сундук». Keep drawing very simple, no technical camera arrows, no extra doors or passages placed on that plan. Below plan, a separate hand-written numbered route joined by dashed arrows (no line through a wall): «1. Спустился по лестнице» → «2. Заглянул в кабинет» → «3. Остановился у библиотеки». Small header «Со слов Никиты». These are sequential route NOTES, do not depict unspecified physical door positions or any trip into gallery, no invented transfer, no culprit footprints. Handwritten legible clean Cyrillic, elegant restrained graphite rather than technical glyph clutter. Page dominates center, all letters and diagram inside central78% width, unobscured by UI lower area. Vertical portrait 992x1586 framing. No people, no pasted overlay. One coherent painting over desk scene. Ref2 is hall geometry guide only, not art style.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG53.png",
+      "D:/programming/Kurs_KG/prototype_dev/final_visual_2026_12_16/hall/hall_plan.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-14c1fbc6-2d7d-4a4b-bb1d-d57a8a1251d8.png"
+  },
+  {
+    "id": "BG08",
+    "prompt": "Repaint the ENTIRE same inspection scene on a taller VERTICAL PORTRAIT canvas, 992 pixels wide and 1586 pixels tall aspect 5:8, with generous uncropped margins on both sides. Keep the EXACT same dark rectangular closed chest, center brass keyhole, four short square feet, blue floral tied bundle and cream/red checked parcel in the same hall position beside the left end of the bench, and visible coat hem at right as reference. Step back slightly from the chest so all four edges of tabletop and the parcels are visible, chest occupies only70% of image WIDTH. The paper/parcel objects must stay inside central80% width. Include more blue-grey upper wallpaper and gray stone floor below, naturally continuing the perspective. Purpose is complete readable composition on a tall phone, no cut-off chest left edge or half-parcel. Chest stays on south wall next to bench/rack, no entrance door, console, lamp, picture or stairs invented here. Same cool overcast DAY, same wood richness/lighting/contact shadows, coherent painterly realism, one whole illustration. No collage, no borders or UI, no people, no open lid. Portrait as game BG03, not a square enlargement.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG08.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG03.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-61af7ec2-7d7a-4bd0-b4b5-648c8dc1d7f7.png"
+  }
+]

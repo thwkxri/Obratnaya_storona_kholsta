@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "frames": 2,
+  "records": [
+    {
+      "viewport": "mobile",
+      "id": "BG11",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG11",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG12",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG12",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    }
+  ]
+}

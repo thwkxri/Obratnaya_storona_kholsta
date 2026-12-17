@@ -1,10 +1,10 @@
 """Compile the complete v9 staging script into the teacher's unmodified DSL."""
 from pathlib import Path
-import re, json, hashlib
+import re, json, hashlib, subprocess
 from PIL import Image, ImageChops, ImageDraw
 from functools import lru_cache
 from scene_staging import (
-    CONVERSATION_VIEWS, DINING_FOCUS, DINING_HEAD_SHOTS, DINING_VIEWS, FLOOR_MARKS, FULL_SOURCE_WIDTH,
+    CONVERSATION_VIEWS, DINING_DAY, DINING_EVENING, DINING_FOCUS, DINING_HEAD_SHOTS, DINING_VIEWS, FLOOR_MARKS, FULL_SOURCE_WIDTH,
     GROUND_PAD, LOW_TABLE, LOW_TABLE_EXTRA_ROWS, ROOM_LIGHT_KEYS, SOURCE_HEIGHT, STANDING_HEIGHT,
     SEATED_POSES, SEATED_ROWS, TABLE_VIEWS, dialogue_camera, framing_for, grade_character,
     lighting_for, seated_camera, seated_crop_bottom, silhouette_floor, table_seat,
@@ -14,6 +14,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DEV = ROOT / 'prototype_dev'
 SRC = DEV / 'scenario_v9'
 GAME = ROOT / 'game'
+GALLERY_DEV=DEV/'house_audit_2026_12_14'
+GALLERY_PROJECTIONS=json.loads((GALLERY_DEV/'geometry/projections.json').read_text('utf8'))
+HALL_PROJECTIONS=json.loads((DEV/'final_visual_2026_12_16/hall/hall_projections.json').read_text('utf8'))
+GALLERY_VIEWS={'BG15':'wide','BG16':'north','BG18':'south','BG19':'wide','BG21':'north',
+               'BG24':'threshold','BG30':'measure','BG219':'window','BG220':'south','BG223':'window','BG230':'south','BG232':'threshold'}
 PEOPLE = {
     'Илья': ('ilya', 'ilya_sokolov', '#B7CCDC'),
     'Аркадий': ('arkady', 'arkady_vorontsov', '#BED0B0'),
@@ -44,6 +49,12 @@ def resolve_asset(name,pose,emotion,crop):
     cid,folder,_=PEOPLE[name]
     short={'sofya':'sofia'}.get(cid,cid)
     source=None
+    if key=='a01_sad_full':
+        source=DEV/'december_art/arkady_quiet_sad.png'
+        ASSETS[key]=dict(ASSETS['a01_normal_full'],emotion=emotion,resource_key=key,
+                         path=f'assets/characters/arkady/{key}.png',source_file=str(source.relative_to(ROOT)),
+                         sha256=hashlib.sha256(source.read_bytes()).hexdigest(),resolution='december_derivative')
+        return ASSETS[key]
     bank=SOURCE_BANK.get((name,pose,emotion))
     if bank:
         _,a=bank
@@ -102,11 +113,13 @@ def placement(resource_key, framing, camera):
             gain=mark.projection*STANDING_HEIGHT[asset['character']]/SOURCE_HEIGHT
             top=mark.y-gain*silhouette_floor(source)
             height+=GROUND_PAD
-            x=mark.x
+            x=mark.x+WALK_X.get(asset['character'],0)
         else:
-            gain=1.39/SOURCE_HEIGHT
-            top=max(.142, .994-gain*height)
-            x=mark.x/2 if mark else 0
+            # Fixed three-quarter portrait, with the same eye line for all
+            # expressions. Full sources let the dialogue cover the lower crop.
+            gain=1.20/SOURCE_HEIGHT
+            top=.135
+            x=SOLO_MARKS[asset['character']][1]
         scale=gain*height/.85
         focusx=.5-x/(gain*width)
     # The engine draws the sprite at .85 * scale times the stage height.
@@ -114,8 +127,7 @@ def placement(resource_key, framing, camera):
     return f'pos=center focusx={focusx:.6f} focusy={focusy:.6f} scale={scale:.6f}'
 
 
-def lit_asset(asset, lighting, camera, grounded=False):
-    if asset['character']=='Никита' and lighting in {'day','cool_day','evening'}:lighting='day'
+def lit_asset(asset, lighting, camera, grounded=False, reverse=False):
     suffix='_'+lighting
     room_light=ROOM_LIGHT_KEYS.get(camera)
     if asset['pose'] in SEATED_POSES:
@@ -127,22 +139,143 @@ def lit_asset(asset, lighting, camera, grounded=False):
         suffix += '_floor'
     if room_light:
         suffix += '_'+room_light
+    if reverse: suffix += '_reverse'
     key=asset['resource_key']+suffix
     if key not in ASSETS:
         path=Path(asset['path'])
-        ASSETS[key]=dict(asset,resource_key=key,lighting=lighting,grounded=grounded,room_light=room_light,
+        ASSETS[key]=dict(asset,resource_key=key,reverse=reverse,lighting=lighting,grounded=grounded,room_light=room_light,
                          path=path.with_stem(path.stem+suffix).as_posix())
         if asset['pose'] in SEATED_POSES:
             folder,source_asset=SOURCE_BANK[(asset['character'],asset['pose'],asset['emotion'])]
             top=next(e['crop_box'][1] for e in source_asset['exports'] if e['crop']=='waist')
             row=SEATED_ROWS[asset['pose']]+(LOW_TABLE_EXTRA_ROWS if camera==LOW_TABLE else 0)
+            if asset['pose']=='N04' and camera in ('BG89','BG90'):
+                row=890
             ASSETS[key]['seating']={'full':str(Path('characters')/folder/'staging_v1'/source_asset['full']),
                                    'top':top,'row':row,'slope':table_seat(asset['pose'],camera).slope,
                                    'mirrored':camera in DINING_HEAD_SHOTS.values()}
     return key
 
 
+# Reverse angles are separate paintings. They are never used as room or
+# clue identifiers, so reading the notebook cannot change the scene.
+REVERSES = {
+    # id: (description, exposure, light direction)
+    201: ('Кабинет: резервный ID единого дневного вида', 'day','wl'),
+    203: ('Холл: от входа к лестнице','cool_day','wr'),
+    204: ('Библиотека: вдоль книжных полок','day','wl'),
+    205: ('Комната Ильи: от двери к изножью и письменному столу','cool_day','wl'),
+    207: ('Холл: от галереи обратно к входной двери ночью','night','nr'),
+    208: ('Кабинет: резервный ID единого вечернего вида','evening','el'),
+    210: ('Холл: от лестницы в сторону прохода вечером','evening','hl'),
+    211: ('Библиотека: вдоль полок ночью','night','nl'),
+    213: ('Холл: справа от входной двери у перил','evening','hl'),
+    215: ('Комната Ильи: обратный вид к изножью вечером','evening','el'),
+    219: ('Галерея: у окна утром','cool_day','wl'),
+    220: ('Галерея: стенд с каталогом утром','cool_day','wr'),
+    222: ('Библиотека: от стола на дверь','day','wr'),
+    223: ('Галерея: у окна вечером','evening','el'),
+    225: ('Холл: южная стена с сундуком, банкеткой и консолью','cool_day','wr'),
+    226: ('Холл: косой вид на консоль и входное остекление','cool_day','wl'),
+    227: ('Холл: вид со стороны окна на нижний пролёт','evening','hl'),
+    229: ('Холл: открытая входная дверь от консоли','cool_day','wl'),
+    230: ('Галерея: южный вид после перестановки рабочего столика','cool_day','wr'),
+    232: ('Галерея: с порога после перестановки рабочего столика','cool_day','wl'),
+    228: ('Холл: дневной свет у нижней ступени','cool_day','wl'),
+}
+REVERSE_VIEWS={'BG'+str(i):row for i,row in REVERSES.items()}
+ROOM_LIGHT_KEYS.update({k:v[2] for k,v in REVERSE_VIEWS.items()})
+
+# A wide view establishes both places. The reverse looks past the other
+# actor at one mark. Stay on the same side of the line of action.
+COVERAGE={
+    'BG96': {'Софья':227},
+    'BG01': {'Тамара':213,'Никита':96},
+    'BG13': {'Илья':203,'Тамара':225},
+    'BG14': {'Тамара':225,'Аркадий':226,'Софья':203,'Никита':228},
+    'BG15': {'Илья':18,'Софья':18}, 'BG16': {'Илья':18,'Софья':18},
+    'BG18': {'Илья':223},
+    'BG19': {'Илья':220,'Софья':220}, 'BG21': {'Илья':220,'Софья':220},
+    'BG24': {'Илья':203}, 'BG30': {'Илья':219,'Софья':220,'Вера':219},
+    # Library dialogue stays on the established centre camera. The former
+    # independent reverses invented another room and displaced furniture.
+    'BG47': {'Илья':215}, 'BG87': {'Илья':205},
+    'BG70': {'Илья':82}, 'BG74': {'Илья':81,'Никита':89},
+    'BG75': {'Илья':81,'Софья':89},
+    'BG78': {'Софья':89},'BG79': {'Софья':89},
+    'BG81': {'Вера':81}, 'BG82': {'Вера':82}, 'BG86': {'Вера':86},
+    'BG89': {'Софья':89,'Тамара':89}, 'BG90': {'Софья':90,'Тамара':90},
+}
+
+def reverse_pan(camera,name):
+    if camera=='BG210': return 1.09,-.042
+    if camera=='BG213': return 1.14,-.043
+    if camera=='BG18': return 1.18,.012
+    if camera in ('BG221','BG224'):
+        return 1.36,-.093
+    if camera in ('BG214','BG218'):
+        return (1.29,.085) if name=='Никита' else (1.25,.079)
+    return {'Илья':(1.09,-.022),'Вера':(1.12,.032),'Никита':(1.16,-.042),
+            'Софья':(1.10,.016),'Тамара':(1.19,-.046),'Аркадий':(1.08,.005)}[name]
+
+def reverse_portrait(asset,camera,pose,scene,mirror):
+    name=asset['character']
+    number=COVERAGE.get(camera,{}).get(name)
+    if not number or (camera=='BG36' and name=='Илья' and scene!='single'):
+        return None
+    target=f'BG{number:02}'
+    seated=pose in SEATED_POSES
+    if target in DINING_VIEWS:
+        # A camera from the centre of the dining room still sees the table.
+        # Keep each floor mark beside that person's actual chair.
+        if seated and name != 'Тамара':
+            return group_portrait(asset,camera,'solo')
+        seat=table_seat(DINERS.get(name,'S04'),target)
+        height=.600 if name=='Илья' else .643*STANDING_HEIGHT[name]
+        layer=actor_layer(name,pose,asset['emotion'],target,seat.x,.245,height,
+                          seat.rim_y,mirrored=mirror)
+        return register_table_portrait(asset,target,scene+'_reverse_'+camera.lower()+'_'+pose.lower(),[layer])
+    if pose in ('I03','I05'): pose='I02'
+    if pose=='N05': pose='N03'
+    if pose in ('S02','S05'): pose='S03'
+    if pose in ('T02','T03','T05'): pose='T04'
+    # Keep the seat and any adjacent empty space below the dialogue panel.
+    height=1.42 if seated else (.96 if target in ('BG221','BG224') else 1.12)
+    if target in ('BG210','BG213','BG227'): height=1.01
+    x=(-.035 if name=='Илья' else .034)+reverse_pan(target,name)[1]
+    if pose=='turn_left': mirror=False
+    if pose=='I04': x+=.065
+    if pose=='S04':
+        x-=.06
+        height=1.56
+    if pose in ('V04','S04'): mirror=False
+    top={'S04':.075,'I04':.092}.get(pose,.134)
+    layer=actor_layer(name,pose,asset['emotion'],target,x,top,height,mirrored=mirror)
+    return register_table_portrait(asset,target,scene+'_reverse_'+camera.lower()+'_'+pose.lower(),[layer])
+
 def staged_portrait(asset, bg):
+    if bg in ('BG04','BG05'):
+        # The library latch is its own close-up. Replies return to the
+        # established night view of the stairs and closed gallery door.
+        name=asset['character']
+        return room_group(asset,'BG04',[(name,asset['pose'],(-.09 if name=='Илья' else .085,.25,.54))],
+                          'hall_night_'+asset['pose'].lower())
+    if bg in ('BG31','BG35','BG36','BG42','BG43') and asset['pose'] not in SEATED_POSES:
+        return room_group(asset,bg,[(asset['character'],asset['pose'],(0.,.25,.54))],
+                          'library_solo_'+asset['pose'].lower())
+    if bg in ('BG57','BG58','BG60','BG66') and asset['pose'] not in SEATED_POSES:
+        layer=actor_layer(asset['character'],asset['pose'],asset['emotion'],bg,0,0,.435)
+        return register_table_portrait(asset,bg,'study_solo',[layer])
+    if bg=='BG49':
+        return room_group(asset,bg,[(asset['character'],'I02',(0.,.24,.72))],'night_room')
+    # A standalone answer at the dining table uses the same fixed seats as
+    # the surrounding conversation. Source pose tags must not introduce a
+    # foreground standing portrait between two seated shots.
+    if bg in (DINING_DAY | DINING_EVENING) and asset['character']=='Тамара':
+        return group_portrait(asset,bg,'solo')
+    if bg in (DINING_DAY | DINING_EVENING) and asset['character'] in DINERS:
+        seated=resolve_asset(asset['character'],DINERS[asset['character']],asset['emotion'],'waist')
+        return group_portrait(seated,bg,'solo')
     if asset['pose'] in SEATED_POSES and seated_camera(asset['pose'],bg) is None:
         # Corridors, the gallery door and the epilogue have no seat at this mark.
         # Keep the speaking character and emotion from the approved artwork.
@@ -156,10 +289,34 @@ def staged_portrait(asset, bg):
         key=lit_asset(asset,lighting_for(camera),camera)
         return register_table_portrait(asset,camera,'solo',[seated_layer(key,camera,camera)])
     framing=framing_for(asset,camera)
+    if framing=='full' and asset['pose'] not in ('I05','V05','N05'):
+        framing='close'
+    if camera=='BG14' and asset['pose']=='I05':
+        asset=resolve_asset('Илья','I05',asset['emotion'],'full')
+        return room_group(asset,'BG14',[('Илья','I05',(-.045,.16,.66))],'departure')
+    if framing=='close':
+        # A pointing hand extends well outside a narrow portrait. Switch to
+        # the matching listening/writing pose before grading, never shrink
+        # the face or move it sideways to follow that hand.
+        close_pose={'I03':'I02','A05':'A01','A02':'A01','S02':'S03','V02':'V03','V05':'V03',
+                    'T02':'T01','T03':'T04','T05':'T01'}.get(asset['pose'],asset['pose'])
+        if asset['character']=='Софья' and asset['emotion']=='surprised':
+            close_pose='S05'
+        asset=resolve_asset(asset['character'],close_pose,asset['emotion'],'full')
+        if asset['pose'] in ('I03','A05','S02','V02','T02','T03','T05'):
+            asset=resolve_asset(asset['character'],'base',asset['emotion'],'full')
+    if camera=='BG60' and asset['character']=='Аркадий':
+        src=DEV/'house_audit_2026_12_14/arkady_shirt_full.png'
+        asset=dict(asset,resource_key='arkady_shirt',pose='shirt',path='assets/characters/arkady/arkady_shirt.png',
+                   source_file=str(src.relative_to(ROOT)),sha256=hashlib.sha256(src.read_bytes()).hexdigest())
+    if framing=='close' or (camera=='BG14' and asset['character']=='Никита'):
+        reverse=reverse_portrait(asset,camera,asset['pose'],'single',asset['character']!='Илья')
+        if reverse: return reverse
     lighting=lighting_for(camera)
     if camera not in DINING_VIEWS:
         lighting=lighting.removeprefix('dining_')
-    key=lit_asset(asset,lighting,camera,grounded=framing=='full')
+    key=lit_asset(asset,lighting,camera,grounded=framing=='full',
+                  reverse=framing=='close' and asset['character']!='Илья')
     return camera,key,placement(key,framing,camera)
 
 
@@ -168,7 +325,7 @@ DINERS = dict(zip(('Илья', 'Вера', 'Аркадий', 'Никита', 'С
 DINING_SPRITE_SCALE = {'Софья': .94}
 DINING_CAST = {
     'BG81': ('Илья', 'Вера'), 'BG82': ('Илья', 'Вера'), 'BG86': ('Илья', 'Вера'),
-    'BG91': ('Вера', 'Аркадий'), 'BG92': ('Вера', 'Аркадий'),
+    'BG91': ('Аркадий',), 'BG92': ('Аркадий',),
     'BG89': ('Тамара', 'Никита', 'Софья'), 'BG90': ('Тамара', 'Никита', 'Софья'),
 }
 PARTY_BACKGROUNDS = {
@@ -178,10 +335,9 @@ PARTY_BACKGROUNDS = {
 GROUP_HEIGHT = 1254
 # Fit the scene-height canvas within the engine's 85%-height character frame.
 GROUP_POSITION = 'pos=center focusx=0.5 focusy=0.588235 scale=1.176471'
-# The two views along the window use the same background with different pans.
+# Only the unchanged sideboard shot needs a glass foreground. The new
+# window/head views keep tableware below the straight actor cutoff.
 GLASS_FOREGROUNDS = {
-    'BG82': ('BG82-glasses.png', (173, 929)),
-    'BG92': ('BG82-glasses.png', (173, 929)),
     'BG90': ('BG90-glasses.png', (270, 924)),
 }
 
@@ -209,13 +365,31 @@ FLOOR_CONVERSATIONS = {
         'BG24': ('17A','17_after','17_shared','r17A','s27_vera_path'),
         'BG31': ('futureA','futureB','s27_vera_plan'),
     },
-    'Аркадий': {'BG66': ('19','22B','s27A','s27B')},
+    'Аркадий': {'BG60': ('19','22B','s23_patch','r24_patch'), 'BG57':('05',)},
+
 }
+FLOOR_CONVERSATIONS['Никита'].update({
+    'BG42': ('15C','r16','r16A','r16C','r22_n','r23_n','r23_secret','s24_secret'),
+    'BG87': ('r16B','s24B','s27_nikita_buyer','s27_nikita_night'),
+})
+FLOOR_CONVERSATIONS['Никита']['BG13']+=('15C',)
+FLOOR_CONVERSATIONS['Тамара'].update({
+    'BG31': ('18B','s24C'), 'BG42':('r23_order',),
+    'BG66': ('r22_t','r23_t','s27_tamara_cover'),
+    'BG47': ('05',), 'BG60':('s24C',), 'BG36':('s24C','s23_patch','r24_patch'),
+})
+FLOOR_CONVERSATIONS['Тамара']['BG58']+=('r10','r10A','r10B')
+FLOOR_CONVERSATIONS['Софья']['BG19']+=('s27_sofya_photo','s27_sofya_reply')
+FLOOR_CONVERSATIONS['Софья']['BG36']+=('20B',)
 FLOOR_CAST = {(scene,bg):name for name,rooms in FLOOR_CONVERSATIONS.items()
               for bg,contexts in rooms.items() for scene in contexts}
 FLOOR_SCENES = {scene for scene,_ in FLOOR_CAST}
 
 def party_for_scene(context):
+    if context=='h13': return 'table_return'
+    if context in ('02','02A','02B','02_after'): return 'gallery_evening'
+    if context in ('11B','r11B'): return 'threshold_tamara'
+    if context in ('07','08','08A','08B','08_after'): return 'gallery_morning'
     if context in FLOOR_SCENES and context not in ('17_shared','17_after'): return context
     if context.startswith('reconstruction'): return 'night_walk'
     if context in ('discrepancy','discrepancyA'): return 'tamara_walk'
@@ -224,7 +398,8 @@ def party_for_scene(context):
     if context in ('29_private','E7_private','bridge'): return 'office'
     if context in ('04', '04A', '04B', '04_after'):
         return 'dinner'
-    if context=='future': return 'private'
+    if context=='20C': return 'library_vera'
+    if context=='future': return 'futureA'
     if context=='h16': return 'approach'
     if context in ('17', '17B', '17_shared', '17_after', '17C', 'r17'):
         return 'private'
@@ -236,45 +411,48 @@ def party_for_scene(context):
     return None
 
 
-HEAD_VIEW_ASPECT = 453/350
-
-
 def dining_featured_seat(name, emotion, camera):
     head_view = camera in DINING_HEAD_SHOTS.values()
     if head_view:
-        pan = (.65-DINING_FOCUS[camera]) * HEAD_VIEW_ASPECT
-        if name == 'Аркадий':
-            return actor_layer(name,'A04',emotion,camera,.056+pan,.402,.685,mirrored=True)
+        assert name == 'Аркадий', (name,camera)
+        seat = table_seat('A04',camera)
+        height = .780
+        top = seat.rim_y-SEATED_ROWS['A04']/1536*height
+        return actor_layer(name,'A04',emotion,camera,seat.x,top,height,seat.rim_y,mirrored=True)
     seat = table_seat('V04',camera)
     # Keep the table edge on the same row of Vera's drawing when scaling it.
     height = .625
     top = seat.rim_y - .564*height
-    x = -.194+pan if head_view else seat.x
-    return actor_layer(name,'V04',emotion,camera,x,top,height,seat.rim_y,mirrored=head_view)
+    return actor_layer(name,'V04',emotion,camera,seat.x,top,height,seat.rim_y)
 
 
 def group_portrait(asset, bg, party):
     speaker = asset['character']
     if speaker == 'Тамара':
-        camera = 'BG90' if party == 'dinner' else 'BG89'
+        camera = 'BG90' if party == 'dinner' or bg in DINING_EVENING else 'BG89'
     elif speaker == 'Илья' and (party.startswith('public') or party=='approach'):
         camera = 'BG81'
     else:
-        camera = 'BG81' if bg == 'BG78' else seated_camera(DINERS[speaker], bg)
-    members = [name for name in DINING_CAST[camera] if party != 'public_after_vera' or name != 'Вера']
+        seating_bg=('BG70' if bg in DINING_EVENING else 'BG74') if bg in DINING_VIEWS or bg=='BG78' else bg
+        camera = seated_camera(DINERS[speaker], seating_bg)
+    members = [name for name in DINING_CAST[camera]
+               if party not in ('public_after_vera','table_return') or name != 'Вера']
     assert speaker in members, (speaker, bg, party)
     layers = []
     for name in members:
         emotion = asset['emotion'] if name == speaker else 'normal'
         bottom = None
         # Tamara serves by the buffet. Ilya addresses the final gathering standing.
-        if name == 'Тамара' or (name == 'Илья' and (party.startswith('public') or party=='approach')):
+        if name == 'Тамара':
             standing = resolve_asset(name, 'base', emotion, 'full')
             key = lit_asset(standing, lighting_for(camera), camera)
             x, top, bottom = (0., .24, .766) if name == 'Тамара' else (-.126, .245, .756)
             gain = (.643 if name == 'Тамара' else .600)/1536
         else:
             pose = DINERS[name]
+            if name=='Никита' and speaker!=name:
+                layers.append(actor_layer(name,'listen','normal',camera,-.113,.328,.756,.766))
+                continue
             if name in ('Вера','Аркадий'):
                 layers.append(dining_featured_seat(name,emotion,camera))
                 continue
@@ -282,20 +460,25 @@ def group_portrait(asset, bg, party):
             if seated['pose'] != pose:
                 seated = resolve_asset(name, pose, 'normal', 'waist')
             assert seated['pose'] == pose, name
-            native_camera = seated_camera(pose, bg)
+            native_camera = seated_camera(pose, bg) or camera
             key = lit_asset(seated, lighting_for(native_camera), native_camera)
             layers.append(seated_layer(key,native_camera,camera))
             continue
         layers.append({'character': name, 'path': ASSETS[key]['path'], 'x': x, 'top': top,
                        'gain': gain, 'bottom': bottom})
-        if camera == 'BG81' and name == 'Илья':
-            layers[-1]['behind_window_chair'] = True
     return register_table_portrait(asset,camera,party,layers)
 
 
 def actor_layer(name, pose, emotion, camera, x, top, height, bottom=None, mirrored=False):
     """Scale a complete drawing once per floor or chair mark."""
-    if pose == 'A04' and camera in ('BG85','BG97'):
+    if name=='Аркадий' and camera in ('BG57','BG60'):
+        pose_key='arkady_shirt_full' if camera=='BG60' else 'arkady_quiet_sad'
+        source=(DEV/'house_audit_2026_12_14' if camera=='BG60' else DEV/'december_art')/(pose_key+'.png')
+        mirrored=True
+    elif pose == 'listen':
+        pose_key='nikita_listening'
+        source=DEV/'december_art/nikita_listening.png'
+    elif pose == 'A04' and camera in ('BG85','BG97'):
         pose_key='arkady_chair'
         source=DEV/'december_art/arkady_chair.png'
     elif pose == 'turn_left':
@@ -319,40 +502,244 @@ def actor_layer(name, pose, emotion, camera, x, top, height, bottom=None, mirror
                            source_file=str(source.relative_to(ROOT)), sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
                            path=f'assets/characters/{cid}/{key}.png', resolution='staging_layer')
     reference={'BG93':'BG83','BG95':'BG01','BG96':'BG01','BG97':'BG68'}.get(camera,camera)
-    lit = lit_asset(ASSETS[key], lighting_for(reference), reference,
-                    grounded=camera in ('BG24','BG68','BG85','BG93','BG97'))
-    layer = dict(character=name,path=ASSETS[lit]['path'],x=x,top=top,gain=height/1536,bottom=bottom)
+    light=REVERSE_VIEWS[reference][1] if reference in REVERSE_VIEWS else lighting_for(reference)
+    if camera in GALLERY_VIEWS and light=='evening':
+        light='gallery_evening'
+    if reference in REVERSE_VIEWS and mirrored and camera not in ('BG214','BG218','BG219','BG223'):
+        # Apply the reflection before the directional lighting.
+        lit=lit_asset(ASSETS[key],light,reference,reverse=True)
+        mirrored=False
+    else:
+        lit = lit_asset(ASSETS[key], light, reference,
+                    grounded=pose_key!='arkady_shirt' and (camera in GALLERY_VIEWS or camera in ('BG04','BG225','BG226','BG214','BG218','BG219','BG223','BG01','BG13','BG14','BG15','BG18','BG19','BG21','BG24','BG31','BG35','BG36',
+                                        'BG43','BG47','BG57','BG58','BG60','BG66','BG68','BG85','BG87','BG93','BG95','BG96','BG97')))
+    gain=height/1536
+    if camera in ('BG57','BG58','BG60','BG66') and pose not in SEATED_POSES and bottom is None:
+        # A metre has the same projection for every person on this floor mark.
+        # Calibrate with the normal pose so an emotion never changes the scale.
+        reference_source=source
+        if pose not in ('turn_left','listen') and not pose_key.startswith('arkady_'):
+            reference_source=ROOT/resolve_asset(name,'base','normal','full')['source_file']
+        with Image.open(reference_source) as reference_image:
+            silhouette=reference_image.getchannel('A').point(lambda alpha:255 if alpha>=128 else 0)
+            _,head,_,feet=silhouette.getbbox()
+        # Redesigned study: open foreground rug, compact desk at the wall.
+        # Calibrate both actors to the same floor depth and rear doorway.
+        gain=.540*STANDING_HEIGHT[name]/(feet-head)
+        top=.790-gain*feet
+        x=-.125 if name=='Илья' else .125
+    if camera in ('BG04','BG31','BG35','BG36','BG42','BG43','BG13','BG14') and pose not in SEATED_POSES and bottom is None:
+        # Same real height at the same floor depth, including Ilya's turned
+        # pose. Transparent margins must not decide a person's body scale.
+        reference_source=source
+        if pose not in ('turn_left','listen'):
+            reference_source=ROOT/resolve_asset(name,pose,'normal','full')['source_file']
+        with Image.open(reference_source) as ref:
+            _,head,_,feet=ref.getchannel('A').point(lambda alpha:255 if alpha>=128 else 0).getbbox()
+        projected_height=(.48 if camera=='BG36' and height<=.50 else .54)*STANDING_HEIGHT[name]
+        gain=projected_height/(feet-head)
+        floor_y=.80 if camera=='BG36' and height<=.50 else .83
+        top=floor_y-gain*feet
+    if camera in ('BG225','BG226') and pose not in SEATED_POSES:
+        # Project the visible figure onto the measured free-floor mark of
+        # the user's hall model, rather than enlarging a waist portrait.
+        view='furnitureWide' if camera=='BG225' else 'furnitureOblique'
+        mark=HALL_PROJECTIONS[view]['actors'].get(name)
+        if mark:
+            reference_source=source if pose in ('turn_left','listen') else ROOT/resolve_asset(name,pose,'normal','full')['source_file']
+            with Image.open(reference_source) as ref:
+                _,head,_,feet=ref.getchannel('A').point(lambda alpha:255 if alpha>=128 else 0).getbbox()
+            gain=(mark['feet']['y']-mark['head']['y'])/(feet-head)
+            top=mark['feet']['y']-gain*feet
+            x=mark['stageHeightX']
+    layer = dict(character=name,path=ASSETS[lit]['path'],x=x,top=top,gain=gain,bottom=bottom)
     if mirrored:
         layer['mirrored'] = True
     return layer
 
 
+def gallery_group(asset,camera,marks,label,projection='common'):
+    if camera in ('BG24','BG232'):
+        # Establish the sightline with an empty threshold view, then show
+        # conversation on open floor inside the gallery, clear of the jamb.
+        camera='BG230' if camera=='BG232' else 'BG220'
+        projection='entry_talk'
+    view=GALLERY_VIEWS[camera]
+    data=GALLERY_PROJECTIONS[projection if projection!='common' else view]
+    positions=data['actors'];speaker=asset['character'];layers=[]
+    center=sum(positions[PEOPLE[name][0].replace('sofya','sofia')]['feet']['x'] for name,_,_ in marks)/len(marks)
+    for name,pose,_ in marks:
+        cid=PEOPLE[name][0].replace('sofya','sofia');mark=positions[cid]
+        if projection=='threshold' and len(marks)==1:
+            # A lone visitor uses the centre of the opening; the side mark
+            # belongs to the listener in a two-person conversation.
+            centre=positions['ilya']
+            mark={**mark,'world':centre['world'],'feet':centre['feet'],
+                  'head':{**centre['head'],'y':centre['feet']['y']-(centre['feet']['y']-centre['head']['y'])*mark['height']/centre['height']}}
+        if pose in SEATED_POSES:pose='base'
+        if name=='Илья' and pose in ('I02','I03'):
+            pose='I01'
+        mirrored=name!='Илья' and mark['feet']['x']>center
+        layer=actor_layer(name,pose,asset['emotion'] if name==speaker else 'normal',camera,0,0,1,mirrored=mirrored)
+        source_asset=next(row for row in ASSETS.values() if row['path']==layer['path'])
+        reference=ROOT/resolve_asset(name,'base','normal','full')['source_file']
+        with Image.open(reference) as im:
+            _,head,_,feet=im.getchannel('A').point(lambda a:255 if a>=128 else 0).getbbox()
+        with Image.open(ROOT/source_asset['source_file']) as im:
+            actual_feet=im.getchannel('A').point(lambda a:255 if a>=128 else 0).getbbox()[3]
+        gain=(mark['feet']['y']-mark['head']['y'])/(feet-head)
+        layer.update(x=(mark['feet']['x']-.5)*data['aspect'],top=mark['feet']['y']-gain*feet,gain=gain,
+                     native_source=str((GAME/layer['path']).relative_to(ROOT)),native_mirrored=layer.get('mirrored',False),referenceHead=head,referenceFeet=feet,sourceFeet=actual_feet,
+                     world=mark['world'],metres=mark['height'])
+        layers.append(layer)
+    return register_table_portrait(asset,camera,label,layers,gallery_view=view,gallery_projection=projection,
+                                   pov=(view=='threshold' and len(marks)==1 and speaker=='Илья'))
+
+
 def room_group(asset, camera, marks, label):
     speaker = asset['character']
+    if camera in ('BG31','BG42') and all(pose not in SEATED_POSES for _,pose,_ in marks):
+        camera='BG35'
+        marks=[(name,pose,((-.113 if name=='Илья' else .111) if len(marks)>1 else 0.,.23,.54)) for name,pose,_ in marks]
+    # In the narrow two-shot the book stays in Ilya's own hands. The other
+    # actor faces him with closed hands. Do not flip the book or the pen.
+    quiet={'Никита':'N03','Тамара':'T04','Вера':'V03'}
+    if label.startswith('pair_') or label in ('night_walk','tamara_walk','nikita_walk','hall'):
+        marks=[(name,quiet[name],(*mark,None,True)) if pose=='turn_left' and name in quiet
+               else (name,pose,mark) for name,pose,mark in marks]
+    # Decide the physical setup from everyone present, never from who speaks.
+    cast={name for name,_,_ in marks}
+    if camera in GALLERY_VIEWS:
+        if label in ('gallery_evening','gallery_morning'):
+            evening=label=='gallery_evening'
+            if cast=={'Илья','Вера'}:camera='BG223' if evening else 'BG219'
+            elif cast=={'Никита','Софья'}:camera='BG18' if evening else 'BG220'
+            else:camera='BG16' if evening else 'BG21'
+        elif label=='gallery_final':camera='BG219'
+        elif cast=={'Илья','Никита'}:camera='BG18'
+        elif cast=={'Илья','Софья'}:camera='BG30'
+        projection='threshold' if camera=='BG24' else 'nikita_private' if cast=={'Илья','Никита'} else 'measure' if cast=={'Илья','Софья'} else 'common'
+        return gallery_group(asset,camera,marks,label,projection)
+    if len(marks)==1 or label=='hall':
+        for name,pose,mark in marks:
+            if name==speaker:
+                reverse=reverse_portrait(asset,camera,pose,label,len(mark)>4 and mark[4])
+                if reverse: return reverse
+    if label.startswith('gallery_') and cast in ({'Илья','Вера'},{'Никита','Софья'}):
+        evening=label=='gallery_evening'
+        if 'Вера' in cast:
+            camera='BG223' if evening else 'BG219'
+            center,height,spacing=0.,.57,.091
+        else:
+            # The opposite end is the identifiable Bereg wall, not a newly
+            # invented blank wall with paintings moved around its corner.
+            camera='BG18' if evening else 'BG220'
+            center,height,spacing=0.,.58,.105
+        marks=[(person,pose,(center+side*spacing,.80-height*STANDING_HEIGHT[person],
+                              height*STANDING_HEIGHT[person],None,side>0))
+               for (person,pose,_),side in zip(marks,(-1,1))]
+    if camera in ('BG219','BG223') and label in ('gallery_evening','gallery_morning') and cast=={'Илья','Вера'}:
+        # The portrait is immediately beyond the right edge. Its owner
+        # stays there while the window pair talks.
+        marks.insert(0,('Аркадий','A01',(.292,.270,.50,None,True)))
+    if camera=='BG24' and len(marks)==2:
+        marks=marks[::-1]  # Vera stands one step farther into the gallery.
     layers = [actor_layer(name, pose, asset['emotion'] if name == speaker else 'normal',
                           camera, *mark) for name,pose,mark in marks]
     return register_table_portrait(asset,camera,label,layers)
 
 
+EXTRA_PAIRS = {
+    **{(bg,scene):'Никита' for bg in ('BG01','BG15') for scene in ('03','03B','03_after')},
+    **{('BG13',scene):'Софья' for scene in ('11','11A','11_after')},
+    ('BG36','20B'):'Софья',
+    **{('BG58',scene):'Тамара' for scene in ('r10A','r10B')},
+}
+
 def conversation_group(asset, bg, party):
     name = asset['character']
+    if bg in GALLERY_VIEWS and party=='E5' and name=='Софья':
+        return gallery_group(asset,'BG220',[(name,'S03',())],'gallery_solo')
+    if party=='table_return' and bg=='BG75' and name in ('Илья','Софья'):
+        seated=resolve_asset(name,DINERS[name],asset['emotion'],'waist')
+        return group_portrait(seated,bg,party)
+    if (bg=='BG76' or (bg=='BG78' and party=='s27_vera_plan')) and name in ('Илья','Вера'):
+        return group_portrait(asset,bg,'private')
+    if party=='library_return' and bg=='BG36':
+        # The host comes in only after Vera has called him. Frame the two
+        # witnesses together. Leave the left foreground clear for the chair.
+        return room_group(asset,bg,[
+            ('Аркадий','A01',(.0,.250,.50)),
+            ('Вера','V03',(.185,.276,.47,None,True)),
+            ('Илья','I02',(-.180,.245,.50))],'return_with_host')
+    if bg=='BG30' and name in ('Вера','Илья'):
+        return room_group(asset,'BG30',[('Илья','I02',()),('Вера','V03',())],'gallery_final')
+    if party in ('gallery_evening','gallery_morning') and bg in ('BG15','BG16','BG19','BG21'):
+        # Keep the household in three clusters around the portrait. The same
+        # marks persist through the cut to the empty hooks and back.
+        clusters = [
+            (-.080,'Илья','Вера'),
+            (.080,'Никита','Софья'),
+            (0.,'Тамара' if party=='gallery_morning' else None,'Аркадий'),
+        ]
+        for center,left,right in clusters:
+            if name not in (left,right): continue
+            marks=[]
+            for who,sign in ((left,-1),(right,1)):
+                if not who: continue
+                pose={'Илья':'I02','Вера':'V03','Софья':'S03','Никита':'N03','Тамара':'T04','Аркадий':'A01'}[who]
+                size=.44*STANDING_HEIGHT[who]
+                marks.append((who,pose,(center+sign*(.069 if left else .034),.785-size,size,None,sign>0)))
+            return room_group(asset,bg,marks,party)
     guest=FLOOR_CAST.get((party,bg))
+    # Tamara's library conversation uses the clear-floor view requested by
+    # the user, instead of the armchair foreground and its silhouette mask.
+    if bg=='BG31' and guest=='Тамара' and name in ('Илья','Тамара'):
+        return room_group(asset,'BG35',[
+            ('Илья','I02',(-.113,.198,.626)),
+            ('Тамара','T05',(.111,.219,.600,None,True))],'pair_tamara_clear')
+    if party=='library_vera' and bg in ('BG31','BG36'): guest='Вера'
+    if party=='public' and bg=='BG19': guest='Софья'
+    if bg=='BG43' and guest=='Никита' and name in ('Илья','Никита'):
+        # Reverse view from the bookcase: Nikita stays by the door, Ilya
+        # gestures from the desk. Use the empty handed pose for the reverse.
+        return room_group(asset,bg,[
+            ('Никита','N03',(-.120,.247,.537)),
+            ('Илья','I05',(.105,.152,.675,None,True))],'replay_door')
+    if bg=='BG24' and party=='11_after': bg,guest='BG19','Софья'
     if bg=='BG24' and party=='private': guest='Вера'
+    if bg=='BG24' and party=='threshold_tamara': guest='Тамара'
+    if not guest:
+        guest = EXTRA_PAIRS.get((bg,party))
     if guest and name in ('Илья',guest):
         left_pose=asset['pose'] if name=='Илья' and asset['pose'] not in SEATED_POSES else 'I03'
+        if left_pose=='I03':
+            left_pose='I01'
         other_pose='turn_left'
         if bg=='BG24':
             left_pose = 'I01'
-            marks=[('Илья',left_pose,(-.055,.389,.398)),(guest,other_pose,(.052,.407,.355))]
-        elif bg=='BG58' or bg=='BG66' or bg=='BG31':
-            marks=[('Илья',left_pose,(-.115,.285,.97)),(guest,other_pose,(.126,.30,.93))]
+            # Both stand inside the opening; the far actor must not land on
+            # the near jamb of the oblique doorway.
+            marks=[('Илья',left_pose,(-.080,.389,.398)),(guest,other_pose,(.006,.418,.350))]
+        elif bg=='BG60' and guest=='Аркадий':
+            # Full shirt figure occupies the same floor as the approved suit.
+            marks=[('Илья',left_pose,(-.100,.225,.580)),(guest,other_pose,(.110,.270,.390))]
+        elif bg=='BG36':
+            marks=[('Илья',left_pose,(-.061,.234,.583)),(guest,other_pose,(.121,.253,.560))]
+        elif bg in ('BG57','BG58','BG60','BG66'):
+            # The rug is beyond the foreground desk, not under its drawers.
+            marks=[('Илья',left_pose,(-.083,.245,.540)),(guest,other_pose,(.093,.270,.515))]
+        elif bg in ('BG31','BG42'):
+            marks=[('Илья',left_pose,(-.095,.205,.600)),(guest,other_pose,(.108,.228,.575))]
+        elif bg in ('BG47','BG87'):
+            marks=[('Илья',left_pose,(-.105,.255,.81)),(guest,other_pose,(HALL_X.get(guest,.105),.281,.76))]
         else:
-            marks=[('Илья',left_pose,(-.115,.17,.665)),(guest,other_pose,(.123,.19,.642))]
+            marks=[('Илья',left_pose,(-.113,.198,.626)),(guest,other_pose,(HALL_X[guest] if bg=='BG13' else .111,.219,.600))]
         return room_group(asset,bg,marks,'pair_'+PEOPLE[guest][0]+'_'+left_pose.lower())
     if party in ('night_walk','tamara_walk','nikita_walk') and bg=='BG13':
         guest = 'Тамара' if party=='tamara_walk' else 'Никита'
         if name in ('Илья',guest):
-            marks=[('Илья','I02',(-.126,.165,.67)),(guest,'turn_left',(.122,.19,.64))]
+            marks=[('Илья','I02',(-.113,.198,.626)),(guest,'turn_left',(HALL_X[guest],.219,.600))]
             return room_group(asset,bg,marks,party)
     if party == 'hall' and bg == 'BG01':
         pairs = (
@@ -362,7 +749,17 @@ def conversation_group(asset, bg, party):
         )
         pair = next(pair for pair in pairs if any(person == name for person,_ in pair))
         camera = {'Вера':'BG95','Илья':'BG01','Никита':'BG96'}[pair[0][0]]
-        return room_group(asset,camera,[(person,pose,(x,.225,.62)) for (person,pose),x in zip(pair,(-.112,.115))],'hall')
+        if camera=='BG96':
+            # Looking past Tamara at the landing. The entrance stays to camera left.
+            view='BG96' if name=='Никита' else 'BG227'
+            marks=[('Никита','N03',(-.015,.200,.575,False)),
+                   ('Софья','S03',(.171,.216,.558,True)),
+                   ('Тамара','T04',(-.217,.177,.66,False))]
+            layers=[actor_layer(person,pose,asset['emotion'] if person==name else 'normal',
+                                'BG96',x,top,h,mirrored=mirror)
+                    for person,pose,(x,top,h,mirror) in marks]
+            return register_table_portrait(asset,view,'landing',layers)
+        return room_group(asset,camera,[(person,pose,(x,.215,.61)) for (person,pose),x in zip(pair,(-.107,.108))],'hall')
     if party == 'private' and bg == 'BG31':
         return room_group(asset,'BG93',[('Илья','I04',(-.094,.399,.445)),
                                         ('Вера','V04',(.120,.431,.398))],'library')
@@ -374,12 +771,12 @@ def conversation_group(asset, bg, party):
             'Софья': (.121,.299,.397),
             'Тамара': (.122,.200,.485),
         }
-        guest_pose = DINERS.get(other, 'T01')
+        guest_pose = {'Никита':'listen','Тамара':'T04'}.get(other,DINERS.get(other,'T01'))
+        if other in ('Софья','Никита','Тамара'):
+            marks[other]=(*marks[other],None,True)
         return room_group(asset,'BG68',[('Илья','I04',(-.117,.263,.419)),
                                         (other,guest_pose,marks[other])],
                           'guest_'+PEOPLE[other][0])
-    if bg == 'BG68' and name=='Аркадий' and party=='public':
-        return room_group(asset,'BG85',[('Аркадий','A04',(.017,.234,.690))],'armchair')
     if bg == 'BG68' and party in ('office','public') and name in ('Илья','Аркадий'):
         return room_group(asset,'BG97',[('Илья','I04',(-.117,.263,.419)),
                                         ('Аркадий','A04',(.106,.286,.413))],'office')
@@ -387,9 +784,15 @@ def conversation_group(asset, bg, party):
         pose = 'I03' if name == 'Илья' else asset['pose']
         if pose in SEATED_POSES:
             pose = 'base'
-        return room_group(asset,'BG24',[(name,pose,(.004,.347,.467))],'threshold_'+pose.lower())
+        return room_group(asset,'BG24',[(name,pose,(THRESHOLD_X[name],.347,.467,None,name!='Илья'))],'threshold_'+pose.lower())
+    if bg in ('BG74','BG79') and party in ('s27_vera_plan','s27A','s27B') and name in ('Вера','Илья','Аркадий'):
+        return group_portrait(asset,'BG74','breakfast')
     if bg in PARTY_BACKGROUNDS.get(party, ()):
         return group_portrait(asset,bg,party)
+    if bg in GALLERY_VIEWS:
+        evening=bg in ('BG15','BG16','BG18','BG223')
+        camera=bg if bg=='BG24' else ('BG16' if evening else 'BG21') if name in ('Аркадий','Тамара') else ('BG223' if evening else 'BG219') if name in ('Илья','Вера') else ('BG18' if evening else 'BG220')
+        return gallery_group(asset,camera,[(name,asset['pose'],())],'gallery_solo','threshold' if bg=='BG24' else 'common')
     return staged_portrait(asset,bg)
 
 
@@ -401,17 +804,21 @@ def seated_layer(key, native_camera, camera):
     gain = .765*seat.zoom*proportion/1536
     x = seat.x + DINING_FOCUS.get(native_camera, .5) - DINING_FOCUS.get(camera, .5)
     top = seat.rim_y-gain*(crop['row']-crop['top'])
+    settle = asset['pose'] in ('N04','S04') and native_camera in ('BG89','BG90')
+    if settle: top += .014
+    if asset['pose']=='N04' and camera in ('BG89','BG90'):
+        x=-.113
     return {'character': asset['character'], 'path': asset['path'], 'x': x,
-            'top': top, 'gain': gain, 'bottom': None}
+            'top': top, 'gain': gain, 'bottom': seat.rim_y if settle else None}
 
 
-def register_table_portrait(asset, camera, party, layers):
+def register_table_portrait(asset, camera, party, layers, **metadata):
     speaker = asset['character']
     cid = PEOPLE[speaker][0]
     folder = Path(asset['path']).parent
     key = f'{cid}_{camera.lower()}_{party}_{asset["emotion"]}'
     path = (folder/(key+'.png')).as_posix()
-    entry = {'key': key, 'destination': path, 'speaker': speaker, 'camera': camera, 'layers': layers}
+    entry = {'key': key, 'destination': path, 'speaker': speaker, 'camera': camera, 'layers': layers, **metadata}
     assert GROUP_ASSETS.setdefault(key, entry) == entry, key
     return camera, key, GROUP_POSITION
 
@@ -426,11 +833,24 @@ def glass_foreground(filename):
 # Traces of the furniture in the existing backgrounds. Pixel coordinates use
 # the indicated reference width and height, before camera focus is applied.
 FURNITURE_OCCLUSION = {
+    # BG31: the armchair is in front of the people by the bookcase. Its
+    # complete silhouette must occlude them, including the cushion and legs.
+    'BG31': (992,1586,(
+        ((208,1000),(213,970),(230,948),(260,936),(304,928),(356,925),
+         (406,930),(443,947),(466,972),(475,1008),(478,1068),
+         (520,1078),(566,1094),(601,1116),(617,1134),(620,1165),
+         (629,1200),(631,1297),(623,1322),(624,1440),(615,1458),
+         (600,1459),(598,1331),(376,1352),(374,1495),(367,1509),
+         (354,1508),(348,1489),(347,1350),(266,1320),(255,1300),
+         (235,1264),(225,1220),(220,1160),(211,1104)),
+    )),
+    **{camera: (992,1586,()) for camera in ('BG57','BG58','BG60','BG66')},
+    'BG36': (992,1586,()),
     'BG91': (1254, 1254, (
-        ((0,947),(875,944),(892,956),(971,1033),(1054,1114),(1205,1254),(0,1254)),
+        ((0,1056),(1254,1056),(1254,1254),(0,1254)),
     )),
     'BG92': (1254, 1254, (
-        ((0,947),(875,944),(892,956),(971,1033),(1054,1114),(1205,1254),(0,1254)),
+        ((0,1056),(1254,1056),(1254,1254),(0,1254)),
     )),
     'BG93': (992, 1586, (
         # The near arms include the entire upholstered sides down to the
@@ -462,24 +882,57 @@ def furniture_mask(camera):
     return ImageChops.invert(matte.resize((GROUP_HEIGHT, GROUP_HEIGHT),Image.Resampling.LANCZOS))
 
 
+def render_native_gallery():
+    dependencies=[GALLERY_DEV/'gallery_atlas_scene.html',GALLERY_DEV/'render_characters.cjs',
+                  GALLERY_DEV/'geometry/projections.json',GALLERY_DEV/'gallery_hook_sightline.png',GALLERY_DEV/'geometry/foliage.png']
+    dependencies+=sorted((GALLERY_DEV/'atlas').glob('*.png'))+sorted((GALLERY_DEV/'geometry/reference').glob('*.png'))
+    scene_hash=hashlib.sha256(b''.join(p.name.encode()+hashlib.sha256(p.read_bytes()).digest() for p in dependencies)).hexdigest()
+    jobs=[]
+    for group in GROUP_ASSETS.values():
+        if 'gallery_view' not in group:continue
+        layers=[]
+        for layer in group['layers']:
+            source=Path(layer['native_source'])
+            layers.append(dict(character=layer['character'],source=source.as_posix(),sourceSha256=hashlib.sha256((ROOT/source).read_bytes()).hexdigest(),
+                               world=layer['world'],metres=layer['metres'],referenceHead=layer['referenceHead'],
+                               referenceFeet=layer['referenceFeet'],sourceFeet=layer['sourceFeet'],mirrored=layer['native_mirrored']))
+        jobs.append(dict(destination=group['destination'],size=GROUP_HEIGHT,view=group['gallery_view'],
+                         morning=group['camera'] not in ('BG15','BG16','BG18','BG223'),tableMoved=group.get('gallery_table_moved',group['camera']=='BG230'),layers=layers))
+    job_file=GALLERY_DEV/'atlas_render/character_jobs.json'
+    job_file.write_text(json.dumps(dict(sceneHash=scene_hash,jobs=jobs),ensure_ascii=False,indent=2),'utf8')
+    completed=subprocess.run(['node',str(GALLERY_DEV/'render_characters.cjs'),str(job_file)],cwd=ROOT,capture_output=True,text=True,encoding='utf8')
+    assert completed.returncode==0,(completed.stdout,completed.stderr)
+    print(completed.stdout.strip())
+    return scene_hash
+
+
 def write_group_portraits(previous, copies, copied, header):
+    gallery_scene_hash=render_native_gallery()
     hashes = {item['destination']: item['sha256'] for item in copies}
     for key, group in sorted(GROUP_ASSETS.items()):
         path = GAME/group['destination']
         layer_hashes = [hashes[layer['path']] for layer in group['layers']]
         entry = dict(group, layer_hashes=layer_hashes, canvas_height=GROUP_HEIGHT)
         camera = group['camera']
+        if 'gallery_view' in group:
+            entry['native_gallery_scene_sha256']=gallery_scene_hash
+            entry['sha256']=hashlib.sha256(path.read_bytes()).hexdigest()
+            copies.append(entry);copied.add(group['destination'])
+            name=group['speaker'];cid,_,color=PEOPLE[name]
+            header.append(f'{cid} emotion={key} file={group["destination"]} name="{name}" color={color}')
+            continue
+        if camera in ('BG68','BG97'):
+            support=DEV/'study_model_2026_12_16/chairs_both.png'
+            support_mode='left' if camera=='BG97' or '_guest_tamara_' in key else 'both'
+            entry['study_seat_support']={'source':str(support.relative_to(ROOT)),
+                'sha256':hashlib.sha256(support.read_bytes()).hexdigest(),'mode':support_mode}
         if camera in FURNITURE_OCCLUSION:
             mask = furniture_mask(camera)
             entry['furniture_mask_sha256'] = hashlib.sha256(mask.tobytes()).hexdigest()
         if camera in GLASS_FOREGROUNDS:
             filename, (x, y) = GLASS_FOREGROUNDS[camera]
             glass, glass_hash = glass_foreground(filename)
-            # The glass masks were traced in the original .35 and .68 pans.
-            if camera == 'BG92':
-                x += round((.5-.68 + (.68-DINING_FOCUS[camera])*HEAD_VIEW_ASPECT)*GROUP_HEIGHT)
-            else:
-                x += round((.5 - DINING_FOCUS.get(camera, .5))*GROUP_HEIGHT)
+            x += round((.5 - DINING_FOCUS.get(camera, .5))*GROUP_HEIGHT)
             glass_box = (x, y, x + glass.width, y + glass.height)
             entry['foreground_glass'] = {'sha256': glass_hash, 'box': list(glass_box)}
         if any(layer.get('behind_window_chair') for layer in group['layers']):
@@ -489,6 +942,13 @@ def write_group_portraits(previous, copies, copied, header):
         if (any(cached.get(name) != value for name,value in entry.items())
                 or not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != cached.get('sha256')):
             canvas = Image.new('RGBA', (GROUP_HEIGHT, GROUP_HEIGHT))
+            if camera in ('BG68','BG97'):
+                with Image.open(support) as seats:
+                    seats=seats.convert('RGBA')
+                    if support_mode=='left':seats=seats.crop((0,0,500,seats.height))
+                    gain=GROUP_HEIGHT/1586
+                    seats=seats.resize((round(seats.width*gain),round(seats.height*gain)),Image.Resampling.LANCZOS)
+                    canvas.alpha_composite(seats,(round((.5-.5*992/1586)*GROUP_HEIGHT),0))
             for layer in group['layers']:
                 with Image.open(GAME/layer['path']) as image:
                     gain = layer['gain'] * GROUP_HEIGHT
@@ -529,17 +989,145 @@ def write_group_portraits(previous, copies, copied, header):
 
 DYNAMIC_SHOTS=[]
 
+# Speaker coverage uses the engine's native media focus and scale. The
+# coordinates for two-shots are in stage heights, including the table masks.
+THRESHOLD_X={'Илья':-.045,'Вера':.049,'Софья':.043,'Аркадий':.015,'Тамара':.028,'Никита':.056}
+HALL_X={'Вера':.099,'Никита':.111,'Тамара':.119,'Софья':.104}
+WALK_X={'Илья':-.056,'Вера':.063,'Никита':.018}
+SOLO_MARKS = {
+    'Илья': (.275,-.048), 'Аркадий': (.744,.046), 'Вера': (.582,.035),
+    'Никита': (.462,.025), 'Софья': (.651,.054), 'Тамара': (.388,.018),
+}
+
+@lru_cache(None)
+def camera_aspect(camera):
+    with Image.open(GAME/BG[camera]['path']) as image:
+        return image.width/image.height
+
+def speaker_view(asset, result):
+    camera,key,position=result
+    name=asset['character']
+    group=GROUP_ASSETS.get(key)
+    start=DINING_FOCUS.get(camera,.5)
+    aspect=camera_aspect(camera)
+    if group:
+        layer=next(row for row in group['layers'] if row['character']==name)
+        x=layer['x']
+        if 'gallery_view' in group:
+            if camera in ('BG219','BG223'):
+                zoom={'Илья':1.00,'Вера':1.025}.get(name,1.00);origin=.58
+            elif camera in ('BG16','BG21'):
+                zoom=1.00 if name=='Аркадий' else 1.025;origin=.54
+            elif camera=='BG24':
+                zoom={'Илья':1.00,'Вера':1.02,'Тамара':1.025,'Аркадий':1.03}.get(name,1.035);origin=.53
+            else:
+                zoom={'Илья':1.00,'Никита':1.005,'Софья':1.025,'Аркадий':1.03,'Вера':1.025,'Тамара':1.015}.get(name,1.035);origin=.55
+            shift=x*.12
+        elif camera in ('BG57','BG58','BG60','BG66','BG68','BG97'):
+            zoom={'Илья':1.04,'Аркадий':1.05,'Тамара':1.06,'Вера':1.045,'Никита':1.055,'Софья':1.065}[name]
+            origin,shift=.45,(-.015 if name=='Илья' else .015)
+        elif '_return_with_host_' in key:
+            zoom,origin,shift=1.04,.52,{'Илья':0.,'Вера':.011,'Аркадий':-.011}[name]
+        elif camera in ('BG18','BG220') and len(group['layers'])>=2:
+            zoom={'Илья':1.16,'Никита':1.18,'Софья':1.22}.get(name,1.20)
+            origin,shift=.51,x*.28
+        elif camera in ('BG214','BG218','BG219','BG223') and len(group['layers'])>=2:
+            # One floor mark per person, two lenses. Keep the listener in frame.
+            if camera in ('BG214','BG218'):
+                zoom,origin,shift=(1.32,.60,.061) if name=='Никита' else (1.44,.63,.097)
+            else:
+                zoom,origin,shift=(1.02,.52,.025) if name=='Илья' else (1.055,.52,.035)
+        elif '_landing_' in key:
+            zoom,origin,shift=(1.12,.54,-.007) if name=='Никита' else (1.36,.55,.09)
+        elif (camera in REVERSE_VIEWS or '_reverse_' in key) and camera not in DINING_VIEWS:
+            zoom,shift=reverse_pan(camera,name)
+            origin=.225 if camera in ('BG221','BG224') else .44
+        elif '_gallery_' in key:
+            zoom,origin=1.68,.54
+            center=group['layers'][0]['x']+.069 if len(group['layers'])==2 else 0.
+            shift=center+(x-center)*.155
+        elif camera in DINING_VIEWS:
+            zoom,origin= (1.07,.59) if name!='Тамара' else (1.12,.38)
+            shift=x*.25
+        elif camera=='BG24':
+            zoom={'Илья':1.56,'Вера':1.58,'Тамара':1.60,'Аркадий':1.62}.get(name,1.64)
+            origin,shift=.54,x*.65
+        elif camera=='BG13':
+            zoom,origin,shift={'Илья':1.16,'Вера':1.21,'Никита':1.18,'Софья':1.24,'Тамара':1.14,'Аркадий':1.12}[name],.53,x*.30
+        elif camera in ('BG35','BG36','BG43'):
+            # Stand on the clear floor of the library, with both shoes and
+            # their contact shadows above the caption. A large speaker zoom
+            # was turning these shared views back into cropped portraits.
+            zoom,origin,shift=1.045,.56,x*.13
+        elif camera in ('BG31','BG47','BG87','BG42'):
+            zoom,origin,shift={'Илья':1.16,'Вера':1.19,'Тамара':1.21,'Аркадий':1.18,'Никита':1.2,'Софья':1.17}[name],.42,x*.24
+        else:
+            zoom,origin,shift=1.17,.49,x*.23
+        # The widest stage is 10:16. Keep the same pan on narrow screens.
+        margin=.3125/zoom/aspect
+        assert margin<=.5, (camera,margin)
+        focus=max(margin,min(1-margin,start+shift/aspect))
+        dx=(focus-start)*aspect
+        position=f'pos=center focusx={.5+dx:.7f} focusy={(.5+(origin-.5)*(zoom-1))/.85:.7f} scale={zoom/.85:.7f}'
+    else:
+        source=ASSETS[key]
+        if source.get('seating'):
+            return result
+        focus=SOLO_MARKS[name][0]
+        if source['grounded']:
+            zoom,origin=1.16,.49
+            focus=.5+WALK_X.get(name,0)*.35
+        elif camera in ('BG57','BG58','BG60','BG66','BG31','BG47','BG87','BG42','BG49'):
+            # Frame the wall above the near desk and chair backs.
+            zoom,origin=1.94,.085
+        elif camera in ('BG70','BG74','BG75','BG78','BG79','BG80'):
+            zoom,origin=1.95,.055
+        else:
+            zoom,origin=1.85,.30
+        margin=.3125/zoom/aspect
+        assert margin<=.5, (camera,margin)
+        focus=max(margin,min(1-margin,focus))
+    tag=camera+'_'+PEOPLE[name][0]+('_group' if group else '_walk' if source['grounded'] else '_single')
+    if group: tag+=str(round(1000*(x+.5)))
+    if group and camera in ('BG57','BG58','BG60','BG66'):
+        tag+='_'+hashlib.sha256(f'{zoom}:{origin}:{focus}'.encode()).hexdigest()[:8]
+    shot=dict(BG[camera],id=tag,base=camera,speaker=name,zoom=zoom,focus=round(focus,7),origin=origin)
+    assert BG.setdefault(tag,shot)==shot,tag
+    return tag,key,position
+
+def gallery_table_variant(camera,key):
+    target={'BG220':'BG230','BG24':'BG232'}.get(BG[camera].get('base'))
+    if not target or key not in GROUP_ASSETS:return None
+    variant=camera+'_table_moved'
+    shot=dict(BG[camera],id=variant,path=BG[target]['path'])
+    assert BG.setdefault(variant,shot)==shot,variant
+    original=GROUP_ASSETS[key];newkey=key+'_table_moved'
+    group=dict(original,key=newkey,destination=str(Path(original['destination']).with_stem(Path(original['destination']).stem+'_table_moved')).replace('\\','/'),gallery_table_moved=True)
+    assert GROUP_ASSETS.setdefault(newkey,group)==group,newkey
+    return variant,newkey
+
+
 def staged_show(cid, asset, known_bg=None, party=None, possible=None):
     if not known_bg and possible is None:
         DYNAMIC_SHOTS.append((cid,asset,party))
         return [f'@shot {len(DYNAMIC_SHOTS)-1}']
     def portrait(bg):
-        return conversation_group(asset,bg,party)
+        return speaker_view(asset,conversation_group(asset,bg,party))
     if known_bg:
         camera,key,position=portrait(known_bg)
+        group=GROUP_ASSETS.get(key)
+        if known_bg=='BG24' and cid=='ilya' and group and len(group['layers'])==1:
+            return ['hide all',*sets('background_slot="BG24"'), 'if written',*sets('background_slot="BG232"'),'bg BG232','else','bg BG24','end']
+        variant=gallery_table_variant(camera,key)
+        if variant:
+            moved,moved_key=variant
+            def activate(view,image):
+                return ['if background_slot != '+quote(view),*sets('background_slot='+quote(view)),'bg '+view,'end',f'show {cid} {image} {position}']
+            return ['if written',*activate(moved,moved_key),'else',*activate(camera,key),'end']
         return ['if background_slot != '+quote(camera),*sets('background_slot='+quote(camera)),
                 'bg '+camera,'end',f'show {cid} {key} {position}']
     views={bg:portrait(bg) for bg in sorted(possible)}
+    variants={camera:variant for camera,key,_ in views.values() if (variant:=gallery_table_variant(camera,key))}
     out=sets('portrait_camera=conversation_slot')
     cameras={}
     for bg,(camera,_,_) in views.items():
@@ -547,8 +1135,12 @@ def staged_show(cid, asset, known_bg=None, party=None, possible=None):
     for camera,backgrounds in cameras.items():
         out+=['if '+' || '.join('conversation_slot == '+quote(bg) for bg in backgrounds),
               *sets('portrait_camera='+quote(camera)),'end']
+    if variants:
+        out+=['if written']
+        for camera,(moved,_) in variants.items():out+=['if portrait_camera == '+quote(camera),*sets('portrait_camera='+quote(moved)),'end']
+        out+=['end']
     out+=['if background_slot != portrait_camera',*sets('background_slot=portrait_camera')]
-    for i,camera in enumerate(dict.fromkeys(view[0] for view in views.values())):
+    for i,camera in enumerate(dict.fromkeys([view[0] for view in views.values()]+[v[0] for v in variants.values()])):
         out+=[('if ' if i==0 else 'elif ')+'portrait_camera == '+quote(camera),'bg '+camera]
     out+=['end','end']
     groups={}
@@ -562,8 +1154,14 @@ def staged_show(cid, asset, known_bg=None, party=None, possible=None):
     variable='conversation_slot' if by_slot else 'portrait_camera'
     for i,((key,position),backgrounds) in enumerate(groups.items()):
         condition=' || '.join(variable+' == '+quote(bg) for bg in backgrounds)
-        out+=['if '+condition if i==0 else 'elif '+condition,
-              f'show {cid} {key} {position}']
+        out+=['if '+condition if i==0 else 'elif '+condition]
+        if GROUP_ASSETS.get(key,{}).get('pov'):
+            out.append('hide all')
+            continue
+        moved_key=key+'_table_moved'
+        if moved_key in GROUP_ASSETS:
+            out+=['if written',f'show {cid} {moved_key} {position}','else',f'show {cid} {key} {position}','end']
+        else:out+=[f'show {cid} {key} {position}']
     return out+['end']
 
 def inherited_values(body, assignments, first):
@@ -693,7 +1291,7 @@ for bg,description in {
     'BG82': 'Столовая: вечерний разговор, места у окна и во главе стола',
     'BG83': 'Библиотека: разговор через читальный стол у закрытого шкафа',
     'BG84': 'Комната Ильи: дневной ракурс через письменный стол',
-    'BG85': 'Кабинет: Аркадий перед диваном, крупный план',
+    'BG85': 'Кабинет: резервный ID единого дневного вида',
     'BG86': 'Столовая: разговор с Верой через стол, дверь в холл закрыта',
     'BG87': 'Комната Ильи: дневной общий вид от двери',
     'BG88': 'Комната Ильи: дневной крупный план альбома и блокнота на столе',
@@ -710,17 +1308,26 @@ for camera,description in [('BG95','проход к галерее'),('BG96','н
 
 for source,camera in DINING_HEAD_SHOTS.items():
     time='днём' if source=='BG81' else 'вечером'
-    BG[camera]=dict(BG[source],id=camera,description=f'Столовая: место во главе стола {time}')
+    BG[camera]=dict(BG[source],id=camera,path=f'assets/backgrounds/{camera}.png',description=f'Столовая: отдельный вид вдоль стола на Аркадия у входа {time}')
+
+for camera,(description,_,_) in REVERSE_VIEWS.items():
+    BG[camera]=dict(id=camera,type='Общий вид',description=description,path=f'assets/backgrounds/{camera}.png')
 
 DETAIL_CAMERAS = {
+    # A close-up must return to the physical set of this conversation.
+    'BG03':'BG18', 'BG06':'BG13', 'BG07':'BG13', 'BG08':'BG13', 'BG09':'BG13',
+    'BG10':'BG13', 'BG11':'BG13', 'BG12':'BG13',
+    'BG20':'BG19', 'BG25':'BG19', 'BG27':'BG19', 'BG28':'BG19', 'BG29':'BG19',
+    'BG32':'BG31', 'BG33':'BG31', 'BG34':'BG31', 'BG37':'BG36',
+    'BG61':'BG60', 'BG62':'BG60','BG63':'BG60','BG64':'BG60','BG72':'BG74',
     'BG39': 'BG36', 'BG40': 'BG36', 'BG45': 'BG36',
     'BG52': 'BG87', 'BG53': 'BG87', 'BG56': 'BG87', 'BG88': 'BG87',
 }
 
 @lru_cache(maxsize=1)
 def original_view_ids():
-    return tuple(b['id'] for b in BG.values() if b['type']=='Общий вид'
-                 and b['id'] not in ('BG93','BG95','BG96','BG97') and b['id'] not in TABLE_VIEWS and (GAME/b['path']).is_file())
+    return tuple(b['id'] for b in BG.values() if 'base' not in b and b['type']=='Общий вид'
+                 and b['id'] not in REVERSE_VIEWS and b['id'] not in ('BG93','BG95','BG96','BG97') and b['id'] not in TABLE_VIEWS and (GAME/b['path']).is_file())
 
 def quote(s):
     return json.dumps(s, ensure_ascii=False)
@@ -785,7 +1392,7 @@ def conversation_after_item(bg):
     room=room_of(bg)
     if not room:return []  # Portable book closeups retain the current room.
     if bg in DETAIL_CAMERAS:
-        return sets('conversation_room='+quote(room)+';conversation_slot='+quote(DETAIL_CAMERAS[bg]))
+        return sets('conversation_room='+quote(room_of(DETAIL_CAMERAS[bg]))+';conversation_slot='+quote(DETAIL_CAMERAS[bg]))
     candidates=[b for b in original_view_ids() if room_of(b)==room and b not in CONVERSATION_VIEWS]
     if not candidates:return []
     preceding=[b for b in candidates if int(b[2:])<int(bg[2:])]
@@ -824,6 +1431,7 @@ def compile_body(text, context):
         if p.startswith('КАДР'):
             bg=re.match(r'КАДР (BG\d+)',p)[1]
             bg=CONVERSATION_VIEWS.get(bg,bg)
+            if context=='r12' and bg=='BG70': bg='BG75'
             may_show_detail=BG[bg]['type']!='Общий вид'
             out += ['hide all', *sets('background_slot='+quote(bg)+';detail_shot='+str(may_show_detail).lower()), f'// bg {bg} — {BG[bg]["description"]}']
             if BG[bg]['type']=='Общий вид':
@@ -834,7 +1442,11 @@ def compile_body(text, context):
                 if bg in DETAIL_CAMERAS:current_bg=DETAIL_CAMERAS[bg]
                 elif room_of(bg) and (not current_bg or room_of(current_bg)!=room_of(bg)):current_bg=None
             if (GAME/BG[bg]['path']).is_file():
-                out.append('bg '+bg)
+                moved={'BG24':'BG232','BG220':'BG230'}.get(bg)
+                if moved:
+                    out+=['if written',*sets('background_slot='+quote(moved)),'bg '+moved,'else','bg '+bg,'end']
+                else:
+                    out.append('bg '+bg)
                 if BG[bg]['type']!='Общий вид':
                     # A real item image waits for an ordinary reading click.
                     # No empty placeholder or extra black-screen pause while
@@ -843,13 +1455,18 @@ def compile_body(text, context):
                     COUNTS['item_view_steps']+=1
             COUNTS['background_cues']+=1
         elif p.startswith('Текст:'):
+            if current_bg=='BG49':
+                out.append('hide all')
+            if context=='20C' and p.startswith('Текст: Пока Вера ходит'):
+                party='library_return'
+                out+=staged_show('arkady',resolve_asset('Аркадий','A01','normal','full'),'BG36',party)
             if context=='h16' and 'Я убираю со стула' in p:
                 out+=staged_show('ilya',resolve_asset('Илья','I04','normal','waist'),'BG78','private')
             if context=='29' and p.startswith('Текст: Я сажусь'):
                 out+=staged_show('ilya',resolve_asset('Илья','I04','normal','waist'),'BG74','breakfast')
                 out.append(quote('Я сажусь на своё место у окна. Никита отодвигает чашку.'))
                 out+=staged_show('ilya',resolve_asset('Илья','I03','normal','full'),'BG79','public')
-                p='Текст: Я встаю, оставляя блокнот раскрытым перед своим стулом, и поворачиваюсь к остальным.'
+                p='Текст: Я оставляю блокнот раскрытым перед собой и поворачиваюсь к остальным.'
             if current_bg and party in ('private','hall','approach') and out and out[-1]=='bg '+current_bg:
                 first = 'Вера' if party in ('private','approach') else 'Аркадий'
                 out+=staged_show(PEOPLE[first][0],resolve_asset(first,'base','normal','full'),current_bg,party)
@@ -997,9 +1614,12 @@ def open_page(bg):
 def journal_camera(body):
     # Save the exact projected pose before an entry to the notebook.
     poses = {line:hashlib.sha256(line.encode()).hexdigest()[:16] for line in body if line.startswith('show ')}
+    visible_backgrounds = {line[3:] for line in body if line.startswith('bg ')}
     restore = ['if book_open',*sets('book_open=false;background_slot=book_room')]
     for bg in BG:
-        if (GAME/BG[bg]['path']).is_file() and BG[bg]['type']=='Общий вид':
+        # A reserved painting cannot become the current room. Do not make it
+        # look used merely by registering a never-reached notebook restore.
+        if bg in visible_backgrounds and (GAME/BG[bg]['path']).is_file() and BG[bg]['type']=='Общий вид':
             restore += ['if book_room == '+quote(bg),'bg '+bg,'end']
     restore+=['end']
     result=[]
@@ -1433,11 +2053,30 @@ def build():
         body+=compile_body(text,sid)
     # Endings terminate normally; the engine's own restart button resets all flags.
     body=journal_camera(resolve_inherited_rooms(body))
+    # The source registry includes reserved camera IDs. Only a camera used
+    # by the compiled story must still have a runtime file after pruning.
+    for line in body:
+        action=re.fullmatch(r'\s*bg (\w+)\s*',line)
+        if action:
+            camera=action[1]
+            assert (GAME/BG[camera]['path']).is_file(),camera
+    # Guests may occupy the same floor/chair mark in separate conversations.
+    # Their camera transforms may coincide; the resource ID must stay distinct.
+    for view in BG.values():
+        if 'base' not in view: continue
+        assert view['id'].startswith(view['base']+'_'+PEOPLE[view['speaker']][0]+'_'),view['id']
     flags=set(FLAGS)|{'tact','private_accusation','background_slot'}
     header=['[meta]','title = "Обратная сторона холста"','projectId = propavshaya_kartina_v1','startScene = s01','lang = ru','mode = release','window = vertical','autosave = true','transition = fade','transitionMs = 250','aboutEnabled = true','aboutTitle = "Обратная сторона холста"','aboutText = "Мария Прохоренко и Дмитрий Сухобаевский.[br]Камерный детектив, 12+.[br]Прототип с тремя развилками и блокнотом Ильи."','','[bg]']
+    # Start on the written clue and allow inspection of the rest on narrow screens.
+    insert_scroll = {'BG25':'0.76', 'BG52':'right', 'BG54':'left',
+                     'BG59':'0.67', 'BG71':'right', 'BG77':'center'}
     for bg in BG.values():
         focus=DINING_FOCUS.get(bg['id'])
         options=f' focusx={focus}' if focus is not None else ''
+        if 'base' in bg:
+            options=f" focusx={bg['focus']} focusy={bg['origin']} scale={bg['zoom']}"
+        if bg['id'] in insert_scroll:
+            options += ' scroll=' + insert_scroll[bg['id']]
         header.append(('' if (GAME/bg['path']).is_file() else '// ')+bg['id']+' file='+bg['path']+options)
     header+=['','[char]']
     copies=[];copied=set()
@@ -1461,14 +2100,14 @@ def build():
             seating_input=(ROOT/seating['full'],seating['top'],seating['row'],
                            seating['slope'],seating['mirrored']) if seating else None
             if not unchanged:
-                grade_character(src,dst,name,asset['lighting'],seating_input,asset['grounded'],asset['room_light'])
+                grade_character(src,dst,name,asset['lighting'],seating_input,asset['grounded'],asset['room_light'],asset.get('reverse',False))
             copies.append({'source':str(src.relative_to(ROOT)),'destination':rel,
                            'source_sha256':asset['sha256'],'lighting':asset.get('lighting','source'),
                            'pose':asset['pose'],
                            'room_light':asset['room_light'],
                            'colour_recipe':colour_recipe,
                            'seating':seating,
-                           'grounded':asset['grounded'],
+                           'grounded':asset['grounded'],'reverse':asset.get('reverse',False),
                            'sha256':hashlib.sha256(dst.read_bytes()).hexdigest()});copied.add(rel)
         header.append(f'{cid} emotion={key} file={rel} name="{name}" color={color}')
     write_group_portraits(previous_copies,copies,copied,header)

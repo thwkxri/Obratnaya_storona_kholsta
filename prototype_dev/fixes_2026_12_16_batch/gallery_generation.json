@@ -1,0 +1,20 @@
+[
+  {
+    "id": "BG21",
+    "prompt": "Edit whole painterly gallery image only the PALE RECTANGULAR FOOTPRINT of removed portrait at left. It is a flat mark ON THE WALL, not a frontal pasted rectangle: its upper edge must follow same vanishing point as nearby cornice (slopes down to right), lower edge above/below horizon follows true perspective, both side edges vertical. Same real former frame footprint/crop, same two hooks, don't move or widen. Keep ALL architecture, lamp, paintings and contents, furniture, lighting unchanged. Pale mark subtle not glowing. No people/text.",
+    "source": "C:\\Users\\Дима\\.codex\\generated_images\\01a2764b-d30a-7f61-824c-eee5f16540a1\\exec-012ae291-1b78-4a23-8e2d-bb1e7011592c.png",
+    "status": "candidate; inspect before install"
+  },
+  {
+    "id": "BG219",
+    "prompt": "Precise edit whole gallery painting. At extreme RIGHT the narrow cropped pale trace of missing portrait must lie on SAME north-wall perspective as the cornice and wooden rail: not a front-facing vertical rectangle. Its top edge follows upper wall vanishing point, side vertical; mostly stays cropped off right. Keep all other pixels visually unchanged: window, plant position, curtain, paintings, radiator, ceiling, floor and cloudy daylight. Do not widen trace into frame or move lamp/hooks. No people/text.",
+    "source": "C:\\Users\\Дима\\.codex\\generated_images\\01a2764b-d30a-7f61-824c-eee5f16540a1\\exec-226b3e0a-1bd9-46d9-ae4c-052b1a652cc8.png",
+    "status": "candidate; inspect before install"
+  },
+  {
+    "id": "BG30",
+    "prompt": "Edit IMAGE1 only WALL and CEILING surface texture: remove the strange repeated diagonal blurry streaks across plaster and ceiling. Replace with restrained natural fine matte blue-gray plaster, very subtle gold hairline veining on WALL only like image2; ceiling neutral pale gray smooth plaster. Preserve image1 exact camera, all architecture, cornice and panel lines, lamp, hooks/footprint, every painting and frame, console/books and all lighting/positions. NO new patterns, no wallpaper seams/clouds, no changes to objects, no people. Cohesive high quality painting.",
+    "source": "C:\\Users\\Дима\\.codex\\generated_images\\01a2764b-d30a-7f61-824c-eee5f16540a1\\exec-0da868e0-3d71-4d25-bf71-b1a226412e88.png",
+    "status": "candidate; inspect before install"
+  }
+]

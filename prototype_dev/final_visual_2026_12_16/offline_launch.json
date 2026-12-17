@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "target": "game/index.html",
+      "caption": "Я предлагаю переместить одну вещь, Аркадий. Не вычеркнуть целую жизнь.",
+      "background": "BG95.png",
+      "viewport": [
+        390,
+        844
+      ],
+      "assets": 229
+    },
+    {
+      "target": "Obratnaya_storona_kholsta_prototype_v1/Obratnaya_storona_kholsta/index.html",
+      "caption": "Я предлагаю переместить одну вещь, Аркадий. Не вычеркнуть целую жизнь.",
+      "background": "BG95.png",
+      "viewport": [
+        390,
+        844
+      ],
+      "assets": 229
+    }
+  ]
+}

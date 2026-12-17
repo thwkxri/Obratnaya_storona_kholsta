@@ -1,0 +1,56 @@
+/* Match camera cuts on the background alone, including the desktop margins.
+   Base shots retain their original exposure. Do not grade UI or evidence. */
+#bgLayer { filter: var(--room-light, none); }
+#blurBgImage {
+  filter: blur(calc(var(--blurStrength) * var(--viewportScale)))
+          brightness(var(--blurBrightness)) var(--room-light, brightness(1));
+}
+
+/* Entrance hall — rain, then daylight. */
+img[src$="/BG210.png"] { --room-light: saturate(.72) brightness(.94); }
+img[src$="/BG213.png"] { --room-light: saturate(.82) brightness(1.055); }
+img[src$="/BG227.png"] { --room-light: saturate(.68) brightness(1.015); }
+img[src$="/BG203.png"] { --room-light: saturate(.78) brightness(.92); }
+img[src$="/BG228.png"] { --room-light: saturate(.66) brightness(1.075); }
+img[src$="/BG229.png"] { --room-light: saturate(.74) brightness(.955); }
+img[src$="/BG207.png"] { --room-light: saturate(.74) brightness(1.13); }
+img[src$="/BG05.png"] { --room-light: saturate(.86) brightness(.95); }
+
+/* Gallery daylight and evening exposure are painted into the whole images. */
+
+/* Library, guest room, study. */
+img[src$="/BG204.png"] { --room-light: saturate(.79) brightness(1.015); }
+img[src$="/BG222.png"], img[src$="/BG43.png"] { --room-light: brightness(.97); }
+img[src$="/BG211.png"] { --room-light: saturate(.74) brightness(1.12); }
+img[src$="/BG215.png"] { --room-light: saturate(.8) brightness(1.065); }
+img[src$="/BG205.png"] { --room-light: brightness(.89); }
+img[src$="/BG208.png"] { --room-light: brightness(1.065); }
+img[src$="/BG66.png"] { --room-light: saturate(.78) brightness(1.095); }
+img[src$="/BG68.png"] { --room-light: saturate(.69) brightness(.945); }
+img[src$="/BG201.png"] { --room-light: brightness(.975) saturate(1.13); }
+
+/* Dining room — breakfast and dinner have separate reference exposures. */
+img[src$="/BG216.png"] { --room-light: brightness(.9) saturate(.84); }
+img[src$="/BG217.png"] { --room-light: saturate(.65) brightness(.965); }
+img[src$="/BG224.png"] { --room-light: saturate(.71) brightness(1.17); }
+/* Fixed daytime material palette, matching the retained sideboard view.
+   Evening illustrations already contain their final exposure and warmth. */
+img[src$="/BG74.png"], img[src$="/BG75.png"], img[src$="/BG76.png"],
+img[src$="/BG78.png"], img[src$="/BG79.png"], img[src$="/BG80.png"],
+img[src$="/BG81.png"], img[src$="/BG86.png"], img[src$="/BG89.png"],
+img[src$="/BG91.png"] { --room-light: brightness(1.075); }
+img[src$="/BG212.png"] { --room-light: brightness(.9) saturate(1.06); }
+img[src$="/BG221.png"] { --room-light: brightness(1.1) saturate(.96); }
+img[src$="/BG42.png"] { --room-light: brightness(1.13) sepia(.12); }
+
+/* Preserve the authored 10:16 camera on taller phone screens. Filling their
+   height cropped the sides of shared shots, faces and inspected documents.
+   Background and character controllers still use the same scene rectangle. */
+@media (max-aspect-ratio: 5/8) {
+  #novelWindow {
+    left: 0 !important;
+    top: calc(50% - 80vw) !important;
+    width: 100% !important;
+    height: 160vw !important;
+  }
+}

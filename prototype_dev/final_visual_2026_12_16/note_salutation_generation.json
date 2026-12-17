@@ -1,0 +1,11 @@
+[
+  {
+    "id": "BG11",
+    "prompt": "Precise tiny correction in entire painterly illustration reference1. Preserve EVERYTHING about room, table, legs, drawer geometry, objects, vase/flowers, wastebasket, lighting and camera. Correct ONLY the visible torn letter FRAGMENT inside the wastebasket to match reconstructed letter in ref2. On the fragment the handwritten salutation must read EXACTLY «Аркадий,» — NOT «Аркадию». Same handwriting and ordinary cream stationery as reconstructed ref2. It is the torn UPPER-LEFT portion of that same letter with matching jagged edges; its remaining writing is hidden under ordinary crumpled papers/petals and basket edge, so ONLY the salutation is readable before consent to reconstruct. No complete sentences revealed in basket. Other cream fragments are consistent torn portions of the same sheet with mostly reverse faces/overlapping hides. No extra names, no subtitle-like label stuck onto paper. All surrounding pixels visually identical, complete single painting. Ref2 consistency reference only, don't put whole assembled letter in basket.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG11.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG12.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-5f04cf0f-40d0-4c80-bf43-6e04b9fa936d.png"
+  }
+]

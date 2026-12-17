@@ -1,0 +1,96 @@
+[
+  {
+    "id": "BG10",
+    "prompt": "Create a complete finished painterly visual-novel object shot. REPLACE old malformed console in reference1 with EXACT single rectangular walnut console of ref2. Same 140x55x78cm table, ONE flat rectangular top, two equal drawers on long FRONT only, plain short left end, FOUR straight square tapered legs, no lower braces, no stepped ledge, no turned legs. Plain OFF-WHITE linen runner flat on top, NO lace or fringe. Same location in hall left of rainy glazed entry, single landscape and brass wall sconce above. OVERCAST DAY, sconce off. Change CONTENTS for inspection after opening storage chest: keep permanent blue-white vase with WHITE hydrangeas back-right, TWO brown books and small brass closed box back-left. The phone/open art catalogue are temporarily cleared for inspection. Place two small rolled woven runners front-left, stack of folded pale linen covers at right, and ONE SMALL DISASSEMBLED TABLE LAMP laid on the clear middle: brass base with detached small ivory shade beside it, coiled unplugged cord, NOT illuminated (broken switch). Simple physically sensible pieces on ONE support plane, no tangled wire. On front-right one handwritten HOUSEHOLD INVENTORY SHEET, not a vague open book, exact concise Cyrillic text: «Четверг. В мастерскую.\nЛампа — сломан выключатель.\nДорожки — 2.\nПолотняные чехлы.» A pen beside sheet. Objects don't overlap unnaturally or float; natural paper perspective and clear lamp assembly. Full coherent painted illustration with clear contact shadows, refined aged wood, neutral daytime blue-grey walls, no new furniture, no people/UI, no collage. Ref1 only story objects; ref2 absolute furniture shape/location/style.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG10.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG03.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-eb157f0d-5c80-4e85-a8af-b6946f2a93be.png",
+    "sha256": "68e5bd2e2d67f1dc7214f28127315bcc0522dea94d39125114f7e41da0cb0b14",
+    "status": "installed immediately after visual inspection"
+  },
+  {
+    "id": "BG77",
+    "prompt": "Precise correction to this WHOLE painterly paper-plan image. Preserve both room plans EXACTLY: gallery5x4m, library6x5m, windows, doors, bookshelf/desk/chair positions, red portrait-to-easel proposal arrow, paper, camera, lettering, pencils and table. Add ONLY TWO small hand-drawn annotations required by the scene: 1) a light RED PENCIL OVAL around the proposed EASEL next to reading desk in the lower library plan, clearly circling its intended floor spot, not changing its position. 2) On adjacent free RIGHT MARGIN of the paper next to the library plan, draw a SMALL GRAPHITE DETAIL SKETCH of a CLOSED HINGED BOOKCASE SECTION with books on shelves and a clearly marked small BRASS HANDLE on its edge. Short handwritten label «Секция шкафа» and tiny arrow with «ручка». This is a separate margin detail, NOT another room, NOT a change to the floorplan. It shows a cabinet that can open, not its contents. No hidden portrait, no opened secret doorway or cavity in the diagram. Keep the principal room plans and reading-desk placement unchanged. Natural restrained colored-pencil annotations on paper, readable Cyrillic, whole coherent artwork, no UI, no people.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG77.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-0cb3bd08-699a-44b8-af4a-38bf70ad750b.png",
+    "sha256": "f19f1271f3a7b33994d23ab5a9755d0ac87d433c66d24cb36863c65bac633a49",
+    "status": "installed immediately after visual inspection"
+  },
+  {
+    "id": "BG09",
+    "prompt": "Create complete painterly illustrated object inspection shot for visual novel. Vertical PORTRAIT CANVAS 9:16 (width1024 height1792 style framing), do NOT make a wide/square image. Ref1 old open-chest shot is story contents only; ref2 NEW CLOSED CHEST is absolute authority for the chest construction, wood, feet, brass keyhole, location and bundles; ref3 contains the EXACT lamp and fabric objects removed in next shot. Show same chest of ref2 moved20cm forward from same south-wall wood panels so its SAME lid is fully OPEN on TWO matching hinges; camera is closer and higher, looking down inside at about40degrees. Keep chest entirely on floor, no levitating edges, realistic lid thickness and attachment. The wooden bottom is clearly visible in large empty central area. In chest at sides: TWO small rolled woven runners (blue-beige and red-beige exactly ref3), folded pale linen covers, and disassembled electric table lamp: small brass base, detached ivory shade and coiled unplugged cord exactly as ref3. NO glass oil lantern, NO lit bulb, NO portrait or picture frame, NO extra hidden objects. Blue floral tied bundle and checked cream/red parcel remain on floor beside it as ref2, partly visible at lower-left if crop. A sliver of matching bench at right and hanging coat hem can identify position. Same overcast neutral DAY, gray stone floor, blue-grey wallpaper above panels, soft natural contact shadows, refined aged dark wood. All inspected objects within central70% width so phone crop doesn't hide contents; extra wall at top and floor at bottom for PORTRAIT9:16 composition. No entrance door, console or stairs here; this is the chest area on south wall, not where ref1 used to put it. Whole single painting, no people, UI, text or collage.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG09.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG08.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG10.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-f83c98fa-4a03-4961-ba95-ec46c446d5d0.png",
+    "sha256": "0ee25c536c3af8a33faa1e4f9dac9859e876c7568f60848225d733ea96397051",
+    "status": "installed immediately after visual inspection"
+  },
+  {
+    "id": "BG12",
+    "prompt": "Repaint a whole painterly private-letter close-up for a Russian visual novel in a clearly VERTICAL PORTRAIT9:16 composition (width1024 height1792 framing). Letter must be FULLY VISIBLE within central75% image width, with DARK WALNUT TABLE MARGINS left and right, not cropped words. A modest PORTRAIT A5 ivory sheet, torn into FOUR matching roughly quarter-sheet pieces and neatly reassembled, thin visible seams in irregular cross pattern. Upper-left quarter contains the salutation and beginning; its exposed portion matches the small «Аркадий,» fragment seen in ref2 basket, the rest of that quarter was hidden under scraps in basket. This is ordinary cream stationery with softly torn edges, not giant calligraphy or ancient parchment. Exact neat readable Russian handwriting, wrap into these SHORT lines to keep whole text readable on phone:\n«Аркадий,\nПрости за разговор\nпри гостях.\nЯ не хочу убрать Елену\nиз твоей жизни.\nХочу, чтобы мы вместе\nрешили, как жить\nв этом доме.»\nAll words exact; no omissions/added claims, no arrows/placeholder dashes. Letter sits flat, slight oblique overhead view, soft contact shadows and consistent daylight, fine wood grain of SAME console. A tiny edge of plain linen runner at upper left is okay. Sheet occupies central upper75% height, lower20% is just table so dialogue UI covers no words. Ref1 target text/style, ref2 torn-piece continuity only. NO lace, cup, pen, UI, people or extra notes. Preserve elegant whole painted style, coherent paper perspective. Extra real tabletop around sheet for safe PORTRAIT9:16 framing.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG12.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG11.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-74bc0db2-aefc-49d8-bd84-66c8792c7896.png",
+    "sha256": "73cae506f5e6b4dd1838455f02c97ed3626cb2ad0b8401eee6e460f618ebbdeb",
+    "status": "installed immediately after visual inspection"
+  },
+  {
+    "id": "BG53",
+    "prompt": "Repaint entire portrait visual-novel object shot. Use reference1 for SAME daylight bedroom desk, window, lamp, clock, books, simple chair, soft wood/paint style. Replace impossible two-room winding map on the paper with NIKITA'S HAND-DRAWN ROUTE NOTES, a clear honest schematic, not a detailed made-up complete floor plan. One centered cream sheet, readable at phone scale. At TOP of sheet a small graphite plan of JUST THE ENTRANCE HALL exactly from ref2: horizontal rectangle; WEST entrance opening on left by lower stairs; EAST gallery door on right lower part (label «Галерея»); upper/north L-shaped stairs with short flight near left then turning right; along lower/south wall three small footprints in correct order left-to-right «столик», «скамья», «сундук». Keep drawing very simple, no technical camera arrows, no extra doors or passages placed on that plan. Below plan, a separate hand-written numbered route joined by dashed arrows (no line through a wall): «1. Спустился по лестнице» → «2. Заглянул в кабинет» → «3. Остановился у библиотеки». Small header «Со слов Никиты». These are sequential route NOTES, do not depict unspecified physical door positions or any trip into gallery, no invented transfer, no culprit footprints. Handwritten legible clean Cyrillic, elegant restrained graphite rather than technical glyph clutter. Page dominates center, all letters and diagram inside central78% width, unobscured by UI lower area. Vertical portrait 992x1586 framing. No people, no pasted overlay. One coherent painting over desk scene. Ref2 is hall geometry guide only, not art style.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG53.png",
+      "D:/programming/Kurs_KG/prototype_dev/final_visual_2026_12_16/hall/hall_plan.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-14c1fbc6-2d7d-4a4b-bb1d-d57a8a1251d8.png",
+    "sha256": "8b6ff6eea672c694acb7f1c0ef91da36f818c370d9de0709f1f92376ea9b8599",
+    "status": "installed immediately after visual inspection"
+  },
+  {
+    "id": "BG08",
+    "prompt": "Repaint the ENTIRE same inspection scene on a taller VERTICAL PORTRAIT canvas, 992 pixels wide and 1586 pixels tall aspect 5:8, with generous uncropped margins on both sides. Keep the EXACT same dark rectangular closed chest, center brass keyhole, four short square feet, blue floral tied bundle and cream/red checked parcel in the same hall position beside the left end of the bench, and visible coat hem at right as reference. Step back slightly from the chest so all four edges of tabletop and the parcels are visible, chest occupies only70% of image WIDTH. The paper/parcel objects must stay inside central80% width. Include more blue-grey upper wallpaper and gray stone floor below, naturally continuing the perspective. Purpose is complete readable composition on a tall phone, no cut-off chest left edge or half-parcel. Chest stays on south wall next to bench/rack, no entrance door, console, lamp, picture or stairs invented here. Same cool overcast DAY, same wood richness/lighting/contact shadows, coherent painterly realism, one whole illustration. No collage, no borders or UI, no people, no open lid. Portrait as game BG03, not a square enlargement.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG08.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG03.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-61af7ec2-7d7a-4bd0-b4b5-648c8dc1d7f7.png",
+    "sha256": "cb24185fe3ef11f20d76544645166e9b36f1b97551932b46674c7591871a41bd",
+    "status": "installed immediately after visual inspection"
+  },
+  {
+    "id": "BG05",
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-054e38dd-7702-4184-8313-c2bcdcf4992c.png",
+    "prompt": "Create complete painterly visual-novel NIGHT insert, vertical 5:8. It is a close viewpoint of the CLOSED LIBRARY DOOR and its quiet brass latch seen from the HALL SIDE. Reference1 is old misleading corridor to replace: retain only blue low midnight light and hall grey stone/walnut panel material. Reference2 is the SAME library door seen from INSIDE earlier, match its exact walnut trim, one tall rectangular panel above handle, narrow middle rectangular panel and one large rectangular lower panel. Here door fully CLOSED, viewed from opposite side, hinge side right, modest brass lever/escutcheon left at normal waist height. Frame centered on latch and nearby door/wall; cropped close enough to establish no other door or passage architecture. Same dim blue night fill with a tiny soft warm reflection on brass from off screen; no glowing slit under library door (gallery door is the one with light under it). Plain strip of blue-grey hall wall and wood panels, small patch gray stone floor; do NOT depict any long corridor, row of windows, shelf, console, flower vase, picture or stair here. Library threshold has stone on camera side. No people, UI, narrative text, wet light streaks or bizarre metal hardware. Refined coherent whole painting, no collage or pasted fragments. Mystery atmosphere with the handle well readable.",
+    "sha256": "0a5f1548663c2c7c78cde413e9aa86a3441817b496b33dcd988b9c48c4910f8f",
+    "status": "installed immediately after visual inspection"
+  },
+  {
+    "id": "BG59",
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-1927180d-7432-4ce1-a3c7-74319133084e.png",
+    "prompt": "Repaint a COMPLETE finished painterly close-up in the SAME study, exact VERTICAL PORTRAIT 5:8 canvas like reference2 (992 wide x1586 tall framing), not landscape or square. Correct only FRAMING of reference1: pull back just enough and centre the two principal things so BOTH ENTIRELY FIT at once in the central 78% of width, with table margin before both side edges. The left object is one small dark woven fabric scrap with frayed edges lying flat on one clean ivory backing. The right one is one small ordinary handwritten household task paper, flat on same wood, with the EXACT TWO clearly readable short lines «Убрать чашки» and «Подготовить лампу» preceded by modest unchecked squares. Neither a label heading nor a statement of transfer. Both full edges of paper and scrap visible, all text and fibres legible, put them in central mid-height above lower UI. Same compact desk under the LEFT study window, same brass dome desk lamp OFF, pencil cup and stationery box, same blue-grey daylight as the canonical catalog shot ref2. Keep existing room materials, warm muted wood, soft contact shadows, no unrelated cups or objects. A little extra table surface above/below for portrait phone framing. No people, UI, borders, collage, typography overlay. Ref1 objects and precise arrangement, ref2 vertical aspect, composition scale and study material style.\n",
+    "sha256": "381fd1d7aca9974a7396ac9997ad1febb727ab1097d9223d630bd99825c24f68",
+    "status": "installed immediately after visual inspection"
+  },
+  {
+    "id": "BG63",
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-c70af848-084b-4294-8dd2-65c2ac926611.png",
+    "prompt": "Make a closer complete painterly book-catalog inspection shot of this SAME page and study desk, VERTICAL 5:8 992x1586-style framing. Ref1 is authoritative catalog/room/props, preserve rainy daylight, brass dome lamp OFF, cup, wooden box, carved compact walnut desk, no new things. Move viewpoint closer so CATALOG fills the central frame and the RIGHT HAND PAGE is the main focus, normal three-quarter overhead perspective. Left page may continue naturally out of frame on left; preserve its ruled filled-in entries so this looks like an actual used household catalogue. Right page clear enough to read on a 390px phone: heading «Каталог библиотеки», ruled simple columns «№», «Название», «Экз.», several naturally spaced rows. Important one exact handwritten title «Сады старой усадьбы» occurs ONCE in ONE row, a little darker than other ink and large enough to read; allow TWO LINES inside that single row to keep text legible: «Сады старой» / «усадьбы». Clear «1 экз.» in its quantity cell. Other rows quiet small handwritten existing nature-book entries, no new plot information, no duplicate title. Keep entire key title and quantity within middle75% of width, upper-middle of frame; don't crop any of its letters. No overly large poster headings, no intentionally blurred short main entry or gibberish, no blank notebook. Camera moves closer so plain empty desk is much less area. Cohesive fine illustrated realism, natural paper and wood perspective, no people, UI, overlays or collages.\n",
+    "sha256": "a1000131f46f87440ca0ee0c8eec00fff26dc17ead594ec604b33dd00a73d77e",
+    "status": "installed immediately after visual inspection"
+  },
+  {
+    "id": "BG11",
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-6b8c6e16-a232-4708-b15d-c3dc975e91dc.png",
+    "prompt": "Reference 1 is the canonical game illustration of the hall console and paper basket. Regenerate the full vertical 5:8 illustration, matching its exact camera, daylight, straight square tapered four walnut legs, rectangular tabletop, two front drawers with round brass knobs, flat undecorated ivory linen, tabletop open picture catalog, black phone, small brass box, stacked two books, same blue-and-white hydrangea vase, flat wall/wood panels, entry sidelight, stone floor, centered basket in the same position. This is one rendering, no collage. The ONLY scene change: show a partially concealed specific letter fragment in the wicker wastebasket, matching reference 2. This is NOT a small separate intact piece with a complete jagged perimeter. It is the much larger upper-left quarter of the A5 letter in reference 2: match the long top tear and left outer edge forming the original top-left corner, same ivory color and exact salutation «Аркадий,» with comma and uppercase А, same slender dark brown handwriting. That top-left corner projects out from underneath overlapping crumpled opaque papers in basket, angled slightly but readable; at least half of the larger fragment is visibly occluded by other paper, including all its bottom and right edges and ALL other writing. Papers in foreground overlap its lower half, physically hiding the following sentence, so the player only reads «Аркадий,» and cannot infer the rest; keep paper grain clean, normal hand-scale. Keep enough margin around basket and title, all inside viewport and above bottom 10% caption area, all 4 feet with believable shadows, rear legs may occlude as in reference 1. No change to existing objects or furniture, no extra text on newly visible fragments, no UI. Illustrated painterly realism, coherent perspective. Primary success criterion: visibly longer piece running UNDER papers, not a scattered tiny clipping; exact salutation is the only letter text.",
+    "sha256": "3a101f0408106840e09ef578542e10909908d203a798c7d4165acf0bec0d5f4b",
+    "status": "installed immediately after visual inspection"
+  }
+]

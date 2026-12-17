@@ -7,7 +7,17 @@ const serveGame=require('./test_runtime/serve_game.cjs');
 
 (async()=>{
   const root=__dirname;
-  const frames=JSON.parse(fs.readFileSync(path.join(root,'visual_states.json'),'utf8'));
+  const allFrames=JSON.parse(fs.readFileSync(path.join(root,process.env.REVIEW_STATES||'visual_states.json'),'utf8'));
+  const manifest=JSON.parse(fs.readFileSync(path.join(root,'build_manifest.json'),'utf8'));
+  const roomPaths=new Set(manifest.backgrounds_planned
+    .filter(bg=>bg.description.startsWith(process.env.REVIEW_ROOM||'' )).map(bg=>bg.path));
+  const indexes=process.env.REVIEW_INDICES?.split(',').map(Number);
+  const frames=allFrames.filter((frame,index)=>
+    (!indexes||indexes.includes(index))&&
+    (!process.env.REVIEW_DETAIL||frame.show.emotion.includes(process.env.REVIEW_DETAIL))&&
+    (!process.env.REVIEW_ROOM||roomPaths.has(frame.backgroundPath)));
+  assert(frames.length>0);
+  const output=path.join(root,'visual_review',process.env.REVIEW_SET||'');
   const backgrounds=[...new Set(JSON.parse(fs.readFileSync(path.join(root,'build_manifest.json'),'utf8'))
     .backgrounds_planned.map(({path:asset})=>asset)
     .filter(asset=>fs.existsSync(path.join(root,'../game',asset))))];
@@ -24,9 +34,11 @@ const serveGame=require('./test_runtime/serve_game.cjs');
   const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});
   const server=await serveGame(preview);
   const records=[];
+  fs.mkdirSync(output,{recursive:true});
+  fs.writeFileSync(path.join(output,'frames.json'),JSON.stringify(frames,null,2));
   try{
-    for(const [name,viewport] of Object.entries({desktop:{width:1440,height:960},mobile:{width:390,height:844}})){
-      const folder=path.join(root,'visual_review',name);
+    await Promise.all(Object.entries({desktop:{width:1440,height:960},mobile:{width:390,height:844}}).map(async ([name,viewport])=>{
+      const folder=path.join(output,name);
       fs.mkdirSync(folder,{recursive:true});
       const page=await browser.newPage({viewport});
       const errors=[];
@@ -67,12 +79,17 @@ const serveGame=require('./test_runtime/serve_game.cjs');
           const stage=document.getElementById('novelWindow').getBoundingClientRect();
           const rect=element.getBoundingClientRect();
           const backdrop=document.getElementById('bgLayer');
-          const backgroundWidth=backdrop.naturalWidth*stage.height/backdrop.naturalHeight;
+          const style=getComputedStyle(backdrop);
+          const zoom=new DOMMatrix(style.transform==='none'?undefined:style.transform).a;
+          const backgroundWidth=Math.max(stage.width,backdrop.naturalWidth*stage.height/backdrop.naturalHeight)*zoom;
           const pan=parseFloat(getComputedStyle(backdrop).objectPosition)/100;
-          return {top:(rect.top-stage.top)/stage.height,height:rect.height/stage.height,
+          return {filter:style.filter,zoom,origin:parseFloat(style.objectPosition.split(" ")[1])/100,top:(rect.top-stage.top)/stage.height,height:rect.height/stage.height,
                   offsetX:(rect.left+rect.width/2-stage.left-stage.width/2)/stage.height,
                   backgroundFocus:(.5*stage.width+pan*(backgroundWidth-stage.width))/backgroundWidth};
         });
+        if (/BG(210|213|227)\.png$/.test(frame.backgroundPath)) assert(geometry.filter.includes('saturate'),frame.background);
+        assert(Math.abs(geometry.zoom-frame.zoom)<.002,JSON.stringify({index,geometry,frame}));
+        assert(Math.abs(geometry.origin-frame.origin)<.002,JSON.stringify({index,geometry,frame}));
         const anchor=geometry.top+(frame.rimRatio??frame.footRatio??0)*geometry.height;
         assert(Math.abs(anchor-(frame.tableEdge??frame.footY??frame.top))<.002,JSON.stringify({index,geometry,frame}));
         assert(Math.abs(geometry.offsetX-frame.seatX)<.002,JSON.stringify({index,geometry,frame}));
@@ -81,13 +98,19 @@ const serveGame=require('./test_runtime/serve_game.cjs');
         }
         await page.locator('#dialog').evaluate(element=>element.blur());
         await page.locator('#novelWindow').screenshot({path:path.join(folder,String(index).padStart(3,'0')+'.png')});
+        if(process.env.REVIEW_CONTACT) {
+          const caption=await page.addStyleTag({content:'#dialog { visibility: hidden !important; }'});
+          await page.locator('#novelWindow').screenshot({path:path.join(folder,String(index).padStart(3,'0')+'-floor.png')});
+          await caption.evaluate(element=>element.remove());
+        }
         records.push({viewport:name,index,...geometry});
       }
       assert.deepEqual(errors,[]);
       console.log(name,frames.length,'background/portrait combinations captured');
       await page.close();
-    }
-    fs.writeFileSync(path.join(root,'visual_review/report.json'),JSON.stringify({
+    }));
+    records.sort((a,b)=>a.viewport.localeCompare(b.viewport)||a.index-b.index);
+    fs.writeFileSync(path.join(output,'report.json'),JSON.stringify({
       status:'passed',backgroundsDecoded:backgrounds.length,frames:frames.length,
       seatedFrames:frames.filter(frame=>frame.tableEdge!==null).length,records
     },null,2));

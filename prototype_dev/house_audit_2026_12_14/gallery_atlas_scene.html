@@ -1,0 +1,225 @@
+<!doctype html><meta charset="utf-8"><title>Галерея · единая сцена</title><body style="margin:0;background:#333">
+<script src="/game/lib/three.min.js"></script><script>
+(async()=>{
+const T=THREE,root='/prototype_dev/house_audit_2026_12_14/';
+const load=src=>new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(Error(src));im.src=root+src;});
+const [wall,west,parquet,rug,old,hook,south,foliage,hallDay,hallNight,lampPhoto,projections]=await Promise.all([
+ load('atlas/north_wall.png'),load('atlas/west_wall.png'),load('atlas/parquet.png'),load('atlas/rug.png'),
+ load('geometry/reference/BG15.png'),load('gallery_hook_sightline.png'),load('geometry/reference/BG18.png'),load('geometry/foliage.png'),load('atlas/hall_day.png'),load('geometry/reference/BG207.png'),load('atlas/picture_lamp.png'),
+ fetch(root+'geometry/projections.json').then(r=>r.json())]);
+const scene=new T.Scene();scene.background=new T.Color('#b6b7b1');
+const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,alpha:true});renderer.setSize(1000,1600);renderer.setPixelRatio(1);
+renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.NoToneMapping;renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;document.body.appendChild(renderer.domElement);
+const camera=new T.PerspectiveCamera(76,.625,.04,40),night={value:0},objects={};
+const texture=im=>{const t=new T.Texture(im);t.needsUpdate=true;t.colorSpace=T.SRGBColorSpace;t.anisotropy=16;return t;};
+function trimmed(im){const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const ctx=c.getContext('2d');ctx.drawImage(im,0,0);const data=ctx.getImageData(0,0,c.width,c.height).data;let x0=c.width,y0=c.height,x1=0,y1=0;for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++)if(data[(y*c.width+x)*4+3]>24){x0=Math.min(x0,x);y0=Math.min(y0,y);x1=Math.max(x1,x);y1=Math.max(y1,y);}const cut=document.createElement('canvas');cut.width=x1-x0+1;cut.height=y1-y0+1;cut.getContext('2d').drawImage(c,x0,y0,cut.width,cut.height,0,0,cut.width,cut.height);return {map:texture(cut),aspect:cut.width/cut.height};}
+function patch(im,x,y,w,h){const c=document.createElement('canvas');c.width=Math.round(w);c.height=Math.round(h);c.getContext('2d').drawImage(im,x,y,w,h,0,0,w,h);return texture(c);}
+function painted(map,color='#ffffff',extra={}){
+ const m=new T.MeshBasicMaterial({map,color,side:T.DoubleSide,...extra});
+ m.onBeforeCompile=s=>{
+  s.uniforms.galleryNight=night;
+  s.vertexShader='varying vec3 galleryPosition;\n'+s.vertexShader;
+  s.vertexShader=s.vertexShader.replace('#include <worldpos_vertex>','#include <worldpos_vertex>\ngalleryPosition=(modelMatrix*vec4(transformed,1.0)).xyz;');
+  s.fragmentShader='varying vec3 galleryPosition; uniform float galleryNight;\n'+s.fragmentShader;
+  s.fragmentShader=s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
+   vec3 tint=mix(vec3(.96,.97,.99),vec3(.38,.47,.63),galleryNight);
+   float n=exp(-dot((galleryPosition-vec3(2.45,2.13,.0))*vec3(1.,.85,2.),(galleryPosition-vec3(2.45,2.13,.0))*vec3(1.,.85,2.))*2.2);
+   float b=exp(-dot((galleryPosition-vec3(2.20,2.05,4.))*vec3(1.,.85,2.),(galleryPosition-vec3(2.20,2.05,4.))*vec3(1.,.85,2.))*2.2);
+   tint+=(n+b)*vec3(.55,.28,.05)*(.2+.8*galleryNight);
+   if(galleryPosition.y<.03){
+    vec2 a=(galleryPosition.xz-vec2(2.45,.75))/vec2(.65,.85);
+    vec2 d=(galleryPosition.xz-vec2(2.2,3.3))/vec2(.65,.75);
+    tint+=(exp(-dot(a,a)*1.6)+exp(-dot(d,d)*1.6))*vec3(.15,.085,.02)*galleryNight;
+   }
+   diffuseColor.rgb*=tint;`);
+ };
+ return m;
+}
+const wallMat=painted(texture(wall)),westMat=painted(texture(west));
+const timber=painted(patch(wall,wall.width*.17,wall.height*.77,wall.width*.08,wall.height*.16),'#b5a28d');
+const brass=new T.MeshStandardMaterial({color:'#aa8b4e',metalness:.65,roughness:.43});
+const iron=new T.MeshStandardMaterial({color:'#75786c',metalness:.30,roughness:.73});
+function box(id,x,y,z,w,h,d,m,parent=scene){const o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;parent.add(o);if(id)objects[id]=o;return o;}
+function quad(id,points,m,uv=[[0,1],[1,1],[0,0],[1,0]]){const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(points.flat(),3));g.setAttribute('uv',new T.Float32BufferAttribute(uv.flat(),2));g.setIndex([0,2,1,1,2,3]);g.computeVertexNormals();const mesh=new T.Mesh(g,m);scene.add(mesh);if(id)objects[id]=mesh;return mesh;}
+// Textures are material elevations. Every camera sees these SAME planes.
+function wallFace(id,p0,p1,material,vRail=.677,vCrown=.044,uMax=1){
+ const levels=[3,2.88,.9,0],v=[1,1-vCrown,1-vRail,0];
+ for(let i=0;i<3;i++)quad(id+i,[[p0[0],levels[i],p0[1]],[p1[0],levels[i],p1[1]],[p0[0],levels[i+1],p0[1]],[p1[0],levels[i+1],p1[1]]],material,[[0,v[i]],[uMax,v[i]],[0,v[i+1]],[uMax,v[i+1]]]);
+}
+wallFace('north',[0,0],[5,0],wallMat);
+wallFace('west',[0,0],[0,4],westMat,.698,.046);
+wallFace('east',[5,4],[5,0],wallMat,.677,.044,.8);
+// The south wall uses the same elevation, with a real hole for one doorway.
+function southPiece(id,x0,x1,y0,y1){
+ const vv=y=>y>=2.88?1-(3-y)/.12*.044:y>=.9?1-.044-(2.88-y)/1.98*(.677-.044):(y/.9)*(1-.677);
+ quad(id,[[x1,y1,4],[x0,y1,4],[x1,y0,4],[x0,y0,4]],wallMat,[[1-x1/5,vv(y1)],[1-x0/5,vv(y1)],[1-x1/5,vv(y0)],[1-x0/5,vv(y0)]]);
+}
+southPiece('southL',0,3.525,0,3);southPiece('southR',4.475,5,0,3);southPiece('southTop',3.525,4.475,2.15,3);
+quad('floor',[[0,0,0],[5,0,0],[0,0,4],[5,0,4]],painted(texture(parquet)));
+const ceilingCanvas=document.createElement('canvas');ceilingCanvas.width=1024;ceilingCanvas.height=768;const cc=ceilingCanvas.getContext('2d');cc.drawImage(wall,wall.width*.1,wall.height*.08,wall.width*.8,wall.height*.50,0,0,1024,768);cc.globalCompositeOperation='saturation';cc.fillStyle='#bbbbbb';cc.fillRect(0,0,1024,768);cc.globalCompositeOperation='screen';cc.fillStyle='rgba(190,188,177,.82)';cc.fillRect(0,0,1024,768);
+quad('ceiling',[[0,3,0],[5,3,0],[0,3,4],[5,3,4]],painted(texture(ceilingCanvas)));
+quad('rug',[[1.675,.008,1.475],[3.325,.008,1.475],[1.675,.008,3.225],[3.325,.008,3.225]],painted(texture(rug)));
+quad('hallFloor',[[2.6,-.001,4],[5.5,-.001,4],[2.6,-.001,6],[5.5,-.001,6]],painted(null,'#8e9497'));
+// A one-sided distant hall view through the doorway. It never blocks the
+// camera looking into the gallery from the hall.
+const hallMaps={day:texture(hallDay),night:texture(hallNight)};
+const hallMaterial=new T.MeshBasicMaterial({map:hallMaps.day,side:T.BackSide});
+quad('hallPortal',[[3.2,2.25,4.025],[4.8,2.25,4.025],[3.2,-.15,4.025],[4.8,-.15,4.025]],hallMaterial);
+// One single-leaf doorway, .95m wide and 2.15m high, flush floor.
+for(const x of [3.495,4.505])box(null,x,1.09,3.995,.075,2.22,.13,timber);
+box(null,4,2.205,3.995,1.085,.075,.13,timber);
+const door=new T.Group();door.position.set(4.475,0,4);door.rotation.y=-Math.PI/2;scene.add(door);
+box('doorLeaf',-.475,1.075,0,.95,2.15,.045,timber,door);
+for(const y of [.46,1.43])box(null,-.475,y,-.027,.74,.66,.012,timber,door);
+const knob=new T.Mesh(new T.SphereGeometry(.027,24,16),brass);knob.position.set(-.83,1.00,-.05);door.add(knob);
+// Six paintings are fixed world objects; source pixels are reused, never regenerated by camera.
+const artData={
+ N0:[old,[[414,371],[678,359],[679,738],[414,740]],2.45,1.75,.048,.64,.82,'N'],
+ W1:[old,[[254,338],[350,383],[350,568],[254,539]],.043,1.95,.49,.42,.50,'W'],
+ W2:[old,[[256,597],[325,622],[325,733],[256,717]],.043,1.32,.49,.38,.28,'W'],
+ N3:[hook,[[178,176],[296,209],[296,625],[178,594]],4.15,2.175,.043,1.10,.75,'N'],
+ N4:[hook,[[199,661],[283,678],[283,800],[199,788]],4.15,1.39,.043,.70,.38,'N'],
+ S5:[south,[[275,414],[620,414],[620,632],[275,632]],2.2,1.71,3.957,.95,.62,'S']
+};
+const portraitParts=[];
+for(const [id,[im,q,x,y,z,w,h,axis]]of Object.entries(artData)){
+ const backing=box(id+'back',x,y,z,axis==='W'?.042:w,h,axis==='W'?w:.042,timber);
+ const uv=[q[0],q[1],q[3],q[2]].map(([u,v])=>[u/im.width,1-v/im.height]);
+ let points;
+ if(axis==='N')points=[[x-w/2,y+h/2,z+.024],[x+w/2,y+h/2,z+.024],[x-w/2,y-h/2,z+.024],[x+w/2,y-h/2,z+.024]];
+ if(axis==='S')points=[[x+w/2,y+h/2,z-.024],[x-w/2,y+h/2,z-.024],[x+w/2,y-h/2,z-.024],[x-w/2,y-h/2,z-.024]];
+ if(axis==='W')points=[[x+.024,y+h/2,z-w/2],[x+.024,y+h/2,z+w/2],[x+.024,y-h/2,z-w/2],[x+.024,y-h/2,z+w/2]];
+ const picture=quad(id,points,painted(texture(im)),uv);
+ if(id==='N0')portraitParts.push(backing,picture);
+}
+const pale=quad('portraitShadow',[[2.13,2.16,.006],[2.77,2.16,.006],[2.13,1.34,.006],[2.77,1.34,.006]],painted(null,'#c7c7bc',{transparent:true,opacity:.26,depthWrite:false}));
+function tube(points,r,material){const curve=new T.CatmullRomCurve3(points.map(p=>new T.Vector3(...p)));const mesh=new T.Mesh(new T.TubeGeometry(curve,24,r,10,false),material);scene.add(mesh);return mesh;}
+for(const x of [2.22,2.68]){
+ const plate=new T.Mesh(new T.SphereGeometry(.020,20,12),brass);plate.scale.set(.65,1,.25);plate.position.set(x,2.13,.009);scene.add(plate);
+ tube([[x,2.13,.016],[x,2.105,.036],[x,2.087,.039],[x,2.095,.055]],.0045,brass);
+}
+const lampTrim=trimmed(lampPhoto);
+function lamp(id,x,z,side){
+ const s=side==='N'?1:-1,h=.57/lampTrim.aspect;const l=new T.Mesh(new T.CylinderGeometry(.030,.030,.57,32),brass);l.rotation.z=Math.PI/2;l.position.set(x,2.345,z+s*.20);scene.add(l);
+ const facade=new T.Mesh(new T.PlaneGeometry(.57,h),new T.MeshBasicMaterial({map:lampTrim.map,transparent:true,alphaTest:.02,side:T.DoubleSide}));facade.position.set(x,2.31+h/2,z+s*.235);if(side==='S')facade.rotation.y=Math.PI;scene.add(facade);objects[id]=facade;
+}
+lamp('lampN',2.45,.02,'N');lamp('lampS',2.2,3.98,'S');
+// Full-size cast-iron radiator: 1.45 x .60m, bottom .10m, sill .90m.
+for(let i=0;i<18;i++){
+ const z=1.35+i*(1.4/17);
+ for(const x of [.10,.20]){const rib=new T.Mesh(new T.CapsuleGeometry(.026,.548,6,12),iron);rib.position.set(x,.40,z);scene.add(rib);}
+}
+for(const y of [.14,.66]){const p=new T.Mesh(new T.CylinderGeometry(.026,.026,1.45,20),iron);p.rotation.x=Math.PI/2;p.position.set(.15,y,2.05);scene.add(p);}
+for(const z of [1.35,2.75])box(null,.15,.075,z,.055,.15,.055,iron);
+box('sill',.105,.89,2.05,.30,.045,2.27,timber);
+// Physical furniture remains in the same room coordinates.
+function leg(x,z,height,parent=scene){const profile=[[.024,0],[.034,.025],[.019,.08],[.015,height*.55],[.032,height*.70],[.021,height*.82],[.027,height]].map(([r,y])=>new T.Vector2(r,y));const l=new T.Mesh(new T.LatheGeometry(profile,24),timber);l.position.set(x,0,z);parent.add(l);return l;}
+box('consoleTop',4.15,.78,.28,1.4,.045,.42,timber);box('consoleApron',4.15,.675,.28,1.34,.17,.37,timber);
+for(const x of [3.51,4.79])for(const z of [.11,.45])leg(x,z,.755);
+for(const x of [3.81,4.49]){const h=new T.Mesh(new T.SphereGeometry(.014,16,12),brass);h.position.set(x,.675,.48);scene.add(h);}
+const table=new T.Group();scene.add(table);
+box('tableTop',0,.75,0,1.2,.045,.75,timber,table);box(null,0,.65,0,1.13,.16,.68,timber,table);
+for(const x of [-.54,.54])for(const z of [-.30,.30])leg(x,z,.727,table);
+for(const z of [-.35,.35])for(const x of [-.28,.28]){const h=new T.Mesh(new T.SphereGeometry(.014,16,12),brass);h.position.set(x,.65,z);table.add(h);}
+// Blue work chair travels with the portable table. The low window seat stays.
+const blue=painted(patch(west,west.width*.17,west.height*.25,west.width*.055,west.height*.60));
+box(null,0,.46,.60,.47,.10,.39,blue,table);
+for(const x of [-.19,.19])for(const z of [.44,.76])leg(x,z,.41,table);
+box(null,0,.82,.795,.43,.54,.035,timber,table);box(null,0,.82,.769,.36,.46,.012,blue,table);
+for(const x of [-.22,.22])box(null,x,.84,.795,.025,.59,.045,timber,table);
+box('seat',.25,.46,3.55,.50,.12,.48,painted(patch(west,west.width*.17,west.height*.25,west.width*.055,west.height*.60)));
+for(const x of [.06,.44])for(const z of [3.36,3.74])leg(x,z,.40);
+box('catalogueTop',2.2,1.02,3.58,.65,.035,.36,timber).rotation.x=-.32;
+leg(2.2,3.58,1.0);box(null,2.2,.04,3.58,.51,.055,.44,timber);
+const bookUV=[[340,726],[556,732],[367,809],[579,813]].map(([x,y])=>[x/south.width,1-y/south.height]);
+quad('cataloguePages',[[1.91,1.086,3.75],[2.49,1.086,3.75],[1.91,.985,3.42],[2.49,.985,3.42]],painted(texture(south)),bookUV);
+for(const [x,y,z,w,h,d,color,sourceY]of [[3.72,.824,.28,.25,.04,.18,'#536955',865],[3.74,.861,.28,.25,.03,.18,'#796d50',845]]){
+ box(null,x,y,z,w,h,d,painted(null,'#aa9f83'));
+ for(const dy of [-h/2,h/2])box(null,x,y+dy,z,w+.007,.004,d+.006,painted(null,color));
+ const uv=[[752,sourceY],[827,sourceY],[752,sourceY+15],[827,sourceY+15]].map(([u,v])=>[u/old.width,1-v/old.height]);
+ quad(null,[[x-w/2,y+h/2,z+.091],[x+w/2,y+h/2,z+.091],[x-w/2,y-h/2,z+.091],[x+w/2,y-h/2,z+.091]],painted(texture(old)),uv);
+}
+box('phoneBase',4.65,.824,.25,.14,.04,.16,painted(null,'#27292b'));const handset=box('phone',4.65,.935,.28,.065,.19,.035,painted(null,'#25272a'));handset.rotation.x=-.22;
+box(null,0,.045,.019,.041,.045,.003,painted(null,'#52676a'),handset);
+for(let y=0;y<4;y++)for(let x=0;x<3;x++)box(null,(x-1)*.014,-.006-y*.017,.019,.008,.009,.003,painted(null,'#777b78'),handset);
+// Soft contact shadows are attached to floor coordinates, not to the camera.
+const shadowCanvas=document.createElement('canvas');shadowCanvas.width=shadowCanvas.height=128;const sc=shadowCanvas.getContext('2d');const sg=sc.createRadialGradient(64,64,5,64,64,64);sg.addColorStop(0,'rgba(15,12,10,.65)');sg.addColorStop(.4,'rgba(15,12,10,.28)');sg.addColorStop(1,'rgba(15,12,10,0)');sc.fillStyle=sg;sc.fillRect(0,0,128,128);const shadowMat=new T.MeshBasicMaterial({map:texture(shadowCanvas),transparent:true,depthWrite:false,side:T.DoubleSide});
+function contact(x,z,w,d,parent=scene){const p=new T.Mesh(new T.PlaneGeometry(w,d),shadowMat);p.rotation.x=-Math.PI/2;p.position.set(x,.012,z);parent.add(p);}
+for(const x of [3.51,4.79])for(const z of [.11,.45])contact(x,z,.16,.13);
+for(const x of [-.54,.54])for(const z of [-.30,.30])contact(x,z,.15,.13,table);
+contact(2.2,3.58,.65,.55);for(const z of [1.35,2.75])contact(.15,z,.17,.13);
+// Foliage is loaded once. Only camera projection changes, NEVER its location.
+const foliagePlanes=[];
+function foliageObject(id,poly,bounds,x,base,z,planeHeight,basePad){
+ const c=document.createElement('canvas');c.width=bounds[2];c.height=bounds[3];const ctx=c.getContext('2d');ctx.save();ctx.translate(-bounds[0],-bounds[1]);ctx.beginPath();poly.forEach(([px,py],i)=>i?ctx.lineTo(px,py):ctx.moveTo(px,py));ctx.closePath();ctx.clip();ctx.drawImage(foliage,0,0);ctx.restore();
+ const g=new T.PlaneGeometry(planeHeight*c.width/c.height,planeHeight),p=new T.Mesh(g,painted(texture(c),'#ffffff',{transparent:true,alphaTest:.02}));p.position.set(x,base+planeHeight/2-basePad,z);scene.add(p);objects[id]=p;foliagePlanes.push(p);
+}
+foliageObject('plant',[[0,280],[625,280],[642,745],[705,890],[625,1000],[0,1000]],[0,280,705,720],.18,.92,2.30,.60,.033);
+foliageObject('lilac',[[645,200],[1280,200],[1280,1000],[710,1000],[695,740],[645,700]],[645,200,635,800],4.20,.805,.28,.50,.025);
+scene.add(new T.AmbientLight('#e0e6ea',.7));const fill=new T.DirectionalLight('#e5efff',.75);fill.position.set(-2,4,1.5);scene.add(fill);const warm=new T.PointLight('#ffd395',1.2,5,2);warm.position.set(2.45,2.3,.4);scene.add(warm);
+const actorGroup=new T.Group();scene.add(actorGroup);const humanMat=new T.MeshBasicMaterial({color:'#c95943'});
+for(const [id,p]of Object.entries(projections.wide.actors)){const h=p.height,m=new T.Mesh(new T.CylinderGeometry(.16,.18,h-.23,16),humanMat);m.position.set(p.world[0],(h-.23)/2,p.world[1]);actorGroup.add(m);const head=new T.Mesh(new T.SphereGeometry(.115,20,16),humanMat);head.position.set(p.world[0],h-.115,p.world[1]);actorGroup.add(head);}
+function render(view='wide',morning=true,people=false,group='common',tableMoved=false){
+ const data=projections[group!=='common'?group:view]||projections[view],v=projections[view].camera;
+ camera.position.fromArray(v.eye);camera.lookAt(...v.look);camera.fov=v.fov;camera.updateProjectionMatrix();camera.updateMatrixWorld(true);
+ night.value=morning?0:1;portraitParts.forEach(p=>p.visible=!morning);pale.visible=morning;actorGroup.visible=people;
+ hallMaterial.map=morning?hallMaps.day:hallMaps.night;
+ table.position.set(tableMoved?4.6:1.25,0,tableMoved?2.2:3.15);table.rotation.y=tableMoved?-Math.PI/2:0;
+ for(const p of foliagePlanes)p.rotation.y=Math.atan2(camera.position.x-p.position.x,camera.position.z-p.position.z);
+ renderer.render(scene,camera);
+ const plant=objects.plant;const pot=new T.Vector3(.18,.92,2.30).project(camera);
+ const bounds=[];for(const x of [-.5,.5])for(const y of [-.5,.5]){const p=new T.Vector3(x*.60*705/720,y*.60,0).applyMatrix4(plant.matrixWorld).project(camera);bounds.push([(p.x+1)/2,(1-p.y)/2]);}
+ return {...data,view,morning,tableMoved,plant:{world:[.18,.92,2.30],pot:{x:(pot.x+1)/2,y:(1-pot.y)/2},bounds}};
+}
+window.gallery={render,objects,scene,camera,views:Object.fromEntries(Object.entries(projections).map(([k,v])=>[k,v.camera]))};render();window.READY=true;
+const spriteImages=new Map();
+async function spriteImage(path){if(!spriteImages.has(path))spriteImages.set(path,new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(Error(path));im.src='/'+path.replaceAll('\\','/');}));return spriteImages.get(path);}
+window.gallery.renderCharacters=async job=>{
+ render(job.view,job.morning,false,'common',job.tableMoved||false);
+ const originalBackground=scene.background,materialWrites=new Map();
+ scene.background=null;
+ scene.traverse(o=>{if(o.isMesh)for(const m of Array.isArray(o.material)?o.material:[o.material]){if(!materialWrites.has(m)){materialWrites.set(m,m.colorWrite);m.colorWrite=false;}}});
+ const actors=new T.Group();scene.add(actors);window.gallery.characterProjectionReport=[];
+ for(const layer of job.layers){
+  const im=await spriteImage(layer.source),gain=layer.metres/(layer.referenceFeet-layer.referenceHead)*(job.view==='threshold'?1.16:1);
+  const tex=texture(im);if(layer.mirrored){tex.repeat.x=-1;tex.offset.x=1;}
+  const lamp=Math.exp(-((layer.world[0]-2.45)**2+(layer.world[1]-.12)**2)*1.1);
+  // Evening figures receive subdued ambient light; the portrait lamp adds
+  // a restrained warm contribution that falls off with distance.
+  const col=new T.Color(1,1,1); // Source already carries the room's RGB grade.
+  const p=new T.Mesh(new T.PlaneGeometry(im.width*gain,im.height*gain),new T.MeshBasicMaterial({map:tex,color:col,side:T.DoubleSide,transparent:true,alphaTest:.02}));
+  p.position.set(layer.world[0],(layer.sourceFeet-im.height/2)*gain,layer.world[1]);
+  if(job.view==='threshold'&&job.layers.length>1){
+   // Keep the two silhouettes readable inside the painted oblique opening.
+   const right=new T.Vector3().setFromMatrixColumn(camera.matrixWorld,0);
+   p.position.addScaledVector(right,layer===job.layers[0]?-.18:-.06);
+  }
+  p.rotation.y=Math.atan2(camera.position.x-p.position.x,camera.position.z-p.position.z);
+  if(layer.character==='Илья'){
+   // Preserve the approved flat drawing, as in the other rooms. Turning
+   // a tall card toward the actor-to-camera vector introduces depth across
+   // its width: the low edge projects diagonally and the body is sheared.
+   // Align the card with the camera image plane, keeping the foot anchor.
+   const sole=new T.Vector3(0,(im.height/2-layer.sourceFeet)*gain,0);
+   const anchor=sole.clone().applyEuler(p.rotation).add(p.position);
+   p.quaternion.copy(camera.quaternion);
+   p.position.copy(anchor).sub(sole.applyQuaternion(p.quaternion));
+  }
+  actors.add(p);p.updateMatrixWorld(true);
+  if(layer.character==='Илья'){
+   const project=(x,y)=>p.localToWorld(new T.Vector3(x,y,0)).project(camera);
+   const a=project(-.2,-.5),b=project(.2,-.5),c=project(0,.5),d=project(0,-.5);
+   window.gallery.characterProjectionReport.push({character:layer.character,view:job.view,
+    horizontalSlope:(b.y-a.y)/(b.x-a.x),verticalSlope:(c.x-d.x)/(c.y-d.y)});
+  }
+  const shadow=new T.Mesh(new T.PlaneGeometry(.58,.36),shadowMat.clone());shadow.material.colorWrite=true;shadow.material.depthTest=false;shadow.renderOrder=-1;shadow.rotation.x=-Math.PI/2;shadow.position.set(layer.world[0],.025,layer.world[1]);actors.add(shadow);
+ }
+ renderer.setSize(job.size,job.size);camera.aspect=1;camera.updateProjectionMatrix();renderer.setClearColor(0,0);renderer.render(scene,camera);
+ const png=renderer.domElement.toDataURL('image/png');
+ scene.remove(actors);actors.traverse(o=>{if(o.isMesh){o.geometry.dispose();o.material.dispose();}});
+ for(const [m,w]of materialWrites)m.colorWrite=w;
+ scene.background=originalBackground;renderer.setSize(1000,1600);camera.aspect=.625;camera.updateProjectionMatrix();
+ return png;
+};
+})().catch(e=>{console.error(e);window.FAILURE=String(e)});
+</script>

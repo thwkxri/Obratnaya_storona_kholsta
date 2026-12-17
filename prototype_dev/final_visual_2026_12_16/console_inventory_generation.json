@@ -1,0 +1,11 @@
+[
+  {
+    "id": "BG10",
+    "prompt": "Create a complete finished painterly visual-novel object shot. REPLACE old malformed console in reference1 with EXACT single rectangular walnut console of ref2. Same 140x55x78cm table, ONE flat rectangular top, two equal drawers on long FRONT only, plain short left end, FOUR straight square tapered legs, no lower braces, no stepped ledge, no turned legs. Plain OFF-WHITE linen runner flat on top, NO lace or fringe. Same location in hall left of rainy glazed entry, single landscape and brass wall sconce above. OVERCAST DAY, sconce off. Change CONTENTS for inspection after opening storage chest: keep permanent blue-white vase with WHITE hydrangeas back-right, TWO brown books and small brass closed box back-left. The phone/open art catalogue are temporarily cleared for inspection. Place two small rolled woven runners front-left, stack of folded pale linen covers at right, and ONE SMALL DISASSEMBLED TABLE LAMP laid on the clear middle: brass base with detached small ivory shade beside it, coiled unplugged cord, NOT illuminated (broken switch). Simple physically sensible pieces on ONE support plane, no tangled wire. On front-right one handwritten HOUSEHOLD INVENTORY SHEET, not a vague open book, exact concise Cyrillic text: «Четверг. В мастерскую.\nЛампа — сломан выключатель.\nДорожки — 2.\nПолотняные чехлы.» A pen beside sheet. Objects don't overlap unnaturally or float; natural paper perspective and clear lamp assembly. Full coherent painted illustration with clear contact shadows, refined aged wood, neutral daytime blue-grey walls, no new furniture, no people/UI, no collage. Ref1 only story objects; ref2 absolute furniture shape/location/style.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG10.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG03.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-eb157f0d-5c80-4e85-a8af-b6946f2a93be.png"
+  }
+]

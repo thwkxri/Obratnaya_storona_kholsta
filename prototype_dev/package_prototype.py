@@ -1,11 +1,14 @@
 from pathlib import Path
+import os
 import json, hashlib, zipfile
 
 ROOT=Path(__file__).resolve().parent.parent
 DEV=ROOT/'prototype_dev'
 GAME=ROOT/'game'
 manifest=json.loads((DEV/'build_manifest.json').read_text('utf8'))
-active={bg['id'] for bg in manifest['backgrounds_planned'] if (GAME/bg['path']).is_file()}
+declared_active=manifest.get('active_background_ids')
+active={bg['id'] for bg in manifest['backgrounds_planned']
+        if (GAME/bg['path']).is_file() and (declared_active is None or bg['id'] in declared_active)}
 background_files={bg['path'] for bg in manifest['backgrounds_planned'] if bg['id'] in active}
 assert len(active)==manifest['active_backgrounds'], 'Rebuild story.js after changing the background files'
 lines=['# Реестр фоновых изображений','',
@@ -23,10 +26,16 @@ with (DEV/'character_staging.json').open('w',encoding='utf8') as out:
 release=json.loads((DEV/'upstream/vn-vertical-engine-update/release-manifest.json').read_text('utf8'))
 verified=[]
 for path,metadata in release['files'].items():
-    assert hashlib.sha256((GAME/path).read_bytes()).hexdigest()==metadata['sha256'],path
-    verified.append(path)
+    data=(GAME/path).read_bytes()
+    if path=='index.html':
+        # The only local extension to the upstream page is our scene stylesheet.
+        link=b'  <link rel="stylesheet" href="scene-light.css" />\n</head>'
+        assert data.count(link)==1 and (GAME/'scene-light.css').stat().st_size>0
+        data=data.replace(link,b'</head>')
+    assert hashlib.sha256(data).hexdigest()==metadata['sha256'],path
+    if path!='index.html':verified.append(path)
 archive=ROOT/'Obratnaya_storona_kholsta_prototype_v1.zip'
-temporary=archive.with_suffix('.tmp')
+temporary=archive.with_suffix(f'.{os.getpid()}.tmp')
 with zipfile.ZipFile(temporary,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=1) as z:
     for f in sorted(GAME.rglob('*')):
         if f.is_file():z.write(f,'Obratnaya_storona_kholsta/'+f.relative_to(GAME).as_posix())
@@ -36,6 +45,6 @@ with zipfile.ZipFile(temporary) as z:
 temporary.replace(archive)
 with archive.open('rb') as file:
     digest=hashlib.file_digest(file,'sha256').hexdigest()
-report={'archive':archive.name,'size_bytes':archive.stat().st_size,'sha256':digest,'unchanged_system_files':verified,'character_pngs':len(manifest['characters']),'scene_ready_pngs':104,'background_pngs':len(background_files)}
+report={'archive':archive.name,'size_bytes':archive.stat().st_size,'sha256':digest,'unchanged_system_files':verified,'index_extension':'scene-light.css','character_pngs':len({row['destination'] for row in manifest['characters'] if row.get('runtime',True)}),'scene_ready_pngs':104,'background_pngs':len(background_files)}
 (DEV/'package_manifest.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf8')
 print(json.dumps({k:v for k,v in report.items() if k!='unchanged_system_files'}))

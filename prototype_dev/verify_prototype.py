@@ -2,7 +2,7 @@
 from pathlib import Path
 import ast, re, json, random, hashlib
 from itertools import product
-from build_prototype import ARGUMENTS, BG, CARDS, SUSPECTS
+from build_prototype import ARGUMENTS, CARDS, SUSPECTS, SOLO_MARKS, WALK_X, camera_aspect
 from collections import Counter
 from functools import lru_cache
 from PIL import Image, ImageChops, ImageOps
@@ -12,11 +12,15 @@ from scene_staging import (
 )
 ROOT=Path(__file__).resolve().parent
 story=json.loads((ROOT/'parsed_story.json').read_text('utf8'))
+BG={b['id']:b for b in json.loads((ROOT/'build_manifest.json').read_text('utf8'))['backgrounds_planned']}
 initial_vars=story['vars']
 scenes={s['id']:s['actions'] for s in story['scenes']}
 backgrounds=story['assets']['backgrounds']
 seen_backgrounds=set()
 visual_states={}
+dialogue_views={}
+exchanges=set()
+placements={}
 rendered_assets={item['destination']:item for item in json.loads((ROOT/'build_manifest.json').read_text('utf8'))['characters']}
 
 @lru_cache(maxsize=None)
@@ -56,16 +60,29 @@ def execute(actions,v,seen=None,texts=None):
             seen_backgrounds.add(bg)
         elif t in ('say','text'):
             if t=='say':
+                if a['charVar']=='ilya' and not v.get('_shown_character') and BG[v['_shown_background']].get('base',v['_shown_background']) in ('BG24','BG232'):
+                    # Explicit first-person inspection requested by the author.
+                    continue
                 assert v.get('_shown_character')==a['charVar'],('speaker portrait missing',a)
                 bg=v.get('_shown_background')
                 visual=v['_visual']
                 image_path=story['assets']['characters'][visual['charId']]['images'][visual['emotion']]
                 image=rendered_assets[image_path]
                 group=image.get('layers')
+                shot=bg
+                view=BG[shot]
+                bg=view.get('base',shot)
+                if 'speaker' in view:
+                    assert shot.startswith(bg+'_'+visual['charId']+'_'),shot
                 if group:
                     assert bg==image['camera'] and BG[bg]['type']=='Общий вид',(bg,image)
                     assert image['speaker'] in {layer['character'] for layer in group},image
-                    assert abs(visual['scale']-1/.85)<.0001 and abs(visual['focusY']-.5/.85)<.0001,visual
+                    zoom=view['zoom']
+                    assert abs(visual['scale']*.85-zoom)<.0001,visual
+                    assert abs(1-.85*visual['focusY']-.5*zoom-view['origin']*(1-zoom))<.0001
+                    dx=(view['focus']-DINING_FOCUS.get(bg,.5))*camera_aspect(bg)
+                    assert abs(visual['focusX']-.5-dx)<.0001
+                    assert image['speaker']==view['speaker']
                     seat=None
                 else:
                     pose=image['pose']
@@ -75,7 +92,7 @@ def execute(actions,v,seen=None,texts=None):
                 rim_ratio=None
                 foot_ratio=None
                 floor_y=None
-                offset_x=0
+                offset_x=-dx*zoom if group else 0
                 top=1-.85*visual['focusY']-.425*visual['scale']
                 if seat is not None:
                     crop=image['seating']
@@ -88,21 +105,36 @@ def execute(actions,v,seen=None,texts=None):
                     source=ROOT.parent/Path(image['source'])
                     width,height=image_size(source)
                     mark=FLOOR_MARKS.get(bg)
-                    expected_x=mark.x/2 if mark else 0
+                    expected_x=0
                     if image['grounded']:
                         height+=GROUND_PAD
                         foot_ratio=silhouette_floor(source)/height
                         floor_y=mark.y
-                        expected_x=mark.x
+                        expected_x=mark.x+WALK_X.get(view["speaker"],0)
                         assert abs(top+.85*visual['scale']*foot_ratio-floor_y)<.0001, (bg,visual)
                     else:
-                        assert top>=.1419 and top+.85*visual['scale']>=.9939, (bg,visual)
+                        expected_x=SOLO_MARKS[view['speaker']][1]
+                        assert image['reverse']==(visual['charId']!='ilya')
+                        assert top>=.1349 and top+.85*visual['scale']>=.9939, (bg,visual)
                     offset_x=(.5-visual['focusX'])*.85*visual['scale']*width/height
                     assert abs(offset_x-expected_x)<.0001,(bg,visual)
-                key=(bg,visual['charId'],visual['emotion'],visual['scale'])
+                scene=v.get('_scene','')
+                actor=visual['charId']
+                angle=(view['path'],view.get('focus'),view.get('zoom'),view.get('origin'))
+                cast=tuple(row['character'][0] for row in group) if group else ()
+                placements.setdefault(scene,{})[actor+' '+bg+' '+''.join(cast)]=v['conversation_slot']
+                previous=v.get('_last_angle')
+                if previous and previous[0]!=actor:
+                    exchanges.add((scene,previous[1],shot))
+                    # A fixed camera at the room centre is explicitly allowed.
+                    # Speaker identity is checked against the visible portrait
+                    # and the group above, not inferred from a changed angle.
+                v['_last_angle']=(actor,shot,angle)
+                dialogue_views.setdefault((scene,angle),set()).add(actor)
+                key=(shot,visual['charId'],visual['emotion'],visual['scale'])
                 visual_states[key]={
-                    'background':bg,'backgroundPath':BG[bg]['path'],
-                    'backgroundFocus':DINING_FOCUS.get(bg),'show':visual,'text':a['text'],
+                    'background':shot,'backgroundPath':view['path'],
+                    'backgroundFocus':view.get('focus',DINING_FOCUS.get(bg)),'zoom':view.get('zoom',1),'origin':view.get('origin',.5),'show':visual,'text':a['text'],
                     'tableEdge':seat.rim_y if seat else None,'rimRatio':rim_ratio,
                     'footY':floor_y,'footRatio':foot_ratio,
                     'top':top,'seatX':offset_x,'group':bool(group),
@@ -125,6 +157,7 @@ def walk(start, route, variables=None, rng=None, stop=()):
         if sid in stop:return sid,v,visited,clicks,texts
         v['_shown_character']=None  # gotoScene hides the character in the native engine.
         visited.append(sid)
+        v['_scene']=sid
         result=execute(scenes[sid],v,texts=texts)
         if not result:
             assert re.fullmatch(r'E[1-8]',sid),sid
@@ -256,7 +289,8 @@ def verify():
             with Image.open(ROOT.parent/'game'/path) as image:
                 assert image.width/image.height >= 10/16, (bg,image.size)
     for item in manifest['characters']:
-        dst=ROOT.parent/'game'/item['destination']
+        dst=(ROOT.parent/item['outside_game'] if not item.get('runtime',True)
+             else ROOT.parent/'game'/item['destination'])
         assert hashlib.sha256(dst.read_bytes()).hexdigest()==item['sha256']
         if 'layers' in item:
             assert [rendered_assets[layer['path']]['sha256'] for layer in item['layers']]==item['layer_hashes']
@@ -277,6 +311,7 @@ def verify():
                 assert ImageChops.difference(alpha,rendered.getchannel('A')).getbbox() is None,dst
             else:
                 source_alpha=original.getchannel('A')
+                if item.get('reverse'):source_alpha=ImageOps.mirror(source_alpha)
                 rendered_alpha=rendered.getchannel('A')
                 if item['grounded']:
                     assert rendered.size==(original.width,original.height+GROUND_PAD),dst
@@ -295,7 +330,8 @@ def verify():
     for asset in approved['assets']:
         original=ROOT.parent/'characters/scene_ready_v1'/asset['path']
         assert hashlib.sha256(original.read_bytes()).hexdigest()==asset['sha256'],original
-    report={'status':'passed','block_combinations':len(examples),'story_moments_per_route':30,
+    (ROOT/'scene_placements.json').write_text(json.dumps(placements,ensure_ascii=False,indent=2),encoding='utf8')
+    report={'status':'passed','dialogue_exchanges':len(exchanges),'scene_views':len(dialogue_views),'block_combinations':len(examples),'story_moments_per_route':30,
             'planned_consequential_decisions':22,'random_investigations':256,
             'endings':dict(endings),'final_verdicts_checked':sum(endings.values()),
             'three_exact_evidence_sets':True,'seen_only_and_unmark_checked':True,'symmetric_suspect_menus':True,

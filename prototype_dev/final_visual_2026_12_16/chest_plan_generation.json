@@ -1,0 +1,19 @@
+[
+  {
+    "id": "BG08",
+    "prompt": "Create complete painterly mystery visual-novel object shot, vertical. REPLACE the location of storage chest in ref1: AUTHORITATIVE ref2 shows the real SOUTH WALL of the entrance hall, with chest LEFT, coat rack/bench MIDDLE and rectangular console RIGHT near entrance glazing. Show a natural closer camera from room centre toward the CHEST area at LEFT of ref2, eye height about1.2m looking slightly downward. The SAME dark wooden rectangular closed chest from ref2, four short square feet, hinged flat lid, simple front brass escutcheon. Same BLUE floral tied fabric bundle and small cream/red checked parcel in front-left as ref2. A small portion of the bench and hanging coats is visible at RIGHT edge to establish real continuity. Chest stands against SOUTH dark wood panel wall, not at entrance door, not underneath console's wall painting/sconce. No entrance glazing, gallery door, console or stairs in this tight crop because those are elsewhere. No invented lamp/picture over chest. Clear cool overcast DAY, fine blue-grey wallpaper above panels, gray stone floor, soft grounded contact shadows. Physically credible chest dimensions about1m width x.55m depth x.65m height, shown CLOSED, no contents revealed before choice. Ref1 only story object, ref2 authoritative furniture and location. One whole elegant painted illustration, no people, UI, diagrams, pasted objects or 3D render.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG08.png",
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG225.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-f1ffd272-6686-4bd1-b856-59d55ca6797c.png"
+  },
+  {
+    "id": "BG77",
+    "prompt": "Precise correction to this WHOLE painterly paper-plan image. Preserve both room plans EXACTLY: gallery5x4m, library6x5m, windows, doors, bookshelf/desk/chair positions, red portrait-to-easel proposal arrow, paper, camera, lettering, pencils and table. Add ONLY TWO small hand-drawn annotations required by the scene: 1) a light RED PENCIL OVAL around the proposed EASEL next to reading desk in the lower library plan, clearly circling its intended floor spot, not changing its position. 2) On adjacent free RIGHT MARGIN of the paper next to the library plan, draw a SMALL GRAPHITE DETAIL SKETCH of a CLOSED HINGED BOOKCASE SECTION with books on shelves and a clearly marked small BRASS HANDLE on its edge. Short handwritten label «Секция шкафа» and tiny arrow with «ручка». This is a separate margin detail, NOT another room, NOT a change to the floorplan. It shows a cabinet that can open, not its contents. No hidden portrait, no opened secret doorway or cavity in the diagram. Keep the principal room plans and reading-desk placement unchanged. Natural restrained colored-pencil annotations on paper, readable Cyrillic, whole coherent artwork, no UI, no people.",
+    "refs": [
+      "D:/programming/Kurs_KG/game/assets/backgrounds/BG77.png"
+    ],
+    "source": "C:/Users/Дима/.codex/generated_images/01a2764b-d30a-7f61-824c-eee5f16540a1/exec-0cb3bd08-699a-44b8-af4a-38bf70ad750b.png"
+  }
+]

@@ -1,0 +1,846 @@
+{
+  "status": "passed",
+  "frames": 42,
+  "records": [
+    {
+      "viewport": "mobile",
+      "id": "BG17",
+      "natural": [
+        941,
+        1671
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG17",
+      "natural": [
+        941,
+        1671
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG03",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG03",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG71",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "100% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG71",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "100% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG48",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG48",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG54",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "0% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG54",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "0% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG50",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG50",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG20",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG20",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG72",
+      "natural": [
+        760,
+        1350
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG72",
+      "natural": [
+        760,
+        1350
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG06",
+      "natural": [
+        941,
+        1672
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG06",
+      "natural": [
+        941,
+        1672
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG07",
+      "natural": [
+        941,
+        1672
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG07",
+      "natural": [
+        941,
+        1672
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG08",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG08",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG09",
+      "natural": [
+        948,
+        1659
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG09",
+      "natural": [
+        948,
+        1659
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG10",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG10",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG22",
+      "natural": [
+        941,
+        1671
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG22",
+      "natural": [
+        941,
+        1671
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG23",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG23",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG25",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "76% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG25",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "76% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG11",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG11",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG12",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG12",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG27",
+      "natural": [
+        941,
+        1671
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG27",
+      "natural": [
+        941,
+        1671
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG28",
+      "natural": [
+        941,
+        1671
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG28",
+      "natural": [
+        941,
+        1671
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG29",
+      "natural": [
+        942,
+        1670
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG29",
+      "natural": [
+        942,
+        1670
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG77",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG77",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG59",
+      "natural": [
+        1199,
+        1312
+      ],
+      "position": "67% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG59",
+      "natural": [
+        1199,
+        1312
+      ],
+      "position": "67% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG32",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG32",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG33",
+      "natural": [
+        827,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG33",
+      "natural": [
+        827,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG61",
+      "natural": [
+        1064,
+        1478
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG61",
+      "natural": [
+        1064,
+        1478
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG34",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG34",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG44",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG44",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG37",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG37",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG40",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG40",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG38",
+      "natural": [
+        802,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG38",
+      "natural": [
+        802,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG88",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG88",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG55",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG55",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG63",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG63",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG64",
+      "natural": [
+        993,
+        1584
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG64",
+      "natural": [
+        993,
+        1584
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG56",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG56",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG52",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "100% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG52",
+      "natural": [
+        1086,
+        1448
+      ],
+      "position": "100% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG53",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG53",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG62",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG62",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG39",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG39",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG45",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG45",
+      "natural": [
+        992,
+        1586
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "mobile",
+      "id": "BG65",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    },
+    {
+      "viewport": "desktop",
+      "id": "BG65",
+      "natural": [
+        992,
+        1585
+      ],
+      "position": "50% 50%",
+      "transform": "none"
+    }
+  ]
+}

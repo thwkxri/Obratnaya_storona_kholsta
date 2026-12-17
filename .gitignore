@@ -15,6 +15,7 @@
 /game/*
 !/game/index.html
 !/game/story.js
+!/game/scene-light.css
 !/game/favicon.png
 !/game/LICENSE
 !/game/NOTICE.md
@@ -75,6 +76,23 @@
 !/characters/tone_matched_v2/tamara/full/t01_surprised.png
 !/characters/tone_matched_v2/tamara/full/t03_angry.png
 !/characters/tone_matched_v2/vera_vorontsova/waist/v01_happy.png
+
+# Full sources for close portraits and the two December pose derivatives.
+!/characters/ilya_sokolov/staging_v1/full/i02_happy.png
+!/characters/nikita_vorontsov/staging_v1/full/n05_normal.png
+!/characters/sofya_lebedeva/staging_v1/full/s05_surprised.png
+!/characters/tone_matched_v2/arkady_vorontsov/full/a01_happy.png
+!/characters/tone_matched_v2/arkady_vorontsov/full/a01_surprised.png
+!/characters/tone_matched_v2/nikita_vorontsov/full/n01_happy.png
+!/characters/tone_matched_v2/nikita_vorontsov/full/n02_surprised.png
+!/characters/tone_matched_v2/tamara/full/t02_happy.png
+!/characters/tone_matched_v2/vera_vorontsova/full/v01_happy.png
+!/characters/tone_matched_v2/vera_vorontsova/full/v03_sad.png
+!/characters/tone_matched_v2/vera_vorontsova/full/v03_surprised.png
+!/characters/vera_vorontsova/staging_v1/full/v03_angry.png
+!/characters/vera_vorontsova/staging_v1/full/v03_normal.png
+!/prototype_dev/december_art/arkady_quiet_sad.png
+!/prototype_dev/december_art/nikita_listening.png
 
 node_modules/
 __pycache__/

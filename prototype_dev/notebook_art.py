@@ -25,8 +25,15 @@ def put(draw, x, y, width, text, size, colour='#34281f', bold=False):
             continue
     else:
         raise RuntimeError('Install Georgia or DejaVu Serif for Cyrillic typesetting')
+    words = text.split()
+    # Keep long words on their own leaf. Scale the whole heading uniformly.
+    while any(draw.textlength(word, font=font) > width for word in words):
+        size -= 1
+        if size < 19:
+            raise ValueError(f'Cannot fit readable text in {width}px: {text}')
+        font = font.font_variant(size=size)
     line = ''
-    for word in text.split():
+    for word in words:
         trial = (line+' '+word).strip()
         if line and draw.textlength(trial,font=font)>width:
             draw.text((x,y),line,font=font,fill=colour)
