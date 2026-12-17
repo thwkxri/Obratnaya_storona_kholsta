@@ -24,8 +24,8 @@
 
 <table align="center">
   <tr>
-    <td align="center" valign="top"><img src="docs/screenshots/dinner.png" width="270" height="432" alt="Илья и Вера за ужином"></td>
-    <td align="center" valign="top"><img src="docs/screenshots/gallery.png" width="270" height="432" alt="Портрет Елены в галерее усадьбы"></td>
+    <td align="center" valign="top"><img src="docs/screenshots/dinner.png" width="270" height="432" alt="Илья и Вера за столом в столовой"></td>
+    <td align="center" valign="top"><img src="docs/screenshots/gallery.png" width="270" height="432" alt="Аркадий у портрета Елены в галерее"></td>
   </tr>
 </table>
 
