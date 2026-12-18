@@ -212,7 +212,25 @@ window.gallery.renderCharacters=async job=>{
    window.gallery.characterProjectionReport.push({character:layer.character,view:job.view,
     horizontalSlope:(b.y-a.y)/(b.x-a.x),verticalSlope:(c.x-d.x)/(c.y-d.y)});
   }
-  const shadow=new T.Mesh(new T.PlaneGeometry(.58,.36),shadowMat.clone());shadow.material.colorWrite=true;shadow.material.depthTest=false;shadow.renderOrder=-1;shadow.rotation.x=-Math.PI/2;shadow.position.set(layer.world[0],.025,layer.world[1]);actors.add(shadow);
+  const floorShadow=(x,z,width,depth)=>{
+   const shadow=new T.Mesh(new T.PlaneGeometry(width,depth),shadowMat.clone());
+   // The reference room disables color writes, including on its shared shadow material.
+   shadow.material.colorWrite=true;shadow.material.depthTest=false;
+   shadow.renderOrder=-1;shadow.rotation.x=-Math.PI/2;
+   shadow.position.set(x,.025,z);actors.add(shadow);
+  };
+  if(layer.shadowAnchors?.length===2){
+   const ray=new T.Raycaster(),floor=new T.Plane(new T.Vector3(0,1,0),-.025);
+   for(const [x,y] of layer.shadowAnchors){
+    const shoeX=(x-im.width/2)*gain*(layer.mirrored?-1:1);
+    const anchor=p.localToWorld(new T.Vector3(shoeX,(im.height/2-y)*gain,0)).project(camera);
+    ray.setFromCamera(anchor,camera);
+    const at=ray.ray.intersectPlane(floor,new T.Vector3());
+    if(at)floorShadow(at.x,at.z,.38,.43);
+   }
+  }else{
+   floorShadow(layer.world[0],layer.world[1],.58,.36);
+  }
  }
  renderer.setSize(job.size,job.size);camera.aspect=1;camera.updateProjectionMatrix();renderer.setClearColor(0,0);renderer.render(scene,camera);
  const png=renderer.domElement.toDataURL('image/png');

@@ -1,7 +1,7 @@
 {
   "status": "passed",
-  "dialogue_exchanges": 542,
-  "scene_views": 405,
+  "dialogue_exchanges": 414,
+  "scene_views": 283,
   "block_combinations": 8,
   "story_moments_per_route": 30,
   "planned_consequential_decisions": 22,
@@ -19,8 +19,8 @@
   "three_exact_evidence_sets": true,
   "seen_only_and_unmark_checked": true,
   "symmetric_suspect_menus": true,
-  "registered_backgrounds": 229,
-  "backgrounds_seen_on_test_routes": 177,
+  "registered_backgrounds": 196,
+  "backgrounds_seen_on_test_routes": 142,
   "examples": {
     "AAA": {
       "choices_to_final_menu": [

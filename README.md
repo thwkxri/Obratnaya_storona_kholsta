@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/thwkxri/Obratnaya_storona_kholsta/releases/download/prototype-2026-11-30/Obratnaya_storona_kholsta.zip"><strong>Скачать игру</strong></a>
+  <a href="https://github.com/thwkxri/Obratnaya_storona_kholsta/releases/download/final-2026-12-18/Obratnaya_storona_kholsta.zip"><strong>Скачать игру</strong></a>
 </p>
 
 ## О чём игра

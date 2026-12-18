@@ -28,11 +28,11 @@ check('s07 s08 s08A',('nikita','sofya'),'BG220','НС')
 check('s07 s08 s08A',('ilya','vera'),'BG219','ИВ')
 check('s11 s11A s11_after s12 s12A s12B s16 s16A s16B s16_after',('ilya','sofya'),'BG30','ИС')
 check('s13 s13A s13B',('vera','ilya'),'BG13','ИВ')
-check('s01',('nikita',),'BG96','НСТ')
-check('s01',('sofya',),'BG227','НСТ')
+check('s01',('nikita','sofya'),'BG96','НСТ')
 check('future futureA futureB',('vera','ilya'),'BG35','ИВ')
 check('s27_nikita_buyer s27_nikita_night s24B r16B',('ilya','nikita'),'BG87','ИН')
-check('s22B',('ilya','arkady'),'BG60','ИА')
+check('s22B',('ilya',),'BG234','И')
+check('s22B',('arkady',),'BG60','А')
 
 # A cut may move the camera, but never a chair or a floor mark.
 marks={}
@@ -45,12 +45,11 @@ def silhouette_rows(source):
 for frame in frames:
     show=frame['show']
     image=assets[story['assets']['characters'][show['charId']]['images'][show['emotion']]]
+    if image.get('camera')=='BG60' and image.get('speaker')=='Аркадий':
+        assert 'shirt' in image['layers'][0]['path']
     if len(image.get('layers',[]))<2: continue
     bg=image['camera']
     layers=image['layers']
-    if bg=='BG60':
-        for row in layers:
-            if row['character']=='Аркадий': assert 'shirt' in row['path']
     if bg=='BG43': assert layers[0]['character']=='Никита' and layers[0]['x']<0
     if bg in ('BG81','BG82','BG86','BG89','BG90','BG91','BG92'):continue
     key=('stairs' if bg in ('BG96','BG227') else bg,tuple(row['character'] for row in layers))

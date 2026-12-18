@@ -78,11 +78,17 @@ def execute(actions,v,seen=None,texts=None):
                     assert bg==image['camera'] and BG[bg]['type']=='Общий вид',(bg,image)
                     assert image['speaker'] in {layer['character'] for layer in group},image
                     zoom=view['zoom']
-                    assert abs(visual['scale']*.85-zoom)<.0001,visual
-                    assert abs(1-.85*visual['focusY']-.5*zoom-view['origin']*(1-zoom))<.0001
                     dx=(view['focus']-DINING_FOCUS.get(bg,.5))*camera_aspect(bg)
-                    assert abs(visual['focusX']-.5-dx)<.0001
-                    assert image['speaker']==view['speaker']
+                    if view.get('hall_closeup'):
+                        assert len(group)==1 and visual['scale']*.85>zoom,visual
+                    else:
+                        assert abs(visual['scale']*.85-zoom)<.0001,visual
+                        assert abs(1-.85*visual['focusY']-.5*zoom-view['origin']*(1-zoom))<.0001
+                        assert abs(visual['focusX']-.5-dx)<.0001
+                    if len(group)>1:
+                        assert shot in (bg+'_shared',bg+'_shared_table_moved'),shot
+                    else:
+                        assert image['speaker']==view['speaker']
                     seat=None
                 else:
                     pose=image['pose']
@@ -92,7 +98,7 @@ def execute(actions,v,seen=None,texts=None):
                 rim_ratio=None
                 foot_ratio=None
                 floor_y=None
-                offset_x=-dx*zoom if group else 0
+                offset_x=(.5-visual['focusX'])*.85*visual['scale'] if group else 0
                 top=1-.85*visual['focusY']-.425*visual['scale']
                 if seat is not None:
                     crop=image['seating']
