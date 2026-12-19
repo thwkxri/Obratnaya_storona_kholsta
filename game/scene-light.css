@@ -7,7 +7,7 @@
 }
 
 /* Entrance hall — rain, then daylight. */
-img[src$="/BG95.png"] { --room-light: saturate(.85) brightness(.965); }
+img[src$="/BG95.png"] { --room-light: saturate(.74) brightness(.93); }
 img[src$="/BG210.png"] { --room-light: saturate(.72) brightness(.94); }
 img[src$="/BG213.png"] { --room-light: saturate(.82) brightness(1.055); }
 img[src$="/BG227.png"] { --room-light: saturate(.68) brightness(1.015); }
