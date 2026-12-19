@@ -20,6 +20,8 @@ img[src$="/BG05.png"] { --room-light: saturate(.86) brightness(.95); }
 /* Gallery daylight and evening exposure are painted into the whole images. */
 
 /* Library, guest room, study. */
+img[src$="/BG57.png"] { --room-light: contrast(.89) saturate(.91) brightness(.98); }
+img[src$="/BG235.png"] { --room-light: contrast(1.1) brightness(.96) sepia(.14); }
 img[src$="/BG204.png"] { --room-light: saturate(.79) brightness(1.015); }
 img[src$="/BG222.png"], img[src$="/BG43.png"] { --room-light: brightness(.97); }
 img[src$="/BG211.png"] { --room-light: saturate(.74) brightness(1.12); }
