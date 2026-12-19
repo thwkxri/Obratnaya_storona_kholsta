@@ -15,6 +15,7 @@
 /game/*
 !/game/index.html
 !/game/story.js
+!/game/user.js
 !/game/scene-light.css
 !/game/favicon.png
 !/game/LICENSE
@@ -41,6 +42,7 @@
 !/prototype_dev/parse_story.cjs
 !/prototype_dev/verify_prototype.py
 !/prototype_dev/browser_routes.cjs
+!/prototype_dev/browser_menu.cjs
 !/prototype_dev/browser_evidence.cjs
 !/prototype_dev/browser_seated_save.cjs
 !/prototype_dev/scenario_v9/[0-1][0-9]_*.md
