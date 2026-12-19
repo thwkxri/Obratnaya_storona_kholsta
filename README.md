@@ -3,7 +3,7 @@
 <p align="center">Детективная визуальная новелла · 12+</p>
 
 <p align="center">
-  <img src="docs/screenshots/main-menu.png" width="900" alt="Стартовое меню «Вечерняя галерея»">
+  <img src="docs/screenshots/main-menu.png" width="390" alt="Стартовое меню «Вечерняя галерея» на телефоне">
 </p>
 
 <p align="center">
