@@ -545,7 +545,11 @@ def actor_layer(name, pose, emotion, camera, x, top, height, bottom=None, mirror
             _,head,_,feet=ref.getchannel('A').point(lambda alpha:255 if alpha>=128 else 0).getbbox()
         # Match the reverse view to the opposite actors' scale. The foreground
         # mark reads closer than the door, with the head between its lintel and the picture top.
-        stage_height, floor_y = floor_mark or ((.61, .836) if camera=='BG233' else (.54, .83))
+        # BG13: the foreground people need to read at the scale of the
+        # entrance door. Other cameras keep their existing floor marks.
+        default_mark = ((.64, .86) if camera == 'BG13' else
+                        (.61, .836) if camera=='BG233' else (.54, .83))
+        stage_height, floor_y = floor_mark or default_mark
         projected_height=stage_height*STANDING_HEIGHT[name]
         gain=projected_height/(feet-head)
         top=floor_y-gain*feet

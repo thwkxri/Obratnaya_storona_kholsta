@@ -77,6 +77,7 @@ BG60 file=assets/backgrounds/BG60.png
 BG61 file=assets/backgrounds/BG61.png
 BG62 file=assets/backgrounds/BG62.png
 BG63 file=assets/backgrounds/BG63.png
+# BG64 file=assets/backgrounds/BG64.png
 BG65 file=assets/backgrounds/BG65.png
 BG66 file=assets/backgrounds/BG66.png
 # BG67 file=assets/backgrounds/BG67.png
@@ -93,22 +94,47 @@ BG77 file=assets/backgrounds/BG77.png scroll=center
 BG78 file=assets/backgrounds/BG78.png
 BG79 file=assets/backgrounds/BG79.png
 BG80 file=assets/backgrounds/BG80.png
+BG81 file=assets/backgrounds/BG81.png focusx=0.44
+BG82 file=assets/backgrounds/BG82.png focusx=0.44
 # BG83 file=assets/backgrounds/BG83.png
 BG84 file=assets/backgrounds/BG84.png
 # BG85 file=assets/backgrounds/BG85.png
+BG86 file=assets/backgrounds/BG86.png focusx=0.44
+BG87 file=assets/backgrounds/BG87.png
 BG88 file=assets/backgrounds/BG88.png
+BG93 file=assets/backgrounds/BG93.png
+BG97 file=assets/backgrounds/BG97.png
+BG89 file=assets/backgrounds/BG89.png
+BG90 file=assets/backgrounds/BG90.png
+BG95 file=assets/backgrounds/BG95.png
+BG96 file=assets/backgrounds/BG96.png
+BG233 file=assets/backgrounds/BG233.png
+BG234 file=assets/backgrounds/BG234.png
+BG235 file=assets/backgrounds/BG235.png
 BG236 file=assets/backgrounds/BG236.png
+BG91 file=assets/backgrounds/BG91.png focusx=0.5
+BG92 file=assets/backgrounds/BG92.png focusx=0.5
 # BG201 file=assets/backgrounds/BG201.png
+BG203 file=assets/backgrounds/BG203.png
 # BG204 file=assets/backgrounds/BG204.png
+BG205 file=assets/backgrounds/BG205.png
 # BG207 file=assets/backgrounds/BG207.png
 # BG208 file=assets/backgrounds/BG208.png
 # BG210 file=assets/backgrounds/BG210.png
 # BG211 file=assets/backgrounds/BG211.png
+BG213 file=assets/backgrounds/BG213.png
 # BG215 file=assets/backgrounds/BG215.png
+BG219 file=assets/backgrounds/BG219.png
+BG220 file=assets/backgrounds/BG220.png
 # BG222 file=assets/backgrounds/BG222.png
+BG223 file=assets/backgrounds/BG223.png
+BG225 file=assets/backgrounds/BG225.png
+BG226 file=assets/backgrounds/BG226.png
 # BG227 file=assets/backgrounds/BG227.png
 # BG229 file=assets/backgrounds/BG229.png
+BG230 file=assets/backgrounds/BG230.png
 BG232 file=assets/backgrounds/BG232.png
+BG228 file=assets/backgrounds/BG228.png
 BG100 file=assets/backgrounds/BG100.png
 BG101 file=assets/backgrounds/BG101.png
 BG102 file=assets/backgrounds/BG102.png
@@ -235,15 +261,161 @@ arkady emotion=a01_normal_full_day_wl_reverse file=assets/characters/arkady/a01_
 arkady emotion=a01_sad_full_cool_day_wr_reverse file=assets/characters/arkady/a01_sad_full_cool_day_wr_reverse.png name="Аркадий" color=#BED0B0
 arkady emotion=a01_surprised_full_cool_day_wr_reverse file=assets/characters/arkady/a01_surprised_full_cool_day_wr_reverse.png name="Аркадий" color=#BED0B0
 arkady emotion=a03_angry_full_cool_day_wr_reverse file=assets/characters/arkady/a03_angry_full_cool_day_wr_reverse.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_angry_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a01_angry_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_happy_full_uncropped_gallery_evening_floor_el file=assets/characters/arkady/arkady_a01_happy_full_uncropped_gallery_evening_floor_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_normal_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a01_normal_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_normal_full_uncropped_cool_day_wl_reverse file=assets/characters/arkady/arkady_a01_normal_full_uncropped_cool_day_wl_reverse.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_normal_full_uncropped_day_floor_wl file=assets/characters/arkady/arkady_a01_normal_full_uncropped_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_normal_full_uncropped_gallery_evening_floor_el file=assets/characters/arkady/arkady_a01_normal_full_uncropped_gallery_evening_floor_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_sad_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a01_sad_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_sad_full_uncropped_gallery_evening_floor_el file=assets/characters/arkady/arkady_a01_sad_full_uncropped_gallery_evening_floor_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_surprised_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a01_surprised_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a04_angry_uncropped_dining_day_wl file=assets/characters/arkady/arkady_a04_angry_uncropped_dining_day_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a04_angry_uncropped_dining_evening_el file=assets/characters/arkady/arkady_a04_angry_uncropped_dining_evening_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a04_normal_uncropped_dining_day_wl file=assets/characters/arkady/arkady_a04_normal_uncropped_dining_day_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a04_normal_uncropped_dining_evening_el file=assets/characters/arkady/arkady_a04_normal_uncropped_dining_evening_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a04_sad_uncropped_dining_day_wl file=assets/characters/arkady/arkady_a04_sad_uncropped_dining_day_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a04_sad_uncropped_dining_evening_el file=assets/characters/arkady/arkady_a04_sad_uncropped_dining_evening_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a05_normal_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a05_normal_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a05_sad_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a05_sad_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_arkady_chair_uncropped_day_floor_wl file=assets/characters/arkady/arkady_arkady_chair_uncropped_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_arkady_left_uncropped_evening_floor_hl file=assets/characters/arkady/arkady_arkady_left_uncropped_evening_floor_hl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_arkady_quiet_sad_uncropped_evening_floor_el file=assets/characters/arkady/arkady_arkady_quiet_sad_uncropped_evening_floor_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_arkady_shirt_full_uncropped_day_floor_wl file=assets/characters/arkady/arkady_arkady_shirt_full_uncropped_day_floor_wl.png name="Аркадий" color=#BED0B0
 ilya emotion=i01_normal_full_cool_day_wr file=assets/characters/ilya/i01_normal_full_cool_day_wr.png name="Илья" color=#B7CCDC
 ilya emotion=i02_sad_full_cool_day_wr file=assets/characters/ilya/i02_sad_full_cool_day_wr.png name="Илья" color=#B7CCDC
 ilya emotion=i04_normal_waist_cool_day_table_wr file=assets/characters/ilya/i04_normal_waist_cool_day_table_wr.png name="Илья" color=#B7CCDC
+ilya emotion=i04_normal_waist_day_dining_wl file=assets/characters/ilya/i04_normal_waist_day_dining_wl.png name="Илья" color=#B7CCDC
+ilya emotion=i04_normal_waist_evening_dining_el file=assets/characters/ilya/i04_normal_waist_evening_dining_el.png name="Илья" color=#B7CCDC
 ilya emotion=i04_sad_waist_cool_day_table_wr file=assets/characters/ilya/i04_sad_waist_cool_day_table_wr.png name="Илья" color=#B7CCDC
+ilya emotion=i04_sad_waist_day_dining_wl file=assets/characters/ilya/i04_sad_waist_day_dining_wl.png name="Илья" color=#B7CCDC
+ilya emotion=i04_sad_waist_evening_dining_el file=assets/characters/ilya/i04_sad_waist_evening_dining_el.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_angry_full_uncropped_cool_day_floor_wl file=assets/characters/ilya/ilya_i01_angry_full_uncropped_cool_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_happy_full_uncropped_cool_day_floor_wl file=assets/characters/ilya/ilya_i01_happy_full_uncropped_cool_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_happy_full_uncropped_evening_floor_hl file=assets/characters/ilya/ilya_i01_happy_full_uncropped_evening_floor_hl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_happy_full_uncropped_gallery_evening_floor_el file=assets/characters/ilya/ilya_i01_happy_full_uncropped_gallery_evening_floor_el.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_normal_full_uncropped_cool_day_floor_wl file=assets/characters/ilya/ilya_i01_normal_full_uncropped_cool_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_normal_full_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i01_normal_full_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_normal_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i01_normal_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_normal_full_uncropped_evening_floor_er file=assets/characters/ilya/ilya_i01_normal_full_uncropped_evening_floor_er.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_normal_full_uncropped_evening_floor_hl file=assets/characters/ilya/ilya_i01_normal_full_uncropped_evening_floor_hl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_normal_full_uncropped_gallery_evening_floor_el file=assets/characters/ilya/ilya_i01_normal_full_uncropped_gallery_evening_floor_el.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_normal_full_uncropped_gallery_evening_floor_er file=assets/characters/ilya/ilya_i01_normal_full_uncropped_gallery_evening_floor_er.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_normal_full_uncropped_night_floor_nl file=assets/characters/ilya/ilya_i01_normal_full_uncropped_night_floor_nl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_sad_full_uncropped_cool_day_floor_wl file=assets/characters/ilya/ilya_i01_sad_full_uncropped_cool_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_sad_full_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i01_sad_full_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_sad_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i01_sad_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_sad_full_uncropped_gallery_evening_floor_er file=assets/characters/ilya/ilya_i01_sad_full_uncropped_gallery_evening_floor_er.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_surprised_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i01_surprised_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_happy_full_uncropped_evening_floor_el file=assets/characters/ilya/ilya_i02_happy_full_uncropped_evening_floor_el.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_normal_full_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_normal_full_uncropped_cool_day_wl file=assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_normal_full_uncropped_cool_day_wr file=assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_normal_full_uncropped_day_floor file=assets/characters/ilya/ilya_i02_normal_full_uncropped_day_floor.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_normal_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i02_normal_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_normal_full_uncropped_evening_floor_el file=assets/characters/ilya/ilya_i02_normal_full_uncropped_evening_floor_el.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_normal_full_uncropped_night_nr file=assets/characters/ilya/ilya_i02_normal_full_uncropped_night_nr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_sad_full_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i02_sad_full_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_sad_full_uncropped_cool_day_wr file=assets/characters/ilya/ilya_i02_sad_full_uncropped_cool_day_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_sad_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i02_sad_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_surprised_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i02_surprised_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_surprised_full_uncropped_night_nr file=assets/characters/ilya/ilya_i02_surprised_full_uncropped_night_nr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i03_normal_full_uncropped_day_floor file=assets/characters/ilya/ilya_i03_normal_full_uncropped_day_floor.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i03_normal_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i03_normal_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i03_normal_full_uncropped_day_floor_wr file=assets/characters/ilya/ilya_i03_normal_full_uncropped_day_floor_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i04_normal_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i04_normal_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i04_sad_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i04_sad_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i05_normal_full_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i05_normal_full_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i05_normal_full_uncropped_day_floor_wr file=assets/characters/ilya/ilya_i05_normal_full_uncropped_day_floor_wr.png name="Илья" color=#B7CCDC
+nikita emotion=n04_angry_waist_day_dining_cd file=assets/characters/nikita/n04_angry_waist_day_dining_cd.png name="Никита" color=#CEC9BD
+nikita emotion=n04_happy_waist_evening_dining_ce file=assets/characters/nikita/n04_happy_waist_evening_dining_ce.png name="Никита" color=#CEC9BD
+nikita emotion=n04_normal_waist_day_dining_cd file=assets/characters/nikita/n04_normal_waist_day_dining_cd.png name="Никита" color=#CEC9BD
+nikita emotion=n04_normal_waist_evening_dining_ce file=assets/characters/nikita/n04_normal_waist_evening_dining_ce.png name="Никита" color=#CEC9BD
+nikita emotion=n04_sad_waist_day_dining_cd file=assets/characters/nikita/n04_sad_waist_day_dining_cd.png name="Никита" color=#CEC9BD
+nikita emotion=n04_surprised_waist_day_dining_cd file=assets/characters/nikita/n04_surprised_waist_day_dining_cd.png name="Никита" color=#CEC9BD
+nikita emotion=n04_surprised_waist_evening_dining_ce file=assets/characters/nikita/n04_surprised_waist_evening_dining_ce.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_angry_full_uncropped_cool_day_floor_wr file=assets/characters/nikita/nikita_n03_angry_full_uncropped_cool_day_floor_wr.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_angry_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n03_angry_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_happy_full_uncropped_evening_floor_hl file=assets/characters/nikita/nikita_n03_happy_full_uncropped_evening_floor_hl.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_happy_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n03_happy_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_normal_full_uncropped_cool_day_floor_wr file=assets/characters/nikita/nikita_n03_normal_full_uncropped_cool_day_floor_wr.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_normal_full_uncropped_cool_day_wl_reverse file=assets/characters/nikita/nikita_n03_normal_full_uncropped_cool_day_wl_reverse.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_normal_full_uncropped_day_floor_wl file=assets/characters/nikita/nikita_n03_normal_full_uncropped_day_floor_wl.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_normal_full_uncropped_day_floor_wr file=assets/characters/nikita/nikita_n03_normal_full_uncropped_day_floor_wr.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_normal_full_uncropped_evening_floor_hl file=assets/characters/nikita/nikita_n03_normal_full_uncropped_evening_floor_hl.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_normal_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n03_normal_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_sad_full_uncropped_cool_day_floor_wr file=assets/characters/nikita/nikita_n03_sad_full_uncropped_cool_day_floor_wr.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_sad_full_uncropped_cool_day_wl_reverse file=assets/characters/nikita/nikita_n03_sad_full_uncropped_cool_day_wl_reverse.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_sad_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n03_sad_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_surprised_full_uncropped_cool_day_floor_wr file=assets/characters/nikita/nikita_n03_surprised_full_uncropped_cool_day_floor_wr.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_surprised_full_uncropped_evening_floor_hl file=assets/characters/nikita/nikita_n03_surprised_full_uncropped_evening_floor_hl.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n03_surprised_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n03_surprised_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_nikita_listening_uncropped_day_floor_wl file=assets/characters/nikita/nikita_nikita_listening_uncropped_day_floor_wl.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_nikita_listening_uncropped_dining_day_cd file=assets/characters/nikita/nikita_nikita_listening_uncropped_dining_day_cd.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_nikita_listening_uncropped_dining_evening_ce file=assets/characters/nikita/nikita_nikita_listening_uncropped_dining_evening_ce.png name="Никита" color=#CEC9BD
+sofya emotion=s04_normal_waist_day_dining_cd file=assets/characters/sofia/s04_normal_waist_day_dining_cd.png name="Софья" color=#BDD1D4
+sofya emotion=s04_normal_waist_evening_dining_ce file=assets/characters/sofia/s04_normal_waist_evening_dining_ce.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s01_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/sofya/sofya_s01_normal_full_uncropped_cool_day_wr_reverse.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s02_normal_full_uncropped_cool_day_floor_wr file=assets/characters/sofya/sofya_s02_normal_full_uncropped_cool_day_floor_wr.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s03_angry_full_uncropped_cool_day_wr_reverse file=assets/characters/sofya/sofya_s03_angry_full_uncropped_cool_day_wr_reverse.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s03_happy_full_uncropped_evening_floor_hl file=assets/characters/sofya/sofya_s03_happy_full_uncropped_evening_floor_hl.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s03_happy_full_uncropped_gallery_evening_floor_er file=assets/characters/sofya/sofya_s03_happy_full_uncropped_gallery_evening_floor_er.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s03_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/sofya/sofya_s03_normal_full_uncropped_cool_day_wr_reverse.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s03_normal_full_uncropped_evening_floor_hl file=assets/characters/sofya/sofya_s03_normal_full_uncropped_evening_floor_hl.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s03_normal_full_uncropped_gallery_evening_floor_er file=assets/characters/sofya/sofya_s03_normal_full_uncropped_gallery_evening_floor_er.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s04_normal_uncropped_day_floor_wl file=assets/characters/sofya/sofya_s04_normal_uncropped_day_floor_wl.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_sofya_left_uncropped_cool_day_floor_wl file=assets/characters/sofya/sofya_sofya_left_uncropped_cool_day_floor_wl.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_sofya_left_uncropped_day_floor_wl file=assets/characters/sofya/sofya_sofya_left_uncropped_day_floor_wl.png name="Софья" color=#BDD1D4
+tamara emotion=t01_angry_full_dining_day_cd file=assets/characters/tamara/base_angry_full_dining_day_cd.png name="Тамара" color=#C4C3DD
+tamara emotion=t01_happy_full_dining_evening_ce file=assets/characters/tamara/t01_happy_full_dining_evening_ce.png name="Тамара" color=#C4C3DD
+tamara emotion=t01_normal_full_dining_day_cd file=assets/characters/tamara/t01_normal_full_dining_day_cd.png name="Тамара" color=#C4C3DD
+tamara emotion=t01_normal_full_dining_evening_ce file=assets/characters/tamara/t01_normal_full_dining_evening_ce.png name="Тамара" color=#C4C3DD
+tamara emotion=t01_sad_full_dining_day_cd file=assets/characters/tamara/t01_sad_full_dining_day_cd.png name="Тамара" color=#C4C3DD
+tamara emotion=t01_surprised_full_dining_day_cd file=assets/characters/tamara/t01_surprised_full_dining_day_cd.png name="Тамара" color=#C4C3DD
 tamara emotion=t04_normal_full_cool_day_wr_reverse file=assets/characters/tamara/t04_normal_full_cool_day_wr_reverse.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t01_normal_full_uncropped_cool_day_floor_wr file=assets/characters/tamara/tamara_t01_normal_full_uncropped_cool_day_floor_wr.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t01_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/tamara/tamara_t01_normal_full_uncropped_cool_day_wr_reverse.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t03_normal_full_uncropped_cool_day_floor_wl file=assets/characters/tamara/tamara_t03_normal_full_uncropped_cool_day_floor_wl.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_angry_full_uncropped_cool_day_floor_wr file=assets/characters/tamara/tamara_t04_angry_full_uncropped_cool_day_floor_wr.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_happy_full_uncropped_evening_hl_reverse file=assets/characters/tamara/tamara_t04_happy_full_uncropped_evening_hl_reverse.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_normal_full_uncropped_cool_day_floor_wl file=assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_floor_wl.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_normal_full_uncropped_cool_day_floor_wr file=assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_floor_wr.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_wr_reverse.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_normal_full_uncropped_day_floor_wl file=assets/characters/tamara/tamara_t04_normal_full_uncropped_day_floor_wl.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_normal_full_uncropped_day_floor_wr file=assets/characters/tamara/tamara_t04_normal_full_uncropped_day_floor_wr.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_normal_full_uncropped_evening_floor_er file=assets/characters/tamara/tamara_t04_normal_full_uncropped_evening_floor_er.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_normal_full_uncropped_evening_floor_hl file=assets/characters/tamara/tamara_t04_normal_full_uncropped_evening_floor_hl.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_normal_full_uncropped_evening_hl_reverse file=assets/characters/tamara/tamara_t04_normal_full_uncropped_evening_hl_reverse.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_sad_full_uncropped_cool_day_floor_wr file=assets/characters/tamara/tamara_t04_sad_full_uncropped_cool_day_floor_wr.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_sad_full_uncropped_cool_day_wr_reverse file=assets/characters/tamara/tamara_t04_sad_full_uncropped_cool_day_wr_reverse.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t04_surprised_full_uncropped_cool_day_floor_wl file=assets/characters/tamara/tamara_t04_surprised_full_uncropped_cool_day_floor_wl.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t05_to_ilya_uncropped_day_floor_wl file=assets/characters/tamara/tamara_t05_to_ilya_uncropped_day_floor_wl.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_tamara_left_uncropped_day_floor_wl file=assets/characters/tamara/tamara_tamara_left_uncropped_day_floor_wl.png name="Тамара" color=#C4C3DD
 vera emotion=v01_normal_full_cool_day_wr_reverse file=assets/characters/vera/v01_normal_full_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
 vera emotion=v03_normal_full_cool_day_wr_reverse file=assets/characters/vera/v03_normal_full_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
 vera emotion=v03_sad_full_cool_day_wr_reverse file=assets/characters/vera/v03_sad_full_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
 vera emotion=v05_normal_full_cool_day_floor_wr file=assets/characters/vera/v05_normal_full_cool_day_floor_wr.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_angry_full_uncropped_evening_floor_hl file=assets/characters/vera/vera_v01_angry_full_uncropped_evening_floor_hl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_normal_full_uncropped_evening_floor_hl file=assets/characters/vera/vera_v01_normal_full_uncropped_evening_floor_hl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_sad_full_uncropped_evening_floor_hl file=assets/characters/vera/vera_v01_sad_full_uncropped_evening_floor_hl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_angry_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v03_angry_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_happy_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v03_happy_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_normal_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_normal_full_uncropped_cool_day_floor_wr file=assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_floor_wr.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_normal_full_uncropped_day_floor_wl file=assets/characters/vera/vera_v03_normal_full_uncropped_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_normal_full_uncropped_gallery_evening_floor_el file=assets/characters/vera/vera_v03_normal_full_uncropped_gallery_evening_floor_el.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_normal_full_uncropped_night_floor_nl file=assets/characters/vera/vera_v03_normal_full_uncropped_night_floor_nl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_sad_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_sad_full_uncropped_cool_day_floor_wr file=assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_floor_wr.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_sad_full_uncropped_cool_day_wr_reverse file=assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_sad_full_uncropped_day_floor_wl file=assets/characters/vera/vera_v03_sad_full_uncropped_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_sad_full_uncropped_gallery_evening_floor_el file=assets/characters/vera/vera_v03_sad_full_uncropped_gallery_evening_floor_el.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_surprised_full_uncropped_cool_day_floor_wr file=assets/characters/vera/vera_v03_surprised_full_uncropped_cool_day_floor_wr.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_surprised_full_uncropped_night_floor_nl file=assets/characters/vera/vera_v03_surprised_full_uncropped_night_floor_nl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v04_reposed_uncropped_day_floor_wl file=assets/characters/vera/vera_v04_reposed_uncropped_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v04_reposed_uncropped_dining_day_wl file=assets/characters/vera/vera_v04_reposed_uncropped_dining_day_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v04_reposed_uncropped_dining_evening_el file=assets/characters/vera/vera_v04_reposed_uncropped_dining_evening_el.png name="Вера" color=#E1B9BF
 arkady emotion=arkady_bg16_gallery_evening_happy file=assets/characters/arkady/arkady_bg16_gallery_evening_happy.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg16_gallery_evening_normal file=assets/characters/arkady/arkady_bg16_gallery_evening_normal.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg16_gallery_evening_sad file=assets/characters/arkady/arkady_bg16_gallery_evening_sad.png name="Аркадий" color=#BED0B0
@@ -307,6 +479,7 @@ ilya emotion=ilya_bg220_pair_vera_i01_normal file=assets/characters/ilya/ilya_bg
 ilya emotion=ilya_bg220_pair_vera_i01_normal_table_moved file=assets/characters/ilya/ilya_bg220_pair_vera_i01_normal_table_moved.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg220_threshold_i03_normal file=assets/characters/ilya/ilya_bg220_threshold_i03_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg220_threshold_i03_normal_table_moved file=assets/characters/ilya/ilya_bg220_threshold_i03_normal_table_moved.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg220_threshold_i03_sad file=assets/characters/ilya/ilya_bg220_threshold_i03_sad.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg223_gallery_evening_happy file=assets/characters/ilya/ilya_bg223_gallery_evening_happy.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg223_gallery_evening_normal file=assets/characters/ilya/ilya_bg223_gallery_evening_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg233_library_solo_i02_normal file=assets/characters/ilya/ilya_bg233_library_solo_i02_normal.png name="Илья" color=#B7CCDC
