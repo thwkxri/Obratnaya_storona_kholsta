@@ -6626,7 +6626,10 @@ set conversation_slot = "BG36"
 end
 bg BG38
 "Осмотр · Макет у шкафа."
-if (trace || plan) && (corner || packing_map)
+if (trace || plan) && (corner || packing_map) -> s20B_found
+goto s20B_incomplete
+
+scene s20B_found
 "По следу секции или по плану я нахожу нужную часть шкафа. Бумажный габарит показывает, что плоская рама поместится за ней. Это ещё только возможность. Я открываю секцию, чтобы проверить её фактически."
 set last_pose = ""
 hide all
@@ -6670,63 +6673,37 @@ end
 set last_pose = "61f5135a1f3f73e0"
 show ilya ilya_bg36_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Нашёл. Кто принёс его сюда, теперь придётся установить отдельно."
-else
-set detail_shot = false
-set portrait_camera = conversation_slot
-if conversation_slot == "BG35"
-set portrait_camera = "BG35_shared"
-end
-if conversation_slot == "BG36"
-set portrait_camera = "BG36_shared"
-end
-if background_slot != portrait_camera
-set background_slot = portrait_camera
-if portrait_camera == "BG35_shared"
-bg BG35_shared
-elif portrait_camera == "BG36_shared"
-bg BG36_shared
-end
-end
-if conversation_slot == "BG35"
-set last_pose = "d2e06d16b77722e5"
-show ilya ilya_bg35_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-elif conversation_slot == "BG36"
-set last_pose = "61f5135a1f3f73e0"
-show ilya ilya_bg36_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
-ilya: "По этим данным я могу только предположить несколько подходящих мест. Этого мало, чтобы выбрать одно. Сейчас поиск по схеме не дал результата."
-set portrait_camera = conversation_slot
-if conversation_slot == "BG35"
-set portrait_camera = "BG35_shared"
-end
-if conversation_slot == "BG36"
-set portrait_camera = "BG36_shared"
-end
-if background_slot != portrait_camera
-set background_slot = portrait_camera
-if portrait_camera == "BG35_shared"
-bg BG35_shared
-elif portrait_camera == "BG36_shared"
-bg BG36_shared
-end
-end
-if conversation_slot == "BG35"
-set last_pose = "1fc9fb2bb76aa673"
-show sofya sofya_bg35_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-elif conversation_slot == "BG36"
-set last_pose = "07590beb3225194e"
-show sofya sofya_bg36_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
-sofya: "Тогда сохраните макет как предположение. К самой секции ещё можно вернуться, если останется время."
-"Ниша не открыта, содержимое не показано. Поздняя предметная проверка доступна в 24А, если я выберу её вместо дополнительного свидетельства."
-end
-if (trace || plan) && (corner || packing_map)
 set found = true
 set niche_known = true
+set search_incomplete = false
+goto s20_after
+
+scene s20B_incomplete
+set last_pose = ""
+hide all
+set background_slot = "BG35"
+set detail_shot = false
+# bg BG35 — Библиотека: читальный стол и намеченная зона безопасного осмотра шкафа
+set conversation_slot = "BG35"
+set conversation_room = "Библиотека"
+bg BG35
+if background_slot != "BG35_shared"
+set background_slot = "BG35_shared"
+bg BG35_shared
 end
-if found==false
+set last_pose = "d2e06d16b77722e5"
+show ilya ilya_bg35_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+ilya: "По этим данным я могу только предположить несколько подходящих мест. Этого мало, чтобы выбрать одно. Сейчас поиск по схеме не дал результата."
+if background_slot != "BG35_shared"
+set background_slot = "BG35_shared"
+bg BG35_shared
+end
+set last_pose = "1fc9fb2bb76aa673"
+show sofya sofya_bg35_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+sofya: "Тогда сохраните макет как предположение. К самой секции ещё можно вернуться, если останется время."
+"Я складываю макет. Секцию мы так и не открыли. Если останется время, я вернусь к шкафу и проверю его напрямую."
+set found = false
 set search_incomplete = true
-end
 goto s20_after
 
 scene s20C
@@ -6841,9 +6818,6 @@ set claim = true
 goto s20_after
 
 scene s20_after
-if last_pose == "07590beb3225194e"
-show sofya sofya_bg36_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
 if last_pose == "1fc9fb2bb76aa673"
 show sofya sofya_bg35_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
@@ -6852,9 +6826,6 @@ show ilya ilya_bg36_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5
 end
 if last_pose == "c624fdf0fb12c7ea"
 show arkady arkady_bg36_return_with_host_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
-if last_pose == "d2e06d16b77722e5"
-show ilya ilya_bg35_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 "Я выпрямляюсь и замечаю, что слишком долго держал плечи напряжёнными. Софья убирает с прохода край бумаги, чтобы никто не наступил. Из холла спрашивают, можно ли пройти к шкафу за оставленной книгой."
 set detail_shot = false

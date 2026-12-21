@@ -201,7 +201,24 @@ def route_for(early,middle,late):
 def card_title(key):
     return next(title for k,_,title,_ in CARDS if k==key)
 
+def verify_search_by_scheme():
+    for trace, plan, corner, packing_map in product((False, True), repeat=4):
+        clues=dict(trace=trace,plan=plan,corner=corner,packing_map=packing_map)
+        expected=(trace or plan) and (corner or packing_map)
+        _,state,_,_,lines=walk('s20',{'s20':'s20B'},dict(initial_vars,**clues),
+                               stop={'s20_after'})
+        assert state['found']==expected and state['search_incomplete']==(not expected),clues
+        assert any(line.startswith('Нашёл.') for line in lines)==expected,clues
+        assert any('поиск по схеме не дал результата' in line for line in lines)==(not expected),clues
+        assert ('Осмотр · Край покрывала.' in lines)==expected,clues
+        _,_,_,_,cards=walk('journal_open_0',{},state,stop={'next_found','journal_0'})
+        assert any(line.startswith(card_title('found')+'.') for line in cards)==expected,clues
+        if not expected:
+            _,late,_,_,late_lines=walk('s24A',{},state,stop={'s25'})
+            assert late['found'] and 'Осмотр · Край покрывала.' in late_lines,clues
+
 def verify():
+    verify_search_by_scheme()
     menu=lambda sid: execute(scenes[sid],dict(initial_vars))[1]
     final=menu('final_menu')
     assert [option['text'] for option in final[:5]]==list(SUSPECTS.values())

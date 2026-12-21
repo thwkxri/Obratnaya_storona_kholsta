@@ -1298,7 +1298,7 @@ EFFECTS = {
  '17A':'vera_route=true;note_location=true', '17B':'plan=true;niche_known=true',
  '17C':'vera_route=true;note_location=true;plan=true;niche_known=true;vera_private=true',
  '18A':'cleaning_seen=true;cloth_scrap=true', '18B':'trace=true;niche_known=true;cover_origin=true',
- '20A':'found=true;niche_known=true', '20B':'',
+ '20A':'found=true;niche_known=true',
  '20C':'found=true;finding_preserved=true;finding_recorded=true;claim=true',
  '21A':'cover_origin=true', '21B':'nikita_help=true',
  '22A':'book_checked=true', '22B':'catalog_checked=true;claim=true',
@@ -1323,12 +1323,10 @@ def effects(key):
       '15B': [('nikita_help or price_request', 'bundle=true')],
       '16B': [('sofia_help or corner', 'packing_map=true')],
       '18A': [('tamara_help', 'handover=true')],
-      '20B': [('(trace or plan) and (corner or packing_map)', 'found=true;niche_known=true')],
       '21A': [('found','cover_match=true')],
       '21B': [('found','finding_public=true;finding_preserved=true'), ('found=false','search_public=true')],
     }
     for condition,spec in special.get(key,[]): out += conditional(condition,spec)
-    if key=='20B': out+=conditional('found=false','search_incomplete=true')
     out += sets(EFFECTS[key])
     return out
 
@@ -2029,7 +2027,18 @@ def build():
                     chunk=chunk.replace('после обвинения','без точных исходных размеров')
                 if key=='10B':
                     chunk='КАДР BG09.\n\nТекст: Тамара открывает сундук и при всех вынимает дорожки и лампу. Мы видим стенки и дно. Портрета в сундуке нет.\n\n**Тамара · обычный · T04 · по пояс:** Если нужен список, покажу позже. Здесь мы пока только сверили содержимое.'
-                body+=['','scene s'+key]+compile_body(chunk,key)+effects(key)+['goto s'+num+'_after']
+                if key=='20B':
+                    setup, result=chunk.split('[Если ',1)
+                    condition, result=result.split(':]',1)
+                    found, incomplete=result.split('[Иначе:]',1)
+                    body+=['','scene s20B',*compile_body(setup,key),
+                           'if '+expr(condition)+' -> s20B_found','goto s20B_incomplete',
+                           '','scene s20B_found',*compile_body(found,key),
+                           *sets('found=true;niche_known=true;search_incomplete=false'),'goto s20_after',
+                           '','scene s20B_incomplete',*compile_body(incomplete,key),
+                           *sets('found=false;search_incomplete=true'),'goto s20_after']
+                else:
+                    body+=['','scene s'+key]+compile_body(chunk,key)+effects(key)+['goto s'+num+'_after']
             if bonus:
                 key,(_,label),chunk=bonus
                 scene_labels['s'+key]=label
