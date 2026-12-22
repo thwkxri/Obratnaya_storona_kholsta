@@ -1869,6 +1869,8 @@ body {
 
 .graphControls {
   display: flex;
+  align-items: center;
+  flex-wrap: wrap;
   gap: 0.5rem;
   padding: 0.5rem var(--modal-padding) var(--modal-padding);
   border-top: var(--ui-border-width) solid rgba(255,255,255,0.12);
@@ -1876,12 +1878,76 @@ body {
 }
 
 
+#btnPrintGraph:disabled {
+  cursor: wait;
+  opacity: 0.55;
+}
+
+/* Копии панорам участвуют только в печати, не меняя размеры узлов на экране. */
+#mermaidGraph img.graph-print-panorama {
+  display: none !important;
+}
+
+@media print {
+  /* Оставляем на листе только цепочку контейнеров от приложения до SVG. */
+  html.printing-graph :is(
+    body > *:not(#app),
+    #app > *:not(#statsPanel),
+    .statsCard > *:not(.statsViewContainer),
+    .statsViewContainer > *:not(#graphContainer),
+    #graphContainer > *:not(#panzoomWrapper),
+    #panzoomWrapper > *:not(#panzoomContent)
+  ) {
+    display: none !important;
+  }
+
+  /* viewBox вписывает весь граф в выбранный лист независимо от экранного масштаба. */
+  html.printing-graph,
+  html.printing-graph :is(
+    body, #app, #statsPanel, .statsCard, .statsViewContainer, #graphContainer,
+    #panzoomWrapper, #panzoomContent, #mermaidWrapper, #mermaidGraph, #mermaidGraph > svg
+  ) {
+    display: block !important;
+    position: static !important;
+    transform: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    max-height: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    overflow: hidden !important;
+    background: white !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+
+  html.printing-graph #mermaidGraph * {
+    transition: none !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Увеличение под указателем не должно перекрывать соседние узлы в PDF. */
+  html.printing-graph #mermaidGraph foreignObject * {
+    transform: none !important;
+  }
+
+  html.printing-graph #mermaidGraph img.graph-print-panorama {
+    display: block !important;
+  }
+
+  html.printing-graph #mermaidGraph img.graph-print-panorama + img {
+    display: none !important;
+  }
+}
+
 /* Адаптация для мобильных */
 @media (max-width: 600px) {
-  .graphControls {
-    flex-wrap: wrap;
-  }
-  
   .graphControls .btn {
     flex: 1 1 auto;
   }
@@ -3191,6 +3257,65 @@ body {
   right: calc(100% - var(--char-frame-left, 0px) - var(--char-frame-width, 100%) + 4px) !important;
   bottom: calc(100% - var(--char-frame-top, 0px) - var(--char-frame-height, 100%) + 3px) !important;
   z-index: 3 !important;
+}
+
+/* В WebKit даже статичный элемент сетки с числовым z-index может отрисоваться в начале SVG.
+   Внутри foreignObject порядок задаёт разметка, а увеличение рисуется поверх графа отдельно. */
+#mermaidGraph.graph-webkit-labels foreignObject * {
+  position: static !important;
+  transform: none !important;
+  z-index: auto !important;
+}
+
+#mermaidGraph.graph-webkit-labels foreignObject .scene-bg-frame,
+#mermaidGraph.graph-webkit-labels foreignObject .game-card-image-wrap,
+#mermaidGraph.graph-webkit-labels foreignObject .cew {
+  cursor: inherit !important;
+}
+
+/* Слой не перехватывает указатель: уход с исходной миниатюры закрывает превью. */
+.graph-thumbnail-preview {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  background-color: #242424;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.35);
+}
+
+/* В WebKit обычный блок может оставлять миниатюре исходную высоту файла.
+   Ячейка сетки ограничивает рамкой и исходное изображение, и его печатную копию. */
+#mermaidGraph.graph-webkit-labels .scene-bg-frame {
+  display: grid !important;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+}
+
+/* Одна ячейка накладывает счётчик на рисунок без отдельного слоя.
+   В ней WebKit также ограничивает высоту обложки рамкой, а не исходной высотой файла. */
+#mermaidGraph.graph-webkit-labels .cew,
+#mermaidGraph.graph-webkit-labels .bgw,
+#mermaidGraph.graph-webkit-labels .game-card-image-wrap {
+  display: inline-grid !important;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  justify-items: center;
+}
+
+#mermaidGraph.graph-webkit-labels .cew > *,
+#mermaidGraph.graph-webkit-labels .bgw > * {
+  grid-area: 1 / 1;
+}
+
+#mermaidGraph.graph-webkit-labels .cec,
+#mermaidGraph.graph-webkit-labels .bgc {
+  place-self: end;
+  margin: 0 7px 4px 0 !important;
+}
+
+/* У центрированного портрета противоположные поля равны. Проценты в margin-bottom
+   зависели бы от ширины ячейки и сдвигали бы счётчик за нижнюю границу портрета. */
+#mermaidGraph.graph-webkit-labels .cew .cec {
+  margin-right: calc(var(--char-frame-left, 0px) + 4px) !important;
+  margin-bottom: calc(var(--char-frame-top, 0px) + 3px) !important;
 }
 
 

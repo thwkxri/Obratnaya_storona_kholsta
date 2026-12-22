@@ -4,7 +4,7 @@ title = "Обратная сторона холста"
 projectId = propavshaya_kartina_v1
 startScene = s01
 lang = ru
-mode = release
+mode = debug
 window = vertical
 autosave = true
 transition = fade
@@ -261,35 +261,43 @@ arkady emotion=a01_normal_full_day_wl_reverse file=assets/characters/arkady/a01_
 arkady emotion=a01_sad_full_cool_day_wr_reverse file=assets/characters/arkady/a01_sad_full_cool_day_wr_reverse.png name="Аркадий" color=#BED0B0
 arkady emotion=a01_surprised_full_cool_day_wr_reverse file=assets/characters/arkady/a01_surprised_full_cool_day_wr_reverse.png name="Аркадий" color=#BED0B0
 arkady emotion=a03_angry_full_cool_day_wr_reverse file=assets/characters/arkady/a03_angry_full_cool_day_wr_reverse.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_a01_angry_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a01_angry_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_a01_happy_full_uncropped_gallery_evening_floor_el file=assets/characters/arkady/arkady_a01_happy_full_uncropped_gallery_evening_floor_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_happy_full_uncropped_evening_floor_el file=assets/characters/arkady/arkady_a01_happy_full_uncropped_evening_floor_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_happy_full_uncropped_evening_floor_hl file=assets/characters/arkady/arkady_a01_happy_full_uncropped_evening_floor_hl.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a01_normal_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a01_normal_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a01_normal_full_uncropped_cool_day_wl_reverse file=assets/characters/arkady/arkady_a01_normal_full_uncropped_cool_day_wl_reverse.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a01_normal_full_uncropped_day_floor_wl file=assets/characters/arkady/arkady_a01_normal_full_uncropped_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_normal_full_uncropped_evening_floor_el file=assets/characters/arkady/arkady_a01_normal_full_uncropped_evening_floor_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_normal_full_uncropped_evening_floor_hl file=assets/characters/arkady/arkady_a01_normal_full_uncropped_evening_floor_hl.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a01_normal_full_uncropped_gallery_evening_floor_el file=assets/characters/arkady/arkady_a01_normal_full_uncropped_gallery_evening_floor_el.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a01_sad_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a01_sad_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_a01_sad_full_uncropped_gallery_evening_floor_el file=assets/characters/arkady/arkady_a01_sad_full_uncropped_gallery_evening_floor_el.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_a01_surprised_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a01_surprised_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a01_surprised_full_uncropped_evening_floor_el file=assets/characters/arkady/arkady_a01_surprised_full_uncropped_evening_floor_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a02_normal_full_uncropped_day_floor_wl file=assets/characters/arkady/arkady_a02_normal_full_uncropped_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a02_normal_full_uncropped_evening_floor_el file=assets/characters/arkady/arkady_a02_normal_full_uncropped_evening_floor_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a02_normal_full_uncropped_gallery_evening_floor_el file=assets/characters/arkady/arkady_a02_normal_full_uncropped_gallery_evening_floor_el.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a03_angry_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a03_angry_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a03_surprised_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a03_surprised_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a04_angry_uncropped_dining_day_wl file=assets/characters/arkady/arkady_a04_angry_uncropped_dining_day_wl.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a04_angry_uncropped_dining_evening_el file=assets/characters/arkady/arkady_a04_angry_uncropped_dining_evening_el.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a04_normal_uncropped_dining_day_wl file=assets/characters/arkady/arkady_a04_normal_uncropped_dining_day_wl.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a04_normal_uncropped_dining_evening_el file=assets/characters/arkady/arkady_a04_normal_uncropped_dining_evening_el.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a04_sad_uncropped_dining_day_wl file=assets/characters/arkady/arkady_a04_sad_uncropped_dining_day_wl.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a04_sad_uncropped_dining_evening_el file=assets/characters/arkady/arkady_a04_sad_uncropped_dining_evening_el.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_a05_normal_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a05_normal_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a05_happy_full_uncropped_gallery_evening_floor_el file=assets/characters/arkady/arkady_a05_happy_full_uncropped_gallery_evening_floor_el.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_a05_sad_full_uncropped_cool_day_floor_wl file=assets/characters/arkady/arkady_a05_sad_full_uncropped_cool_day_floor_wl.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_a05_sad_full_uncropped_gallery_evening_floor_el file=assets/characters/arkady/arkady_a05_sad_full_uncropped_gallery_evening_floor_el.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_arkady_chair_uncropped_day_floor_wl file=assets/characters/arkady/arkady_arkady_chair_uncropped_day_floor_wl.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_arkady_left_uncropped_evening_floor_hl file=assets/characters/arkady/arkady_arkady_left_uncropped_evening_floor_hl.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_arkady_quiet_sad_uncropped_evening_floor_el file=assets/characters/arkady/arkady_arkady_quiet_sad_uncropped_evening_floor_el.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_arkady_shirt_full_uncropped_day_floor_wl file=assets/characters/arkady/arkady_arkady_shirt_full_uncropped_day_floor_wl.png name="Аркадий" color=#BED0B0
 ilya emotion=i01_normal_full_cool_day_wr file=assets/characters/ilya/i01_normal_full_cool_day_wr.png name="Илья" color=#B7CCDC
 ilya emotion=i02_sad_full_cool_day_wr file=assets/characters/ilya/i02_sad_full_cool_day_wr.png name="Илья" color=#B7CCDC
 ilya emotion=i04_normal_waist_cool_day_table_wr file=assets/characters/ilya/i04_normal_waist_cool_day_table_wr.png name="Илья" color=#B7CCDC
 ilya emotion=i04_normal_waist_day_dining_wl file=assets/characters/ilya/i04_normal_waist_day_dining_wl.png name="Илья" color=#B7CCDC
 ilya emotion=i04_normal_waist_evening_dining_el file=assets/characters/ilya/i04_normal_waist_evening_dining_el.png name="Илья" color=#B7CCDC
+ilya emotion=i04_normal_waist_pocket_day_dining_wl file=assets/characters/ilya/i04_normal_waist_pocket_day_dining_wl.png name="Илья" color=#B7CCDC
 ilya emotion=i04_sad_waist_cool_day_table_wr file=assets/characters/ilya/i04_sad_waist_cool_day_table_wr.png name="Илья" color=#B7CCDC
 ilya emotion=i04_sad_waist_day_dining_wl file=assets/characters/ilya/i04_sad_waist_day_dining_wl.png name="Илья" color=#B7CCDC
 ilya emotion=i04_sad_waist_evening_dining_el file=assets/characters/ilya/i04_sad_waist_evening_dining_el.png name="Илья" color=#B7CCDC
+ilya emotion=i04_sad_waist_pocket_day_dining_wl file=assets/characters/ilya/i04_sad_waist_pocket_day_dining_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_angry_full_uncropped_cool_day_floor_wl file=assets/characters/ilya/ilya_i01_angry_full_uncropped_cool_day_floor_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_happy_full_uncropped_cool_day_floor_wl file=assets/characters/ilya/ilya_i01_happy_full_uncropped_cool_day_floor_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_happy_full_uncropped_evening_floor_hl file=assets/characters/ilya/ilya_i01_happy_full_uncropped_evening_floor_hl.png name="Илья" color=#B7CCDC
@@ -297,35 +305,42 @@ ilya emotion=ilya_i01_happy_full_uncropped_gallery_evening_floor_el file=assets/
 ilya emotion=ilya_i01_normal_full_uncropped_cool_day_floor_wl file=assets/characters/ilya/ilya_i01_normal_full_uncropped_cool_day_floor_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_normal_full_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i01_normal_full_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_normal_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i01_normal_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_i01_normal_full_uncropped_evening_floor_er file=assets/characters/ilya/ilya_i01_normal_full_uncropped_evening_floor_er.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_normal_full_uncropped_day_floor_wr file=assets/characters/ilya/ilya_i01_normal_full_uncropped_day_floor_wr.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_normal_full_uncropped_evening_floor_hl file=assets/characters/ilya/ilya_i01_normal_full_uncropped_evening_floor_hl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_normal_full_uncropped_gallery_evening_floor_el file=assets/characters/ilya/ilya_i01_normal_full_uncropped_gallery_evening_floor_el.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_normal_full_uncropped_gallery_evening_floor_er file=assets/characters/ilya/ilya_i01_normal_full_uncropped_gallery_evening_floor_er.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_normal_full_uncropped_night_floor_nl file=assets/characters/ilya/ilya_i01_normal_full_uncropped_night_floor_nl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_normal_full_uncropped_night_nr file=assets/characters/ilya/ilya_i01_normal_full_uncropped_night_nr.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_sad_full_uncropped_cool_day_floor_wl file=assets/characters/ilya/ilya_i01_sad_full_uncropped_cool_day_floor_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_sad_full_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i01_sad_full_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_i01_sad_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i01_sad_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_sad_full_uncropped_gallery_evening_floor_er file=assets/characters/ilya/ilya_i01_sad_full_uncropped_gallery_evening_floor_er.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i01_surprised_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i01_surprised_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_i02_happy_full_uncropped_evening_floor_el file=assets/characters/ilya/ilya_i02_happy_full_uncropped_evening_floor_el.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_i02_normal_full_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i01_surprised_full_uncropped_night_nr file=assets/characters/ilya/ilya_i01_surprised_full_uncropped_night_nr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_normal_full_uncropped_cool_day_floor_wl file=assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_floor_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i02_normal_full_uncropped_cool_day_wl file=assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i02_normal_full_uncropped_cool_day_wr file=assets/characters/ilya/ilya_i02_normal_full_uncropped_cool_day_wr.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_i02_normal_full_uncropped_day_floor file=assets/characters/ilya/ilya_i02_normal_full_uncropped_day_floor.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i02_normal_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i02_normal_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_i02_normal_full_uncropped_evening_floor_el file=assets/characters/ilya/ilya_i02_normal_full_uncropped_evening_floor_el.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_i02_normal_full_uncropped_night_nr file=assets/characters/ilya/ilya_i02_normal_full_uncropped_night_nr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i02_normal_full_uncropped_day_floor_wr file=assets/characters/ilya/ilya_i02_normal_full_uncropped_day_floor_wr.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i02_sad_full_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i02_sad_full_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i02_sad_full_uncropped_cool_day_wr file=assets/characters/ilya/ilya_i02_sad_full_uncropped_cool_day_wr.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i02_sad_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i02_sad_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i02_surprised_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i02_surprised_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_i02_surprised_full_uncropped_night_nr file=assets/characters/ilya/ilya_i02_surprised_full_uncropped_night_nr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i03_normal_full_uncropped_cool_day_floor_wl file=assets/characters/ilya/ilya_i03_normal_full_uncropped_cool_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i03_normal_full_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i03_normal_full_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i03_normal_full_uncropped_day_floor file=assets/characters/ilya/ilya_i03_normal_full_uncropped_day_floor.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i03_normal_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i03_normal_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_i03_normal_full_uncropped_day_floor_wr file=assets/characters/ilya/ilya_i03_normal_full_uncropped_day_floor_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i03_normal_full_uncropped_evening_floor_hl file=assets/characters/ilya/ilya_i03_normal_full_uncropped_evening_floor_hl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i03_sad_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i03_sad_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i04_normal_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i04_normal_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i04_sad_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i04_sad_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i05_normal_full_pocket_uncropped_cool_day_floor_wl file=assets/characters/ilya/ilya_i05_normal_full_pocket_uncropped_cool_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i05_normal_full_pocket_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i05_normal_full_pocket_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i05_normal_full_pocket_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i05_normal_full_pocket_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i05_normal_full_pocket_uncropped_evening_floor_el file=assets/characters/ilya/ilya_i05_normal_full_pocket_uncropped_evening_floor_el.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i05_normal_full_pocket_uncropped_evening_floor_er file=assets/characters/ilya/ilya_i05_normal_full_pocket_uncropped_evening_floor_er.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i05_normal_full_pocket_uncropped_evening_floor_hl file=assets/characters/ilya/ilya_i05_normal_full_pocket_uncropped_evening_floor_hl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i05_normal_full_uncropped_cool_day_floor_wr file=assets/characters/ilya/ilya_i05_normal_full_uncropped_cool_day_floor_wr.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_i05_normal_full_uncropped_day_floor_wl file=assets/characters/ilya/ilya_i05_normal_full_uncropped_day_floor_wl.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_i05_normal_full_uncropped_day_floor_wr file=assets/characters/ilya/ilya_i05_normal_full_uncropped_day_floor_wr.png name="Илья" color=#B7CCDC
 nikita emotion=n04_angry_waist_day_dining_cd file=assets/characters/nikita/n04_angry_waist_day_dining_cd.png name="Никита" color=#CEC9BD
 nikita emotion=n04_happy_waist_evening_dining_ce file=assets/characters/nikita/n04_happy_waist_evening_dining_ce.png name="Никита" color=#CEC9BD
@@ -334,50 +349,69 @@ nikita emotion=n04_normal_waist_evening_dining_ce file=assets/characters/nikita/
 nikita emotion=n04_sad_waist_day_dining_cd file=assets/characters/nikita/n04_sad_waist_day_dining_cd.png name="Никита" color=#CEC9BD
 nikita emotion=n04_surprised_waist_day_dining_cd file=assets/characters/nikita/n04_surprised_waist_day_dining_cd.png name="Никита" color=#CEC9BD
 nikita emotion=n04_surprised_waist_evening_dining_ce file=assets/characters/nikita/n04_surprised_waist_evening_dining_ce.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n01_happy_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n01_happy_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n01_normal_full_uncropped_cool_day_floor_wr file=assets/characters/nikita/nikita_n01_normal_full_uncropped_cool_day_floor_wr.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n01_normal_full_uncropped_day_floor_wl file=assets/characters/nikita/nikita_n01_normal_full_uncropped_day_floor_wl.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n01_normal_full_uncropped_day_floor_wr file=assets/characters/nikita/nikita_n01_normal_full_uncropped_day_floor_wr.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n01_normal_full_uncropped_evening_floor_hl file=assets/characters/nikita/nikita_n01_normal_full_uncropped_evening_floor_hl.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n01_normal_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n01_normal_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n01_sad_full_uncropped_cool_day_floor_wr file=assets/characters/nikita/nikita_n01_sad_full_uncropped_cool_day_floor_wr.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n01_sad_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n01_sad_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n02_happy_full_uncropped_evening_floor_hl file=assets/characters/nikita/nikita_n02_happy_full_uncropped_evening_floor_hl.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n02_surprised_full_uncropped_evening_floor_hl file=assets/characters/nikita/nikita_n02_surprised_full_uncropped_evening_floor_hl.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_n03_angry_full_uncropped_cool_day_floor_wr file=assets/characters/nikita/nikita_n03_angry_full_uncropped_cool_day_floor_wr.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_n03_angry_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n03_angry_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_n03_happy_full_uncropped_evening_floor_hl file=assets/characters/nikita/nikita_n03_happy_full_uncropped_evening_floor_hl.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_n03_happy_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n03_happy_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_n03_normal_full_uncropped_cool_day_floor_wr file=assets/characters/nikita/nikita_n03_normal_full_uncropped_cool_day_floor_wr.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_n03_normal_full_uncropped_cool_day_wl_reverse file=assets/characters/nikita/nikita_n03_normal_full_uncropped_cool_day_wl_reverse.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_n03_normal_full_uncropped_day_floor_wl file=assets/characters/nikita/nikita_n03_normal_full_uncropped_day_floor_wl.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_n03_normal_full_uncropped_day_floor_wr file=assets/characters/nikita/nikita_n03_normal_full_uncropped_day_floor_wr.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_n03_normal_full_uncropped_evening_floor_hl file=assets/characters/nikita/nikita_n03_normal_full_uncropped_evening_floor_hl.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_n03_normal_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n03_normal_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_n03_sad_full_uncropped_cool_day_floor_wr file=assets/characters/nikita/nikita_n03_sad_full_uncropped_cool_day_floor_wr.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_n03_sad_full_uncropped_cool_day_wl_reverse file=assets/characters/nikita/nikita_n03_sad_full_uncropped_cool_day_wl_reverse.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_n03_sad_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n03_sad_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_n03_surprised_full_uncropped_cool_day_floor_wr file=assets/characters/nikita/nikita_n03_surprised_full_uncropped_cool_day_floor_wr.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_n03_surprised_full_uncropped_evening_floor_hl file=assets/characters/nikita/nikita_n03_surprised_full_uncropped_evening_floor_hl.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_n03_surprised_full_uncropped_gallery_evening_floor_er file=assets/characters/nikita/nikita_n03_surprised_full_uncropped_gallery_evening_floor_er.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_n05_sad_full_uncropped_cool_day_wl_reverse file=assets/characters/nikita/nikita_n05_sad_full_uncropped_cool_day_wl_reverse.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_nikita_listening_uncropped_day_floor_wl file=assets/characters/nikita/nikita_nikita_listening_uncropped_day_floor_wl.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_nikita_listening_uncropped_dining_day_cd file=assets/characters/nikita/nikita_nikita_listening_uncropped_dining_day_cd.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_nikita_listening_uncropped_dining_evening_ce file=assets/characters/nikita/nikita_nikita_listening_uncropped_dining_evening_ce.png name="Никита" color=#CEC9BD
 sofya emotion=s04_normal_waist_day_dining_cd file=assets/characters/sofia/s04_normal_waist_day_dining_cd.png name="Софья" color=#BDD1D4
 sofya emotion=s04_normal_waist_evening_dining_ce file=assets/characters/sofia/s04_normal_waist_evening_dining_ce.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s01_happy_full_uncropped_cool_day_floor_wl file=assets/characters/sofya/sofya_s01_happy_full_uncropped_cool_day_floor_wl.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s01_happy_full_uncropped_evening_floor_hl file=assets/characters/sofya/sofya_s01_happy_full_uncropped_evening_floor_hl.png name="Софья" color=#BDD1D4
 sofya emotion=sofya_s01_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/sofya/sofya_s01_normal_full_uncropped_cool_day_wr_reverse.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_s02_normal_full_uncropped_cool_day_floor_wr file=assets/characters/sofya/sofya_s02_normal_full_uncropped_cool_day_floor_wr.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_s03_angry_full_uncropped_cool_day_wr_reverse file=assets/characters/sofya/sofya_s03_angry_full_uncropped_cool_day_wr_reverse.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_s03_happy_full_uncropped_evening_floor_hl file=assets/characters/sofya/sofya_s03_happy_full_uncropped_evening_floor_hl.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s02_normal_full_uncropped_cool_day_floor_wl file=assets/characters/sofya/sofya_s02_normal_full_uncropped_cool_day_floor_wl.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s02_normal_full_uncropped_day_floor_wl file=assets/characters/sofya/sofya_s02_normal_full_uncropped_day_floor_wl.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s02_surprised_full_uncropped_cool_day_floor_wl file=assets/characters/sofya/sofya_s02_surprised_full_uncropped_cool_day_floor_wl.png name="Софья" color=#BDD1D4
 sofya emotion=sofya_s03_happy_full_uncropped_gallery_evening_floor_er file=assets/characters/sofya/sofya_s03_happy_full_uncropped_gallery_evening_floor_er.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s03_normal_full_uncropped_cool_day_floor_wl file=assets/characters/sofya/sofya_s03_normal_full_uncropped_cool_day_floor_wl.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s03_normal_full_uncropped_cool_day_floor_wr file=assets/characters/sofya/sofya_s03_normal_full_uncropped_cool_day_floor_wr.png name="Софья" color=#BDD1D4
 sofya emotion=sofya_s03_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/sofya/sofya_s03_normal_full_uncropped_cool_day_wr_reverse.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s03_normal_full_uncropped_day_floor_wl file=assets/characters/sofya/sofya_s03_normal_full_uncropped_day_floor_wl.png name="Софья" color=#BDD1D4
 sofya emotion=sofya_s03_normal_full_uncropped_evening_floor_hl file=assets/characters/sofya/sofya_s03_normal_full_uncropped_evening_floor_hl.png name="Софья" color=#BDD1D4
 sofya emotion=sofya_s03_normal_full_uncropped_gallery_evening_floor_er file=assets/characters/sofya/sofya_s03_normal_full_uncropped_gallery_evening_floor_er.png name="Софья" color=#BDD1D4
 sofya emotion=sofya_s04_normal_uncropped_day_floor_wl file=assets/characters/sofya/sofya_s04_normal_uncropped_day_floor_wl.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_sofya_left_uncropped_cool_day_floor_wl file=assets/characters/sofya/sofya_sofya_left_uncropped_cool_day_floor_wl.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_sofya_left_uncropped_day_floor_wl file=assets/characters/sofya/sofya_sofya_left_uncropped_day_floor_wl.png name="Софья" color=#BDD1D4
-tamara emotion=t01_angry_full_dining_day_cd file=assets/characters/tamara/base_angry_full_dining_day_cd.png name="Тамара" color=#C4C3DD
+sofya emotion=sofya_s05_angry_full_uncropped_cool_day_floor_wl file=assets/characters/sofya/sofya_s05_angry_full_uncropped_cool_day_floor_wl.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s05_angry_full_uncropped_cool_day_wr_reverse file=assets/characters/sofya/sofya_s05_angry_full_uncropped_cool_day_wr_reverse.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s05_normal_full_uncropped_cool_day_floor_wl file=assets/characters/sofya/sofya_s05_normal_full_uncropped_cool_day_floor_wl.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s05_normal_full_uncropped_gallery_evening_floor_er file=assets/characters/sofya/sofya_s05_normal_full_uncropped_gallery_evening_floor_er.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_s05_sad_full_uncropped_cool_day_floor_wl file=assets/characters/sofya/sofya_s05_sad_full_uncropped_cool_day_floor_wl.png name="Софья" color=#BDD1D4
 tamara emotion=t01_happy_full_dining_evening_ce file=assets/characters/tamara/t01_happy_full_dining_evening_ce.png name="Тамара" color=#C4C3DD
 tamara emotion=t01_normal_full_dining_day_cd file=assets/characters/tamara/t01_normal_full_dining_day_cd.png name="Тамара" color=#C4C3DD
-tamara emotion=t01_normal_full_dining_evening_ce file=assets/characters/tamara/t01_normal_full_dining_evening_ce.png name="Тамара" color=#C4C3DD
 tamara emotion=t01_sad_full_dining_day_cd file=assets/characters/tamara/t01_sad_full_dining_day_cd.png name="Тамара" color=#C4C3DD
-tamara emotion=t01_surprised_full_dining_day_cd file=assets/characters/tamara/t01_surprised_full_dining_day_cd.png name="Тамара" color=#C4C3DD
+tamara emotion=t02_normal_full_dining_evening_ce file=assets/characters/tamara/t02_normal_full_dining_evening_ce.png name="Тамара" color=#C4C3DD
+tamara emotion=t04_angry_full_dining_day_cd file=assets/characters/tamara/t04_angry_full_dining_day_cd.png name="Тамара" color=#C4C3DD
 tamara emotion=t04_normal_full_cool_day_wr_reverse file=assets/characters/tamara/t04_normal_full_cool_day_wr_reverse.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_t01_normal_full_uncropped_cool_day_floor_wr file=assets/characters/tamara/tamara_t01_normal_full_uncropped_cool_day_floor_wr.png name="Тамара" color=#C4C3DD
+tamara emotion=t04_normal_full_dining_day_cd file=assets/characters/tamara/t04_normal_full_dining_day_cd.png name="Тамара" color=#C4C3DD
+tamara emotion=t04_normal_full_dining_evening_ce file=assets/characters/tamara/t04_normal_full_dining_evening_ce.png name="Тамара" color=#C4C3DD
+tamara emotion=t04_sad_full_dining_day_cd file=assets/characters/tamara/t04_sad_full_dining_day_cd.png name="Тамара" color=#C4C3DD
+tamara emotion=t04_surprised_full_dining_day_cd file=assets/characters/tamara/t04_surprised_full_dining_day_cd.png name="Тамара" color=#C4C3DD
+tamara emotion=t05_normal_full_dining_day_cd file=assets/characters/tamara/t05_normal_full_dining_day_cd.png name="Тамара" color=#C4C3DD
+tamara emotion=t05_normal_full_dining_evening_ce file=assets/characters/tamara/t05_normal_full_dining_evening_ce.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_t01_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/tamara/tamara_t01_normal_full_uncropped_cool_day_wr_reverse.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_t03_normal_full_uncropped_cool_day_floor_wl file=assets/characters/tamara/tamara_t03_normal_full_uncropped_cool_day_floor_wl.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t02_happy_full_uncropped_evening_hl_reverse file=assets/characters/tamara/tamara_t02_happy_full_uncropped_evening_hl_reverse.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t02_normal_full_uncropped_day_floor_wl file=assets/characters/tamara/tamara_t02_normal_full_uncropped_day_floor_wl.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t02_normal_full_uncropped_evening_hl_reverse file=assets/characters/tamara/tamara_t02_normal_full_uncropped_evening_hl_reverse.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_t04_angry_full_uncropped_cool_day_floor_wr file=assets/characters/tamara/tamara_t04_angry_full_uncropped_cool_day_floor_wr.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_t04_happy_full_uncropped_evening_hl_reverse file=assets/characters/tamara/tamara_t04_happy_full_uncropped_evening_hl_reverse.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_t04_normal_full_uncropped_cool_day_floor_wl file=assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_floor_wl.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_t04_normal_full_uncropped_cool_day_floor_wr file=assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_floor_wr.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_t04_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/tamara/tamara_t04_normal_full_uncropped_cool_day_wr_reverse.png name="Тамара" color=#C4C3DD
@@ -389,48 +423,70 @@ tamara emotion=tamara_t04_normal_full_uncropped_evening_hl_reverse file=assets/c
 tamara emotion=tamara_t04_sad_full_uncropped_cool_day_floor_wr file=assets/characters/tamara/tamara_t04_sad_full_uncropped_cool_day_floor_wr.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_t04_sad_full_uncropped_cool_day_wr_reverse file=assets/characters/tamara/tamara_t04_sad_full_uncropped_cool_day_wr_reverse.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_t04_surprised_full_uncropped_cool_day_floor_wl file=assets/characters/tamara/tamara_t04_surprised_full_uncropped_cool_day_floor_wl.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_t05_to_ilya_uncropped_day_floor_wl file=assets/characters/tamara/tamara_t05_to_ilya_uncropped_day_floor_wl.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_tamara_left_uncropped_day_floor_wl file=assets/characters/tamara/tamara_tamara_left_uncropped_day_floor_wl.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t05_normal_full_uncropped_cool_day_floor_wr file=assets/characters/tamara/tamara_t05_normal_full_uncropped_cool_day_floor_wr.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t05_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/tamara/tamara_t05_normal_full_uncropped_cool_day_wr_reverse.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t05_normal_full_uncropped_day_floor_wl file=assets/characters/tamara/tamara_t05_normal_full_uncropped_day_floor_wl.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_t05_sad_full_uncropped_day_floor_wl file=assets/characters/tamara/tamara_t05_sad_full_uncropped_day_floor_wl.png name="Тамара" color=#C4C3DD
 vera emotion=v01_normal_full_cool_day_wr_reverse file=assets/characters/vera/v01_normal_full_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
 vera emotion=v03_normal_full_cool_day_wr_reverse file=assets/characters/vera/v03_normal_full_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
 vera emotion=v03_sad_full_cool_day_wr_reverse file=assets/characters/vera/v03_sad_full_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
 vera emotion=v05_normal_full_cool_day_floor_wr file=assets/characters/vera/v05_normal_full_cool_day_floor_wr.png name="Вера" color=#E1B9BF
-vera emotion=vera_v01_angry_full_uncropped_evening_floor_hl file=assets/characters/vera/vera_v01_angry_full_uncropped_evening_floor_hl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_happy_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v01_happy_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_normal_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v01_normal_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_normal_full_uncropped_cool_day_floor_wr file=assets/characters/vera/vera_v01_normal_full_uncropped_cool_day_floor_wr.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/vera/vera_v01_normal_full_uncropped_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_normal_full_uncropped_day_floor_wl file=assets/characters/vera/vera_v01_normal_full_uncropped_day_floor_wl.png name="Вера" color=#E1B9BF
 vera emotion=vera_v01_normal_full_uncropped_evening_floor_hl file=assets/characters/vera/vera_v01_normal_full_uncropped_evening_floor_hl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_normal_full_uncropped_gallery_evening_floor_el file=assets/characters/vera/vera_v01_normal_full_uncropped_gallery_evening_floor_el.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_normal_full_uncropped_night_floor_nl file=assets/characters/vera/vera_v01_normal_full_uncropped_night_floor_nl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_sad_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v01_sad_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v01_sad_full_uncropped_cool_day_wr_reverse file=assets/characters/vera/vera_v01_sad_full_uncropped_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
 vera emotion=vera_v01_sad_full_uncropped_evening_floor_hl file=assets/characters/vera/vera_v01_sad_full_uncropped_evening_floor_hl.png name="Вера" color=#E1B9BF
-vera emotion=vera_v03_angry_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v03_angry_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
-vera emotion=vera_v03_happy_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v03_happy_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
-vera emotion=vera_v03_normal_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
-vera emotion=vera_v03_normal_full_uncropped_cool_day_floor_wr file=assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_floor_wr.png name="Вера" color=#E1B9BF
-vera emotion=vera_v03_normal_full_uncropped_cool_day_wr_reverse file=assets/characters/vera/vera_v03_normal_full_uncropped_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
+vera emotion=vera_v02_angry_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v02_angry_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v02_normal_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v02_normal_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v02_normal_full_uncropped_cool_day_floor_wr file=assets/characters/vera/vera_v02_normal_full_uncropped_cool_day_floor_wr.png name="Вера" color=#E1B9BF
+vera emotion=vera_v02_normal_full_uncropped_day_floor_wl file=assets/characters/vera/vera_v02_normal_full_uncropped_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v02_normal_full_uncropped_gallery_evening_floor_el file=assets/characters/vera/vera_v02_normal_full_uncropped_gallery_evening_floor_el.png name="Вера" color=#E1B9BF
+vera emotion=vera_v02_sad_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v02_sad_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v02_sad_full_uncropped_cool_day_wr_reverse file=assets/characters/vera/vera_v02_sad_full_uncropped_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
+vera emotion=vera_v02_sad_full_uncropped_gallery_evening_floor_el file=assets/characters/vera/vera_v02_sad_full_uncropped_gallery_evening_floor_el.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_angry_full_uncropped_evening_floor_hl file=assets/characters/vera/vera_v03_angry_full_uncropped_evening_floor_hl.png name="Вера" color=#E1B9BF
 vera emotion=vera_v03_normal_full_uncropped_day_floor_wl file=assets/characters/vera/vera_v03_normal_full_uncropped_day_floor_wl.png name="Вера" color=#E1B9BF
-vera emotion=vera_v03_normal_full_uncropped_gallery_evening_floor_el file=assets/characters/vera/vera_v03_normal_full_uncropped_gallery_evening_floor_el.png name="Вера" color=#E1B9BF
-vera emotion=vera_v03_normal_full_uncropped_night_floor_nl file=assets/characters/vera/vera_v03_normal_full_uncropped_night_floor_nl.png name="Вера" color=#E1B9BF
-vera emotion=vera_v03_sad_full_uncropped_cool_day_floor_wl file=assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v03_normal_full_uncropped_evening_floor_hl file=assets/characters/vera/vera_v03_normal_full_uncropped_evening_floor_hl.png name="Вера" color=#E1B9BF
 vera emotion=vera_v03_sad_full_uncropped_cool_day_floor_wr file=assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_floor_wr.png name="Вера" color=#E1B9BF
-vera emotion=vera_v03_sad_full_uncropped_cool_day_wr_reverse file=assets/characters/vera/vera_v03_sad_full_uncropped_cool_day_wr_reverse.png name="Вера" color=#E1B9BF
-vera emotion=vera_v03_sad_full_uncropped_day_floor_wl file=assets/characters/vera/vera_v03_sad_full_uncropped_day_floor_wl.png name="Вера" color=#E1B9BF
-vera emotion=vera_v03_sad_full_uncropped_gallery_evening_floor_el file=assets/characters/vera/vera_v03_sad_full_uncropped_gallery_evening_floor_el.png name="Вера" color=#E1B9BF
 vera emotion=vera_v03_surprised_full_uncropped_cool_day_floor_wr file=assets/characters/vera/vera_v03_surprised_full_uncropped_cool_day_floor_wr.png name="Вера" color=#E1B9BF
 vera emotion=vera_v03_surprised_full_uncropped_night_floor_nl file=assets/characters/vera/vera_v03_surprised_full_uncropped_night_floor_nl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v04_angry_uncropped_dining_day_wl file=assets/characters/vera/vera_v04_angry_uncropped_dining_day_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v04_angry_uncropped_dining_evening_el file=assets/characters/vera/vera_v04_angry_uncropped_dining_evening_el.png name="Вера" color=#E1B9BF
+vera emotion=vera_v04_happy_uncropped_dining_evening_el file=assets/characters/vera/vera_v04_happy_uncropped_dining_evening_el.png name="Вера" color=#E1B9BF
 vera emotion=vera_v04_reposed_uncropped_day_floor_wl file=assets/characters/vera/vera_v04_reposed_uncropped_day_floor_wl.png name="Вера" color=#E1B9BF
 vera emotion=vera_v04_reposed_uncropped_dining_day_wl file=assets/characters/vera/vera_v04_reposed_uncropped_dining_day_wl.png name="Вера" color=#E1B9BF
 vera emotion=vera_v04_reposed_uncropped_dining_evening_el file=assets/characters/vera/vera_v04_reposed_uncropped_dining_evening_el.png name="Вера" color=#E1B9BF
-arkady emotion=arkady_bg16_gallery_evening_happy file=assets/characters/arkady/arkady_bg16_gallery_evening_happy.png name="Аркадий" color=#BED0B0
+vera emotion=vera_v04_sad_uncropped_day_floor_wl file=assets/characters/vera/vera_v04_sad_uncropped_day_floor_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v04_sad_uncropped_dining_day_wl file=assets/characters/vera/vera_v04_sad_uncropped_dining_day_wl.png name="Вера" color=#E1B9BF
+vera emotion=vera_v04_sad_uncropped_dining_evening_el file=assets/characters/vera/vera_v04_sad_uncropped_dining_evening_el.png name="Вера" color=#E1B9BF
+vera emotion=vera_v04_surprised_uncropped_dining_day_wl file=assets/characters/vera/vera_v04_surprised_uncropped_dining_day_wl.png name="Вера" color=#E1B9BF
+arkady emotion=arkady_bg16_gallery_evening_beat_a02r_normal file=assets/characters/arkady/arkady_bg16_gallery_evening_beat_a02r_normal.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg16_gallery_evening_beat_a05r_happy file=assets/characters/arkady/arkady_bg16_gallery_evening_beat_a05r_happy.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg16_gallery_evening_beat_a05r_sad file=assets/characters/arkady/arkady_bg16_gallery_evening_beat_a05r_sad.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg16_gallery_evening_normal file=assets/characters/arkady/arkady_bg16_gallery_evening_normal.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_bg16_gallery_evening_sad file=assets/characters/arkady/arkady_bg16_gallery_evening_sad.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_bg21_gallery_morning_angry file=assets/characters/arkady/arkady_bg21_gallery_morning_angry.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg21_gallery_morning_beat_a01l_normal file=assets/characters/arkady/arkady_bg21_gallery_morning_beat_a01l_normal.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg21_gallery_morning_beat_a03r_angry file=assets/characters/arkady/arkady_bg21_gallery_morning_beat_a03r_angry.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg21_gallery_morning_beat_a03r_surprised file=assets/characters/arkady/arkady_bg21_gallery_morning_beat_a03r_surprised.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg21_gallery_morning_normal file=assets/characters/arkady/arkady_bg21_gallery_morning_normal.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg21_gallery_morning_sad file=assets/characters/arkady/arkady_bg21_gallery_morning_sad.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_bg21_gallery_morning_surprised file=assets/characters/arkady/arkady_bg21_gallery_morning_surprised.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_bg21_gallery_solo_normal file=assets/characters/arkady/arkady_bg21_gallery_solo_normal.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg21_gallery_solo_beat_a01r_normal file=assets/characters/arkady/arkady_bg21_gallery_solo_beat_a01r_normal.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg21_gallery_solo_sad file=assets/characters/arkady/arkady_bg21_gallery_solo_sad.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg226_single_reverse_bg14_a01_normal file=assets/characters/arkady/arkady_bg226_single_reverse_bg14_a01_normal.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg36_return_with_host_beat_a02r_v01l_normal file=assets/characters/arkady/arkady_bg36_return_with_host_beat_a02r_v01l_normal.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg36_return_with_host_beat_v01l_normal file=assets/characters/arkady/arkady_bg36_return_with_host_beat_v01l_normal.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg36_return_with_host_normal file=assets/characters/arkady/arkady_bg36_return_with_host_normal.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_bg57_study_conversation_happy file=assets/characters/arkady/arkady_bg57_study_conversation_happy.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_bg57_study_conversation_normal file=assets/characters/arkady/arkady_bg57_study_conversation_normal.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_bg57_study_conversation_surprised file=assets/characters/arkady/arkady_bg57_study_conversation_surprised.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_bg60_study_conversation_normal file=assets/characters/arkady/arkady_bg60_study_conversation_normal.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg57_study_conversation_beat_a01_happy file=assets/characters/arkady/arkady_bg57_study_conversation_beat_a01_happy.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg57_study_conversation_beat_a01_normal file=assets/characters/arkady/arkady_bg57_study_conversation_beat_a01_normal.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg57_study_conversation_beat_a01_surprised file=assets/characters/arkady/arkady_bg57_study_conversation_beat_a01_surprised.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg57_study_conversation_beat_a02_normal file=assets/characters/arkady/arkady_bg57_study_conversation_beat_a02_normal.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg60_study_conversation_beat_a01_normal file=assets/characters/arkady/arkady_bg60_study_conversation_beat_a01_normal.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg60_study_conversation_beat_a02_normal file=assets/characters/arkady/arkady_bg60_study_conversation_beat_a02_normal.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg91_breakfast_normal file=assets/characters/arkady/arkady_bg91_breakfast_normal.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg91_public_angry file=assets/characters/arkady/arkady_bg91_public_angry.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg91_public_normal file=assets/characters/arkady/arkady_bg91_public_normal.png name="Аркадий" color=#BED0B0
@@ -443,77 +499,102 @@ arkady emotion=arkady_bg91_solo_surprised file=assets/characters/arkady/arkady_b
 arkady emotion=arkady_bg92_dinner_angry file=assets/characters/arkady/arkady_bg92_dinner_angry.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg92_dinner_normal file=assets/characters/arkady/arkady_bg92_dinner_normal.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg92_dinner_sad file=assets/characters/arkady/arkady_bg92_dinner_sad.png name="Аркадий" color=#BED0B0
-arkady emotion=arkady_bg95_hall_happy file=assets/characters/arkady/arkady_bg95_hall_happy.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg95_hall_beat_a01l_happy file=assets/characters/arkady/arkady_bg95_hall_beat_a01l_happy.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg95_hall_beat_a01l_normal file=assets/characters/arkady/arkady_bg95_hall_beat_a01l_normal.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg95_hall_beat_a01r_happy file=assets/characters/arkady/arkady_bg95_hall_beat_a01r_happy.png name="Аркадий" color=#BED0B0
+arkady emotion=arkady_bg95_hall_beat_a01r_normal file=assets/characters/arkady/arkady_bg95_hall_beat_a01r_normal.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg95_hall_normal file=assets/characters/arkady/arkady_bg95_hall_normal.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg97_office_angry file=assets/characters/arkady/arkady_bg97_office_angry.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg97_office_normal file=assets/characters/arkady/arkady_bg97_office_normal.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg97_office_sad file=assets/characters/arkady/arkady_bg97_office_sad.png name="Аркадий" color=#BED0B0
 arkady emotion=arkady_bg97_office_surprised file=assets/characters/arkady/arkady_bg97_office_surprised.png name="Аркадий" color=#BED0B0
+ilya emotion=ilya_bg01_hall_beat_i03r_normal file=assets/characters/ilya/ilya_bg01_hall_beat_i03r_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg01_hall_beat_i05rpocket_normal file=assets/characters/ilya/ilya_bg01_hall_beat_i05rpocket_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg01_hall_happy file=assets/characters/ilya/ilya_bg01_hall_happy.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg01_hall_normal file=assets/characters/ilya/ilya_bg01_hall_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg04_hall_night_i01_normal file=assets/characters/ilya/ilya_bg04_hall_night_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg04_night_vera_normal file=assets/characters/ilya/ilya_bg04_night_vera_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg13_night_walk_normal file=assets/characters/ilya/ilya_bg13_night_walk_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg13_nikita_walk_normal file=assets/characters/ilya/ilya_bg13_nikita_walk_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg13_pair_nikita_i01_normal file=assets/characters/ilya/ilya_bg13_pair_nikita_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg13_pair_tamara_i02_normal file=assets/characters/ilya/ilya_bg13_pair_tamara_i02_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg04_night_vera_beat_v01l_normal file=assets/characters/ilya/ilya_bg04_night_vera_beat_v01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg13_night_walk_beat_i01r_n01l_normal file=assets/characters/ilya/ilya_bg13_night_walk_beat_i01r_n01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg13_night_walk_beat_i03r_n01l_normal file=assets/characters/ilya/ilya_bg13_night_walk_beat_i03r_n01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg13_nikita_walk_beat_i01r_n01l_normal file=assets/characters/ilya/ilya_bg13_nikita_walk_beat_i01r_n01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg13_pair_nikita_i01_beat_i03r_n01l_normal file=assets/characters/ilya/ilya_bg13_pair_nikita_i01_beat_i03r_n01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg13_pair_nikita_i01_beat_n01l_normal file=assets/characters/ilya/ilya_bg13_pair_nikita_i01_beat_n01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg13_pair_tamara_i02_beat_i01r_normal file=assets/characters/ilya/ilya_bg13_pair_tamara_i02_beat_i01r_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg13_pair_tamara_i02_sad file=assets/characters/ilya/ilya_bg13_pair_tamara_i02_sad.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg13_pair_vera_i01_normal file=assets/characters/ilya/ilya_bg13_pair_vera_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg13_pair_vera_i02_sad file=assets/characters/ilya/ilya_bg13_pair_vera_i02_sad.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg13_tamara_walk_normal file=assets/characters/ilya/ilya_bg13_tamara_walk_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg13_pair_vera_i01_beat_i03r_v01l_normal file=assets/characters/ilya/ilya_bg13_pair_vera_i01_beat_i03r_v01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg13_pair_vera_i01_beat_v01l_normal file=assets/characters/ilya/ilya_bg13_pair_vera_i01_beat_v01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg13_pair_vera_i02_beat_v01l_sad file=assets/characters/ilya/ilya_bg13_pair_vera_i02_beat_v01l_sad.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg13_tamara_walk_beat_i03r_normal file=assets/characters/ilya/ilya_bg13_tamara_walk_beat_i03r_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg14_departure_normal file=assets/characters/ilya/ilya_bg14_departure_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg18_pair_nikita_i01_normal file=assets/characters/ilya/ilya_bg18_pair_nikita_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg18_pair_nikita_i01_sad file=assets/characters/ilya/ilya_bg18_pair_nikita_i01_sad.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg18_pair_nikita_i01_beat_n01l_normal file=assets/characters/ilya/ilya_bg18_pair_nikita_i01_beat_n01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg18_pair_nikita_i01_beat_n01l_sad file=assets/characters/ilya/ilya_bg18_pair_nikita_i01_beat_n01l_sad.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg203_single_reverse_bg13_i02_normal file=assets/characters/ilya/ilya_bg203_single_reverse_bg13_i02_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg203_single_reverse_bg13_i02_sad file=assets/characters/ilya/ilya_bg203_single_reverse_bg13_i02_sad.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg205_single_reverse_bg87_i02_normal file=assets/characters/ilya/ilya_bg205_single_reverse_bg87_i02_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg219_gallery_final_happy file=assets/characters/ilya/ilya_bg219_gallery_final_happy.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg219_gallery_final_normal file=assets/characters/ilya/ilya_bg219_gallery_final_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg219_gallery_final_sad file=assets/characters/ilya/ilya_bg219_gallery_final_sad.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg219_gallery_morning_angry file=assets/characters/ilya/ilya_bg219_gallery_morning_angry.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg219_gallery_morning_normal file=assets/characters/ilya/ilya_bg219_gallery_morning_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg219_gallery_final_beat_v01l_happy file=assets/characters/ilya/ilya_bg219_gallery_final_beat_v01l_happy.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg219_gallery_final_beat_v01l_normal file=assets/characters/ilya/ilya_bg219_gallery_final_beat_v01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg219_gallery_final_beat_v01l_sad file=assets/characters/ilya/ilya_bg219_gallery_final_beat_v01l_sad.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg219_gallery_morning_beat_v01l_angry file=assets/characters/ilya/ilya_bg219_gallery_morning_beat_v01l_angry.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg219_gallery_morning_beat_v01l_normal file=assets/characters/ilya/ilya_bg219_gallery_morning_beat_v01l_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg219_gallery_solo_normal file=assets/characters/ilya/ilya_bg219_gallery_solo_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg220_pair_tamara_i01_normal file=assets/characters/ilya/ilya_bg220_pair_tamara_i01_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg220_pair_tamara_i01_normal_table_moved file=assets/characters/ilya/ilya_bg220_pair_tamara_i01_normal_table_moved.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg220_pair_vera_i01_normal file=assets/characters/ilya/ilya_bg220_pair_vera_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg220_pair_vera_i01_normal_table_moved file=assets/characters/ilya/ilya_bg220_pair_vera_i01_normal_table_moved.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg220_pair_vera_i01_beat_v01l_normal file=assets/characters/ilya/ilya_bg220_pair_vera_i01_beat_v01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved file=assets/characters/ilya/ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg220_threshold_i03_beat_i05rpocketnormal_sad file=assets/characters/ilya/ilya_bg220_threshold_i03_beat_i05rpocketnormal_sad.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg220_threshold_i03_normal file=assets/characters/ilya/ilya_bg220_threshold_i03_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg220_threshold_i03_normal_table_moved file=assets/characters/ilya/ilya_bg220_threshold_i03_normal_table_moved.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg220_threshold_i03_sad file=assets/characters/ilya/ilya_bg220_threshold_i03_sad.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg223_gallery_evening_happy file=assets/characters/ilya/ilya_bg223_gallery_evening_happy.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg223_gallery_evening_normal file=assets/characters/ilya/ilya_bg223_gallery_evening_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg233_library_solo_i02_normal file=assets/characters/ilya/ilya_bg233_library_solo_i02_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg223_gallery_evening_beat_v01l_happy file=assets/characters/ilya/ilya_bg223_gallery_evening_beat_v01l_happy.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg223_gallery_evening_beat_v01l_normal file=assets/characters/ilya/ilya_bg223_gallery_evening_beat_v01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg233_library_solo_i02_beat_i03r_normal file=assets/characters/ilya/ilya_bg233_library_solo_i02_beat_i03r_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg233_library_solo_i03_normal file=assets/characters/ilya/ilya_bg233_library_solo_i03_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg234_study_conversation_beat_i01_normal file=assets/characters/ilya/ilya_bg234_study_conversation_beat_i01_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg234_study_conversation_beat_i03_normal file=assets/characters/ilya/ilya_bg234_study_conversation_beat_i03_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg234_study_conversation_beat_i03_sad file=assets/characters/ilya/ilya_bg234_study_conversation_beat_i03_sad.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg234_study_conversation_normal file=assets/characters/ilya/ilya_bg234_study_conversation_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg234_study_conversation_sad file=assets/characters/ilya/ilya_bg234_study_conversation_sad.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg235_study_conversation_happy file=assets/characters/ilya/ilya_bg235_study_conversation_happy.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg235_study_conversation_normal file=assets/characters/ilya/ilya_bg235_study_conversation_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg30_pair_sofya_i01_normal file=assets/characters/ilya/ilya_bg30_pair_sofya_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg30_pair_sofya_i01_sad file=assets/characters/ilya/ilya_bg30_pair_sofya_i01_sad.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg30_pair_sofya_i02_normal file=assets/characters/ilya/ilya_bg30_pair_sofya_i02_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg235_study_conversation_beat_i05_happy file=assets/characters/ilya/ilya_bg235_study_conversation_beat_i05_happy.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg235_study_conversation_beat_i05_normal file=assets/characters/ilya/ilya_bg235_study_conversation_beat_i05_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg30_pair_sofya_i01_beat_i02r_s03l_normal file=assets/characters/ilya/ilya_bg30_pair_sofya_i01_beat_i02r_s03l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg30_pair_sofya_i01_beat_s03l_normal file=assets/characters/ilya/ilya_bg30_pair_sofya_i01_beat_s03l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg30_pair_sofya_i01_beat_s03l_sad file=assets/characters/ilya/ilya_bg30_pair_sofya_i01_beat_s03l_sad.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg30_pair_sofya_i02_beat_i02r_s03l_normal file=assets/characters/ilya/ilya_bg30_pair_sofya_i02_beat_i02r_s03l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg30_pair_sofya_i02_beat_i03r_s03l_normal file=assets/characters/ilya/ilya_bg30_pair_sofya_i02_beat_i03r_s03l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg30_pair_sofya_i02_beat_s03l_normal file=assets/characters/ilya/ilya_bg30_pair_sofya_i02_beat_s03l_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg35_library_solo_i02_normal file=assets/characters/ilya/ilya_bg35_library_solo_i02_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg35_library_solo_i03_normal file=assets/characters/ilya/ilya_bg35_library_solo_i03_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg35_pair_nikita_i01_normal file=assets/characters/ilya/ilya_bg35_pair_nikita_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg35_pair_nikita_i01_sad file=assets/characters/ilya/ilya_bg35_pair_nikita_i01_sad.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg35_pair_sofya_i02_normal file=assets/characters/ilya/ilya_bg35_pair_sofya_i02_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg35_pair_tamara_clear_normal file=assets/characters/ilya/ilya_bg35_pair_tamara_clear_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_library_solo_i03_beat_i01r_normal file=assets/characters/ilya/ilya_bg35_library_solo_i03_beat_i01r_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_library_solo_i03_beat_i02r_normal file=assets/characters/ilya/ilya_bg35_library_solo_i03_beat_i02r_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_nikita_i01_beat_i03r_n01l_normal file=assets/characters/ilya/ilya_bg35_pair_nikita_i01_beat_i03r_n01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_nikita_i01_beat_i03r_n01l_sad file=assets/characters/ilya/ilya_bg35_pair_nikita_i01_beat_i03r_n01l_sad.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_nikita_i01_beat_i05r_n01l_normal file=assets/characters/ilya/ilya_bg35_pair_nikita_i01_beat_i05r_n01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_nikita_i01_beat_n01l_normal file=assets/characters/ilya/ilya_bg35_pair_nikita_i01_beat_n01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_sofya_i02_beat_i01r_s03l_normal file=assets/characters/ilya/ilya_bg35_pair_sofya_i02_beat_i01r_s03l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_sofya_i02_beat_i03r_s03l_normal file=assets/characters/ilya/ilya_bg35_pair_sofya_i02_beat_i03r_s03l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_sofya_i02_beat_s03l_normal file=assets/characters/ilya/ilya_bg35_pair_sofya_i02_beat_s03l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_tamara_clear_beat_i01r_t04l_normal file=assets/characters/ilya/ilya_bg35_pair_tamara_clear_beat_i01r_t04l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_tamara_clear_beat_i03r_t04l_normal file=assets/characters/ilya/ilya_bg35_pair_tamara_clear_beat_i03r_t04l_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg35_pair_tamara_i01_normal file=assets/characters/ilya/ilya_bg35_pair_tamara_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg35_pair_vera_i01_normal file=assets/characters/ilya/ilya_bg35_pair_vera_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg35_pair_vera_i02_normal file=assets/characters/ilya/ilya_bg35_pair_vera_i02_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg36_library_solo_i03_normal file=assets/characters/ilya/ilya_bg36_library_solo_i03_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg36_pair_sofya_i01_normal file=assets/characters/ilya/ilya_bg36_pair_sofya_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg36_pair_sofya_i01_surprised file=assets/characters/ilya/ilya_bg36_pair_sofya_i01_surprised.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg36_pair_sofya_i02_normal file=assets/characters/ilya/ilya_bg36_pair_sofya_i02_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg36_pair_sofya_i02_surprised file=assets/characters/ilya/ilya_bg36_pair_sofya_i02_surprised.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_vera_i01_beat_i05rpocket_v01l_normal file=assets/characters/ilya/ilya_bg35_pair_vera_i01_beat_i05rpocket_v01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_vera_i01_beat_v01l_normal file=assets/characters/ilya/ilya_bg35_pair_vera_i01_beat_v01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg35_pair_vera_i02_beat_i05rpocket_v01l_normal file=assets/characters/ilya/ilya_bg35_pair_vera_i02_beat_i05rpocket_v01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg36_library_solo_i03_beat_i02r_normal file=assets/characters/ilya/ilya_bg36_library_solo_i03_beat_i02r_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg36_pair_sofya_i01_beat_i02r_s03l_normal file=assets/characters/ilya/ilya_bg36_pair_sofya_i01_beat_i02r_s03l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg36_pair_sofya_i01_beat_s03l_normal file=assets/characters/ilya/ilya_bg36_pair_sofya_i01_beat_s03l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg36_pair_sofya_i01_beat_s03l_surprised file=assets/characters/ilya/ilya_bg36_pair_sofya_i01_beat_s03l_surprised.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg36_pair_sofya_i02_beat_i01r_s03l_normal file=assets/characters/ilya/ilya_bg36_pair_sofya_i02_beat_i01r_s03l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg36_pair_sofya_i02_beat_s03l_surprised file=assets/characters/ilya/ilya_bg36_pair_sofya_i02_beat_s03l_surprised.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg36_pair_tamara_i01_normal file=assets/characters/ilya/ilya_bg36_pair_tamara_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg36_pair_vera_i01_normal file=assets/characters/ilya/ilya_bg36_pair_vera_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg43_library_solo_i03_normal file=assets/characters/ilya/ilya_bg43_library_solo_i03_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg43_replay_door_normal file=assets/characters/ilya/ilya_bg43_replay_door_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg47_pair_tamara_i01_normal file=assets/characters/ilya/ilya_bg47_pair_tamara_i01_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg49_night_room_normal file=assets/characters/ilya/ilya_bg49_night_room_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg49_night_room_surprised file=assets/characters/ilya/ilya_bg49_night_room_surprised.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg60_study_solo_normal file=assets/characters/ilya/ilya_bg60_study_solo_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg66_study_solo_normal file=assets/characters/ilya/ilya_bg66_study_solo_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg36_pair_vera_i01_beat_i02r_v01l_normal file=assets/characters/ilya/ilya_bg36_pair_vera_i01_beat_i02r_v01l_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg43_library_solo_i03_beat_i01r_normal file=assets/characters/ilya/ilya_bg43_library_solo_i03_beat_i01r_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg43_library_solo_i03_beat_i02r_normal file=assets/characters/ilya/ilya_bg43_library_solo_i03_beat_i02r_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg43_replay_door_beat_n01r_normal file=assets/characters/ilya/ilya_bg43_replay_door_beat_n01r_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg47_pair_tamara_i01_beat_i05rpocket_normal file=assets/characters/ilya/ilya_bg47_pair_tamara_i01_beat_i05rpocket_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg49_night_room_beat_i01r_normal file=assets/characters/ilya/ilya_bg49_night_room_beat_i01r_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg49_night_room_beat_i01r_surprised file=assets/characters/ilya/ilya_bg49_night_room_beat_i01r_surprised.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg60_study_solo_beat_i02_normal file=assets/characters/ilya/ilya_bg60_study_solo_beat_i02_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg66_study_solo_beat_i01_normal file=assets/characters/ilya/ilya_bg66_study_solo_beat_i01_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg66_study_solo_beat_i02_normal file=assets/characters/ilya/ilya_bg66_study_solo_beat_i02_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg68_guest_nikita_normal file=assets/characters/ilya/ilya_bg68_guest_nikita_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg68_guest_sofya_normal file=assets/characters/ilya/ilya_bg68_guest_sofya_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg68_guest_tamara_normal file=assets/characters/ilya/ilya_bg68_guest_tamara_normal.png name="Илья" color=#B7CCDC
@@ -522,6 +603,8 @@ ilya emotion=ilya_bg81_approach_normal file=assets/characters/ilya/ilya_bg81_app
 ilya emotion=ilya_bg81_breakfast_normal file=assets/characters/ilya/ilya_bg81_breakfast_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg81_private_normal file=assets/characters/ilya/ilya_bg81_private_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg81_public_after_vera_normal file=assets/characters/ilya/ilya_bg81_public_after_vera_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg81_public_beat_i04pocket_normal file=assets/characters/ilya/ilya_bg81_public_beat_i04pocket_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg81_public_beat_i04pocket_sad file=assets/characters/ilya/ilya_bg81_public_beat_i04pocket_sad.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg81_public_normal file=assets/characters/ilya/ilya_bg81_public_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg81_public_sad file=assets/characters/ilya/ilya_bg81_public_sad.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg81_solo_normal file=assets/characters/ilya/ilya_bg81_solo_normal.png name="Илья" color=#B7CCDC
@@ -529,91 +612,115 @@ ilya emotion=ilya_bg81_solo_sad file=assets/characters/ilya/ilya_bg81_solo_sad.p
 ilya emotion=ilya_bg81_table_return_normal file=assets/characters/ilya/ilya_bg81_table_return_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg82_dinner_normal file=assets/characters/ilya/ilya_bg82_dinner_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg82_dinner_sad file=assets/characters/ilya/ilya_bg82_dinner_sad.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg86_private_beat_i04pocket_normal file=assets/characters/ilya/ilya_bg86_private_beat_i04pocket_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg86_private_normal file=assets/characters/ilya/ilya_bg86_private_normal.png name="Илья" color=#B7CCDC
-ilya emotion=ilya_bg87_pair_nikita_i01_normal file=assets/characters/ilya/ilya_bg87_pair_nikita_i01_normal.png name="Илья" color=#B7CCDC
+ilya emotion=ilya_bg87_pair_nikita_i01_beat_n01l_normal file=assets/characters/ilya/ilya_bg87_pair_nikita_i01_beat_n01l_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg93_library_normal file=assets/characters/ilya/ilya_bg93_library_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg97_office_normal file=assets/characters/ilya/ilya_bg97_office_normal.png name="Илья" color=#B7CCDC
 ilya emotion=ilya_bg97_office_sad file=assets/characters/ilya/ilya_bg97_office_sad.png name="Илья" color=#B7CCDC
-nikita emotion=nikita_bg13_night_walk_normal file=assets/characters/nikita/nikita_bg13_night_walk_normal.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg13_nikita_walk_normal file=assets/characters/nikita/nikita_bg13_nikita_walk_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg13_night_walk_beat_i01r_n01l_normal file=assets/characters/nikita/nikita_bg13_night_walk_beat_i01r_n01l_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg13_night_walk_beat_i01r_normal file=assets/characters/nikita/nikita_bg13_night_walk_beat_i01r_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg13_nikita_walk_beat_i01r_n01l_normal file=assets/characters/nikita/nikita_bg13_nikita_walk_beat_i01r_n01l_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg13_nikita_walk_beat_i01r_normal file=assets/characters/nikita/nikita_bg13_nikita_walk_beat_i01r_normal.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg13_pair_nikita_i01_angry file=assets/characters/nikita/nikita_bg13_pair_nikita_i01_angry.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg13_pair_nikita_i01_beat_n01l_normal file=assets/characters/nikita/nikita_bg13_pair_nikita_i01_beat_n01l_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg13_pair_nikita_i01_beat_n01l_sad file=assets/characters/nikita/nikita_bg13_pair_nikita_i01_beat_n01l_sad.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg13_pair_nikita_i01_normal file=assets/characters/nikita/nikita_bg13_pair_nikita_i01_normal.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg13_pair_nikita_i01_sad file=assets/characters/nikita/nikita_bg13_pair_nikita_i01_sad.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg13_pair_nikita_i01_surprised file=assets/characters/nikita/nikita_bg13_pair_nikita_i01_surprised.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg18_gallery_evening_happy file=assets/characters/nikita/nikita_bg18_gallery_evening_happy.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg18_gallery_evening_normal file=assets/characters/nikita/nikita_bg18_gallery_evening_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg18_gallery_evening_beat_n01r_happy file=assets/characters/nikita/nikita_bg18_gallery_evening_beat_n01r_happy.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg18_gallery_evening_beat_n01r_normal file=assets/characters/nikita/nikita_bg18_gallery_evening_beat_n01r_normal.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg18_pair_nikita_i01_angry file=assets/characters/nikita/nikita_bg18_pair_nikita_i01_angry.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg18_pair_nikita_i01_happy file=assets/characters/nikita/nikita_bg18_pair_nikita_i01_happy.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg18_pair_nikita_i01_beat_n01l_happy file=assets/characters/nikita/nikita_bg18_pair_nikita_i01_beat_n01l_happy.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg18_pair_nikita_i01_beat_n01l_normal file=assets/characters/nikita/nikita_bg18_pair_nikita_i01_beat_n01l_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg18_pair_nikita_i01_beat_n01l_sad file=assets/characters/nikita/nikita_bg18_pair_nikita_i01_beat_n01l_sad.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg18_pair_nikita_i01_normal file=assets/characters/nikita/nikita_bg18_pair_nikita_i01_normal.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg18_pair_nikita_i01_sad file=assets/characters/nikita/nikita_bg18_pair_nikita_i01_sad.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg18_pair_nikita_i01_surprised file=assets/characters/nikita/nikita_bg18_pair_nikita_i01_surprised.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg220_gallery_morning_normal file=assets/characters/nikita/nikita_bg220_gallery_morning_normal.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg220_gallery_morning_normal_table_moved file=assets/characters/nikita/nikita_bg220_gallery_morning_normal_table_moved.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg220_gallery_morning_sad file=assets/characters/nikita/nikita_bg220_gallery_morning_sad.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg220_gallery_morning_sad_table_moved file=assets/characters/nikita/nikita_bg220_gallery_morning_sad_table_moved.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg220_gallery_morning_beat_n01r_normal file=assets/characters/nikita/nikita_bg220_gallery_morning_beat_n01r_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg220_gallery_morning_beat_n01r_normal_table_moved file=assets/characters/nikita/nikita_bg220_gallery_morning_beat_n01r_normal_table_moved.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg220_gallery_morning_beat_n01r_sad file=assets/characters/nikita/nikita_bg220_gallery_morning_beat_n01r_sad.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg220_gallery_morning_beat_n01r_sad_table_moved file=assets/characters/nikita/nikita_bg220_gallery_morning_beat_n01r_sad_table_moved.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg228_single_reverse_bg14_n03_normal file=assets/characters/nikita/nikita_bg228_single_reverse_bg14_n03_normal.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg228_single_reverse_bg14_n03_sad file=assets/characters/nikita/nikita_bg228_single_reverse_bg14_n03_sad.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg35_pair_nikita_i01_normal file=assets/characters/nikita/nikita_bg35_pair_nikita_i01_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg228_single_reverse_bg14_n05_sad file=assets/characters/nikita/nikita_bg228_single_reverse_bg14_n05_sad.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg35_pair_nikita_i01_beat_n01l_normal file=assets/characters/nikita/nikita_bg35_pair_nikita_i01_beat_n01l_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg43_replay_door_beat_n01r_normal file=assets/characters/nikita/nikita_bg43_replay_door_beat_n01r_normal.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg43_replay_door_normal file=assets/characters/nikita/nikita_bg43_replay_door_normal.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg68_guest_nikita_normal file=assets/characters/nikita/nikita_bg68_guest_nikita_normal.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg87_pair_nikita_i01_normal file=assets/characters/nikita/nikita_bg87_pair_nikita_i01_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg87_pair_nikita_i01_beat_n01l_normal file=assets/characters/nikita/nikita_bg87_pair_nikita_i01_beat_n01l_normal.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg87_pair_nikita_i01_sad file=assets/characters/nikita/nikita_bg87_pair_nikita_i01_sad.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg89_breakfast_normal file=assets/characters/nikita/nikita_bg89_breakfast_normal.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg89_breakfast_sad file=assets/characters/nikita/nikita_bg89_breakfast_sad.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg89_breakfast_surprised file=assets/characters/nikita/nikita_bg89_breakfast_surprised.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg89_public_angry file=assets/characters/nikita/nikita_bg89_public_angry.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg89_public_normal file=assets/characters/nikita/nikita_bg89_public_normal.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg89_public_sad file=assets/characters/nikita/nikita_bg89_public_sad.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg89_public_surprised file=assets/characters/nikita/nikita_bg89_public_surprised.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg89_breakfast_beat_t04_normal file=assets/characters/nikita/nikita_bg89_breakfast_beat_t04_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg89_breakfast_beat_t04_s04l_normal file=assets/characters/nikita/nikita_bg89_breakfast_beat_t04_s04l_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg89_breakfast_beat_t04_s04l_surprised file=assets/characters/nikita/nikita_bg89_breakfast_beat_t04_s04l_surprised.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg89_breakfast_beat_t04_sad file=assets/characters/nikita/nikita_bg89_breakfast_beat_t04_sad.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg89_public_beat_t04_angry file=assets/characters/nikita/nikita_bg89_public_beat_t04_angry.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg89_public_beat_t04_normal file=assets/characters/nikita/nikita_bg89_public_beat_t04_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg89_public_beat_t04_s04l_normal file=assets/characters/nikita/nikita_bg89_public_beat_t04_s04l_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg89_public_beat_t04_sad file=assets/characters/nikita/nikita_bg89_public_beat_t04_sad.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg89_public_beat_t04_surprised file=assets/characters/nikita/nikita_bg89_public_beat_t04_surprised.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg89_solo_angry file=assets/characters/nikita/nikita_bg89_solo_angry.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg89_solo_normal file=assets/characters/nikita/nikita_bg89_solo_normal.png name="Никита" color=#CEC9BD
 nikita emotion=nikita_bg89_solo_sad file=assets/characters/nikita/nikita_bg89_solo_sad.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg90_dinner_happy file=assets/characters/nikita/nikita_bg90_dinner_happy.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg90_dinner_normal file=assets/characters/nikita/nikita_bg90_dinner_normal.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg90_dinner_surprised file=assets/characters/nikita/nikita_bg90_dinner_surprised.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg96_landing_happy file=assets/characters/nikita/nikita_bg96_landing_happy.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg96_landing_normal file=assets/characters/nikita/nikita_bg96_landing_normal.png name="Никита" color=#CEC9BD
-nikita emotion=nikita_bg96_landing_surprised file=assets/characters/nikita/nikita_bg96_landing_surprised.png name="Никита" color=#CEC9BD
-sofya emotion=sofya_bg18_gallery_evening_happy file=assets/characters/sofia/sofya_bg18_gallery_evening_happy.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg18_gallery_evening_normal file=assets/characters/sofia/sofya_bg18_gallery_evening_normal.png name="Софья" color=#BDD1D4
+nikita emotion=nikita_bg90_dinner_beat_t04_happy file=assets/characters/nikita/nikita_bg90_dinner_beat_t04_happy.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg90_dinner_beat_t04_normal file=assets/characters/nikita/nikita_bg90_dinner_beat_t04_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg90_dinner_beat_t04_surprised file=assets/characters/nikita/nikita_bg90_dinner_beat_t04_surprised.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg96_landing_beat_n01r_normal file=assets/characters/nikita/nikita_bg96_landing_beat_n01r_normal.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg96_landing_beat_n02l_happy file=assets/characters/nikita/nikita_bg96_landing_beat_n02l_happy.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg96_landing_beat_n02r_happy file=assets/characters/nikita/nikita_bg96_landing_beat_n02r_happy.png name="Никита" color=#CEC9BD
+nikita emotion=nikita_bg96_landing_beat_n02r_surprised file=assets/characters/nikita/nikita_bg96_landing_beat_n02r_surprised.png name="Никита" color=#CEC9BD
+sofya emotion=sofya_bg18_gallery_evening_beat_n01r_happy file=assets/characters/sofia/sofya_bg18_gallery_evening_beat_n01r_happy.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg18_gallery_evening_beat_n01r_normal file=assets/characters/sofia/sofya_bg18_gallery_evening_beat_n01r_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg18_gallery_evening_beat_n01r_s05l_normal file=assets/characters/sofia/sofya_bg18_gallery_evening_beat_n01r_s05l_normal.png name="Софья" color=#BDD1D4
 sofya emotion=sofya_bg203_single_reverse_bg14_s01_normal file=assets/characters/sofia/sofya_bg203_single_reverse_bg14_s01_normal.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg220_gallery_morning_angry file=assets/characters/sofia/sofya_bg220_gallery_morning_angry.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg220_gallery_morning_angry_table_moved file=assets/characters/sofia/sofya_bg220_gallery_morning_angry_table_moved.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg220_gallery_morning_normal file=assets/characters/sofia/sofya_bg220_gallery_morning_normal.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg220_gallery_morning_normal_table_moved file=assets/characters/sofia/sofya_bg220_gallery_morning_normal_table_moved.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg220_gallery_solo_normal file=assets/characters/sofia/sofya_bg220_gallery_solo_normal.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg220_gallery_solo_normal_table_moved file=assets/characters/sofia/sofya_bg220_gallery_solo_normal_table_moved.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg30_pair_sofya_i01_angry file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_angry.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg30_pair_sofya_i01_happy file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_happy.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg30_pair_sofya_i01_normal file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_normal.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg30_pair_sofya_i01_sad file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_sad.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg30_pair_sofya_i01_surprised file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_surprised.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg35_pair_sofya_i01_normal file=assets/characters/sofia/sofya_bg35_pair_sofya_i01_normal.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg36_pair_sofya_i01_normal file=assets/characters/sofia/sofya_bg36_pair_sofya_i01_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg220_gallery_morning_beat_n01r_normal file=assets/characters/sofia/sofya_bg220_gallery_morning_beat_n01r_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg220_gallery_morning_beat_n01r_normal_table_moved file=assets/characters/sofia/sofya_bg220_gallery_morning_beat_n01r_normal_table_moved.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg220_gallery_morning_beat_n01r_s05l_angry file=assets/characters/sofia/sofya_bg220_gallery_morning_beat_n01r_s05l_angry.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg220_gallery_morning_beat_n01r_s05l_angry_table_moved file=assets/characters/sofia/sofya_bg220_gallery_morning_beat_n01r_s05l_angry_table_moved.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg220_gallery_solo_beat_s03r_normal file=assets/characters/sofia/sofya_bg220_gallery_solo_beat_s03r_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg220_gallery_solo_beat_s03r_normal_table_moved file=assets/characters/sofia/sofya_bg220_gallery_solo_beat_s03r_normal_table_moved.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg30_pair_sofya_i01_beat_i05rpocket_s05l_normal file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_beat_i05rpocket_s05l_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg30_pair_sofya_i01_beat_s01l_happy file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_beat_s01l_happy.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg30_pair_sofya_i01_beat_s02l_normal file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_beat_s02l_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg30_pair_sofya_i01_beat_s02l_surprised file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_beat_s02l_surprised.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg30_pair_sofya_i01_beat_s03l_normal file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_beat_s03l_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg30_pair_sofya_i01_beat_s05l_angry file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_beat_s05l_angry.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg30_pair_sofya_i01_beat_s05l_normal file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_beat_s05l_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg30_pair_sofya_i01_beat_s05l_sad file=assets/characters/sofia/sofya_bg30_pair_sofya_i01_beat_s05l_sad.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg35_pair_sofya_i01_beat_s02l_normal file=assets/characters/sofia/sofya_bg35_pair_sofya_i01_beat_s02l_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg35_pair_sofya_i01_beat_s03l_normal file=assets/characters/sofia/sofya_bg35_pair_sofya_i01_beat_s03l_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg36_pair_sofya_i01_beat_s02l_normal file=assets/characters/sofia/sofya_bg36_pair_sofya_i01_beat_s02l_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg36_pair_sofya_i01_beat_s03l_normal file=assets/characters/sofia/sofya_bg36_pair_sofya_i01_beat_s03l_normal.png name="Софья" color=#BDD1D4
 sofya emotion=sofya_bg68_guest_sofya_normal file=assets/characters/sofia/sofya_bg68_guest_sofya_normal.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg89_breakfast_normal file=assets/characters/sofia/sofya_bg89_breakfast_normal.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg89_public_angry file=assets/characters/sofia/sofya_bg89_public_angry.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg89_public_normal file=assets/characters/sofia/sofya_bg89_public_normal.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg89_public_sad file=assets/characters/sofia/sofya_bg89_public_sad.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg89_public_surprised file=assets/characters/sofia/sofya_bg89_public_surprised.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg89_breakfast_beat_t04_s04l_normal file=assets/characters/sofia/sofya_bg89_breakfast_beat_t04_s04l_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg89_public_beat_t04_angry file=assets/characters/sofia/sofya_bg89_public_beat_t04_angry.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg89_public_beat_t04_normal file=assets/characters/sofia/sofya_bg89_public_beat_t04_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg89_public_beat_t04_s04l_normal file=assets/characters/sofia/sofya_bg89_public_beat_t04_s04l_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg89_public_beat_t04_sad file=assets/characters/sofia/sofya_bg89_public_beat_t04_sad.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg89_public_beat_t04_surprised file=assets/characters/sofia/sofya_bg89_public_beat_t04_surprised.png name="Софья" color=#BDD1D4
 sofya emotion=sofya_bg89_solo_normal file=assets/characters/sofia/sofya_bg89_solo_normal.png name="Софья" color=#BDD1D4
 sofya emotion=sofya_bg89_table_return_normal file=assets/characters/sofia/sofya_bg89_table_return_normal.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg90_dinner_normal file=assets/characters/sofia/sofya_bg90_dinner_normal.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg96_landing_happy file=assets/characters/sofia/sofya_bg96_landing_happy.png name="Софья" color=#BDD1D4
-sofya emotion=sofya_bg96_landing_normal file=assets/characters/sofia/sofya_bg96_landing_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg90_dinner_beat_t04_normal file=assets/characters/sofia/sofya_bg90_dinner_beat_t04_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg96_landing_beat_n01r_normal file=assets/characters/sofia/sofya_bg96_landing_beat_n01r_normal.png name="Софья" color=#BDD1D4
+sofya emotion=sofya_bg96_landing_beat_n01r_s01l_happy file=assets/characters/sofia/sofya_bg96_landing_beat_n01r_s01l_happy.png name="Софья" color=#BDD1D4
 tamara emotion=tamara_bg13_pair_tamara_i01_angry file=assets/characters/tamara/tamara_bg13_pair_tamara_i01_angry.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg13_pair_tamara_i01_beat_t05l_normal file=assets/characters/tamara/tamara_bg13_pair_tamara_i01_beat_t05l_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg13_pair_tamara_i01_normal file=assets/characters/tamara/tamara_bg13_pair_tamara_i01_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg13_pair_tamara_i01_sad file=assets/characters/tamara/tamara_bg13_pair_tamara_i01_sad.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg13_tamara_walk_normal file=assets/characters/tamara/tamara_bg13_tamara_walk_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg213_hall_reverse_bg01_t04_happy file=assets/characters/tamara/tamara_bg213_hall_reverse_bg01_t04_happy.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg13_tamara_walk_beat_i01r_normal file=assets/characters/tamara/tamara_bg13_tamara_walk_beat_i01r_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg13_tamara_walk_beat_i01r_t05l_normal file=assets/characters/tamara/tamara_bg13_tamara_walk_beat_i01r_t05l_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg213_hall_reverse_bg01_t02_happy file=assets/characters/tamara/tamara_bg213_hall_reverse_bg01_t02_happy.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg213_hall_reverse_bg01_t02_normal file=assets/characters/tamara/tamara_bg213_hall_reverse_bg01_t02_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg213_hall_reverse_bg01_t04_normal file=assets/characters/tamara/tamara_bg213_hall_reverse_bg01_t04_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg21_gallery_morning_normal file=assets/characters/tamara/tamara_bg21_gallery_morning_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg21_gallery_morning_surprised file=assets/characters/tamara/tamara_bg21_gallery_morning_surprised.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg21_gallery_solo_normal file=assets/characters/tamara/tamara_bg21_gallery_solo_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg21_gallery_solo_beat_t04r_normal file=assets/characters/tamara/tamara_bg21_gallery_solo_beat_t04r_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg220_pair_tamara_i01_beat_t05l_normal file=assets/characters/tamara/tamara_bg220_pair_tamara_i01_beat_t05l_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg220_pair_tamara_i01_beat_t05l_normal_table_moved file=assets/characters/tamara/tamara_bg220_pair_tamara_i01_beat_t05l_normal_table_moved.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg220_pair_tamara_i01_normal file=assets/characters/tamara/tamara_bg220_pair_tamara_i01_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg220_pair_tamara_i01_normal_table_moved file=assets/characters/tamara/tamara_bg220_pair_tamara_i01_normal_table_moved.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg220_threshold_t01_normal file=assets/characters/tamara/tamara_bg220_threshold_t01_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg220_threshold_t01_normal_table_moved file=assets/characters/tamara/tamara_bg220_threshold_t01_normal_table_moved.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg220_threshold_t01_beat_t04r_normal file=assets/characters/tamara/tamara_bg220_threshold_t01_beat_t04r_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg220_threshold_t01_beat_t04r_normal_table_moved file=assets/characters/tamara/tamara_bg220_threshold_t01_beat_t04r_normal_table_moved.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg220_threshold_t04_normal file=assets/characters/tamara/tamara_bg220_threshold_t04_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg220_threshold_t04_normal_table_moved file=assets/characters/tamara/tamara_bg220_threshold_t04_normal_table_moved.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg225_single_reverse_bg13_t01_normal file=assets/characters/tamara/tamara_bg225_single_reverse_bg13_t01_normal.png name="Тамара" color=#C4C3DD
@@ -621,54 +728,72 @@ tamara emotion=tamara_bg225_single_reverse_bg13_t04_normal file=assets/character
 tamara emotion=tamara_bg225_single_reverse_bg13_t04_sad file=assets/characters/tamara/tamara_bg225_single_reverse_bg13_t04_sad.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg225_single_reverse_bg14_t01_normal file=assets/characters/tamara/tamara_bg225_single_reverse_bg14_t01_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg35_library_solo_t04_normal file=assets/characters/tamara/tamara_bg35_library_solo_t04_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg35_pair_tamara_clear_normal file=assets/characters/tamara/tamara_bg35_pair_tamara_clear_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg35_pair_tamara_clear_beat_i01r_t04l_normal file=assets/characters/tamara/tamara_bg35_pair_tamara_clear_beat_i01r_t04l_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg35_pair_tamara_i01_normal file=assets/characters/tamara/tamara_bg35_pair_tamara_i01_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg36_pair_tamara_i01_normal file=assets/characters/tamara/tamara_bg36_pair_tamara_i01_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg43_library_solo_t04_normal file=assets/characters/tamara/tamara_bg43_library_solo_t04_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg47_pair_tamara_i01_normal file=assets/characters/tamara/tamara_bg47_pair_tamara_i01_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg58_study_conversation_normal file=assets/characters/tamara/tamara_bg58_study_conversation_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg58_study_conversation_sad file=assets/characters/tamara/tamara_bg58_study_conversation_sad.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg47_pair_tamara_i01_beat_i05rpocket_normal file=assets/characters/tamara/tamara_bg47_pair_tamara_i01_beat_i05rpocket_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg58_study_conversation_beat_t02_normal file=assets/characters/tamara/tamara_bg58_study_conversation_beat_t02_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg58_study_conversation_beat_t04_normal file=assets/characters/tamara/tamara_bg58_study_conversation_beat_t04_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg58_study_conversation_beat_t05_normal file=assets/characters/tamara/tamara_bg58_study_conversation_beat_t05_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg58_study_conversation_beat_t05_sad file=assets/characters/tamara/tamara_bg58_study_conversation_beat_t05_sad.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg58_study_solo_normal file=assets/characters/tamara/tamara_bg58_study_solo_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg60_study_conversation_normal file=assets/characters/tamara/tamara_bg60_study_conversation_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg66_study_conversation_normal file=assets/characters/tamara/tamara_bg66_study_conversation_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg60_study_conversation_beat_t04_normal file=assets/characters/tamara/tamara_bg60_study_conversation_beat_t04_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg66_study_conversation_beat_t04_normal file=assets/characters/tamara/tamara_bg66_study_conversation_beat_t04_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg66_study_conversation_beat_t05_normal file=assets/characters/tamara/tamara_bg66_study_conversation_beat_t05_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg66_study_solo_normal file=assets/characters/tamara/tamara_bg66_study_solo_normal.png name="Тамара" color=#C4C3DD
 tamara emotion=tamara_bg68_guest_tamara_normal file=assets/characters/tamara/tamara_bg68_guest_tamara_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg89_breakfast_normal file=assets/characters/tamara/tamara_bg89_breakfast_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg89_public_angry file=assets/characters/tamara/tamara_bg89_public_angry.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg89_public_normal file=assets/characters/tamara/tamara_bg89_public_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg89_public_sad file=assets/characters/tamara/tamara_bg89_public_sad.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg89_public_surprised file=assets/characters/tamara/tamara_bg89_public_surprised.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg89_solo_normal file=assets/characters/tamara/tamara_bg89_solo_normal.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg90_dinner_happy file=assets/characters/tamara/tamara_bg90_dinner_happy.png name="Тамара" color=#C4C3DD
-tamara emotion=tamara_bg90_dinner_normal file=assets/characters/tamara/tamara_bg90_dinner_normal.png name="Тамара" color=#C4C3DD
-vera emotion=vera_bg04_night_vera_normal file=assets/characters/vera/vera_bg04_night_vera_normal.png name="Вера" color=#E1B9BF
+tamara emotion=tamara_bg89_breakfast_beat_t04_normal file=assets/characters/tamara/tamara_bg89_breakfast_beat_t04_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg89_public_beat_t01_sad file=assets/characters/tamara/tamara_bg89_public_beat_t01_sad.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg89_public_beat_t04_angry file=assets/characters/tamara/tamara_bg89_public_beat_t04_angry.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg89_public_beat_t04_normal file=assets/characters/tamara/tamara_bg89_public_beat_t04_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg89_public_beat_t04_sad file=assets/characters/tamara/tamara_bg89_public_beat_t04_sad.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg89_public_beat_t04_surprised file=assets/characters/tamara/tamara_bg89_public_beat_t04_surprised.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg89_public_beat_t05_normal file=assets/characters/tamara/tamara_bg89_public_beat_t05_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg89_solo_beat_t04_normal file=assets/characters/tamara/tamara_bg89_solo_beat_t04_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg89_solo_beat_t05_normal file=assets/characters/tamara/tamara_bg89_solo_beat_t05_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg90_dinner_beat_t01_happy file=assets/characters/tamara/tamara_bg90_dinner_beat_t01_happy.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg90_dinner_beat_t02_normal file=assets/characters/tamara/tamara_bg90_dinner_beat_t02_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg90_dinner_beat_t04_normal file=assets/characters/tamara/tamara_bg90_dinner_beat_t04_normal.png name="Тамара" color=#C4C3DD
+tamara emotion=tamara_bg90_dinner_beat_t05_normal file=assets/characters/tamara/tamara_bg90_dinner_beat_t05_normal.png name="Тамара" color=#C4C3DD
+vera emotion=vera_bg04_night_vera_beat_v01l_normal file=assets/characters/vera/vera_bg04_night_vera_beat_v01l_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg04_night_vera_surprised file=assets/characters/vera/vera_bg04_night_vera_surprised.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg13_pair_vera_i01_normal file=assets/characters/vera/vera_bg13_pair_vera_i01_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg13_pair_vera_i01_beat_v01l_normal file=assets/characters/vera/vera_bg13_pair_vera_i01_beat_v01l_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg13_pair_vera_i01_beat_v02l_normal file=assets/characters/vera/vera_bg13_pair_vera_i01_beat_v02l_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg13_pair_vera_i01_sad file=assets/characters/vera/vera_bg13_pair_vera_i01_sad.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg13_pair_vera_i01_surprised file=assets/characters/vera/vera_bg13_pair_vera_i01_surprised.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg219_gallery_final_angry file=assets/characters/vera/vera_bg219_gallery_final_angry.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg219_gallery_final_happy file=assets/characters/vera/vera_bg219_gallery_final_happy.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg219_gallery_final_normal file=assets/characters/vera/vera_bg219_gallery_final_normal.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg219_gallery_final_sad file=assets/characters/vera/vera_bg219_gallery_final_sad.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg219_gallery_morning_angry file=assets/characters/vera/vera_bg219_gallery_morning_angry.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg219_gallery_morning_normal file=assets/characters/vera/vera_bg219_gallery_morning_normal.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg219_gallery_morning_sad file=assets/characters/vera/vera_bg219_gallery_morning_sad.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg220_pair_vera_i01_normal file=assets/characters/vera/vera_bg220_pair_vera_i01_normal.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg220_pair_vera_i01_normal_table_moved file=assets/characters/vera/vera_bg220_pair_vera_i01_normal_table_moved.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg220_pair_vera_i01_sad file=assets/characters/vera/vera_bg220_pair_vera_i01_sad.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg220_pair_vera_i01_sad_table_moved file=assets/characters/vera/vera_bg220_pair_vera_i01_sad_table_moved.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg223_gallery_evening_normal file=assets/characters/vera/vera_bg223_gallery_evening_normal.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg223_gallery_evening_sad file=assets/characters/vera/vera_bg223_gallery_evening_sad.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg35_pair_vera_i01_normal file=assets/characters/vera/vera_bg35_pair_vera_i01_normal.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg35_pair_vera_i01_sad file=assets/characters/vera/vera_bg35_pair_vera_i01_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg219_gallery_final_beat_v01l_happy file=assets/characters/vera/vera_bg219_gallery_final_beat_v01l_happy.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg219_gallery_final_beat_v01l_normal file=assets/characters/vera/vera_bg219_gallery_final_beat_v01l_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg219_gallery_final_beat_v02l_angry file=assets/characters/vera/vera_bg219_gallery_final_beat_v02l_angry.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg219_gallery_final_beat_v02l_normal file=assets/characters/vera/vera_bg219_gallery_final_beat_v02l_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg219_gallery_final_beat_v02l_sad file=assets/characters/vera/vera_bg219_gallery_final_beat_v02l_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg219_gallery_morning_beat_v01l_normal file=assets/characters/vera/vera_bg219_gallery_morning_beat_v01l_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg219_gallery_morning_beat_v01l_sad file=assets/characters/vera/vera_bg219_gallery_morning_beat_v01l_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg219_gallery_morning_beat_v01rnormal_sad file=assets/characters/vera/vera_bg219_gallery_morning_beat_v01rnormal_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg219_gallery_morning_beat_v02l_angry file=assets/characters/vera/vera_bg219_gallery_morning_beat_v02l_angry.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg219_gallery_morning_beat_v02l_normal file=assets/characters/vera/vera_bg219_gallery_morning_beat_v02l_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg220_pair_vera_i01_beat_v01l_normal file=assets/characters/vera/vera_bg220_pair_vera_i01_beat_v01l_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved file=assets/characters/vera/vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg220_pair_vera_i01_beat_v01l_sad file=assets/characters/vera/vera_bg220_pair_vera_i01_beat_v01l_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg220_pair_vera_i01_beat_v01l_sad_table_moved file=assets/characters/vera/vera_bg220_pair_vera_i01_beat_v01l_sad_table_moved.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg220_pair_vera_i01_beat_v02l_sad file=assets/characters/vera/vera_bg220_pair_vera_i01_beat_v02l_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg220_pair_vera_i01_beat_v02l_sad_table_moved file=assets/characters/vera/vera_bg220_pair_vera_i01_beat_v02l_sad_table_moved.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg223_gallery_evening_beat_v01l_normal file=assets/characters/vera/vera_bg223_gallery_evening_beat_v01l_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg223_gallery_evening_beat_v02l_normal file=assets/characters/vera/vera_bg223_gallery_evening_beat_v02l_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg223_gallery_evening_beat_v02l_sad file=assets/characters/vera/vera_bg223_gallery_evening_beat_v02l_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg35_pair_vera_i01_beat_i05rpocket_v01lnormal_sad file=assets/characters/vera/vera_bg35_pair_vera_i01_beat_i05rpocket_v01lnormal_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg35_pair_vera_i01_beat_v01l_normal file=assets/characters/vera/vera_bg35_pair_vera_i01_beat_v01l_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg35_pair_vera_i01_beat_v02l_normal file=assets/characters/vera/vera_bg35_pair_vera_i01_beat_v02l_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg36_pair_vera_i01_beat_v01l_normal file=assets/characters/vera/vera_bg36_pair_vera_i01_beat_v01l_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg36_pair_vera_i01_normal file=assets/characters/vera/vera_bg36_pair_vera_i01_normal.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg36_return_with_host_normal file=assets/characters/vera/vera_bg36_return_with_host_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg36_return_with_host_beat_v02l_normal file=assets/characters/vera/vera_bg36_return_with_host_beat_v02l_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg68_guest_vera_normal file=assets/characters/vera/vera_bg68_guest_vera_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg81_approach_normal file=assets/characters/vera/vera_bg81_approach_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg81_breakfast_normal file=assets/characters/vera/vera_bg81_breakfast_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg81_breakfast_sad file=assets/characters/vera/vera_bg81_breakfast_sad.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg81_private_normal file=assets/characters/vera/vera_bg81_private_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg81_public_angry file=assets/characters/vera/vera_bg81_public_angry.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg81_public_beat_i04pocket_normal file=assets/characters/vera/vera_bg81_public_beat_i04pocket_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg81_public_normal file=assets/characters/vera/vera_bg81_public_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg81_public_sad file=assets/characters/vera/vera_bg81_public_sad.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg81_public_surprised file=assets/characters/vera/vera_bg81_public_surprised.png name="Вера" color=#E1B9BF
@@ -676,13 +801,16 @@ vera emotion=vera_bg82_dinner_angry file=assets/characters/vera/vera_bg82_dinner
 vera emotion=vera_bg82_dinner_happy file=assets/characters/vera/vera_bg82_dinner_happy.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg82_dinner_normal file=assets/characters/vera/vera_bg82_dinner_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg82_dinner_sad file=assets/characters/vera/vera_bg82_dinner_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg86_private_beat_i04pocket_normal file=assets/characters/vera/vera_bg86_private_beat_i04pocket_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg86_private_normal file=assets/characters/vera/vera_bg86_private_normal.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg86_private_sad file=assets/characters/vera/vera_bg86_private_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg93_library_beat_v04l_sad file=assets/characters/vera/vera_bg93_library_beat_v04l_sad.png name="Вера" color=#E1B9BF
 vera emotion=vera_bg93_library_normal file=assets/characters/vera/vera_bg93_library_normal.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg93_library_sad file=assets/characters/vera/vera_bg93_library_sad.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg95_hall_angry file=assets/characters/vera/vera_bg95_hall_angry.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg95_hall_normal file=assets/characters/vera/vera_bg95_hall_normal.png name="Вера" color=#E1B9BF
-vera emotion=vera_bg95_hall_sad file=assets/characters/vera/vera_bg95_hall_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg95_hall_beat_a01l_normal file=assets/characters/vera/vera_bg95_hall_beat_a01l_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg95_hall_beat_a01l_sad file=assets/characters/vera/vera_bg95_hall_beat_a01l_sad.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg95_hall_beat_a01r_normal file=assets/characters/vera/vera_bg95_hall_beat_a01r_normal.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg95_hall_beat_v03r_a01l_angry file=assets/characters/vera/vera_bg95_hall_beat_v03r_a01l_angry.png name="Вера" color=#E1B9BF
+vera emotion=vera_bg95_hall_beat_v03r_a01r_normal file=assets/characters/vera/vera_bg95_hall_beat_v03r_a01r_normal.png name="Вера" color=#E1B9BF
 
 [var]
 album_hearsay = false
@@ -817,22 +945,22 @@ if background_slot != "BG95_shared"
 set background_slot = "BG95_shared"
 bg BG95_shared
 end
-set last_pose = "60ba782e0339d57d"
-show vera vera_bg95_hall_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4b5d227e343e54d9"
+show vera vera_bg95_hall_beat_v03r_a01l_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Я предлагаю переместить одну вещь, Аркадий. Не вычеркнуть целую жизнь."
 if background_slot != "BG95_shared"
 set background_slot = "BG95_shared"
 bg BG95_shared
 end
-set last_pose = "cb561bffd09c6186"
-show arkady arkady_bg95_hall_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "36b5934b4d4c4edf"
+show arkady arkady_bg95_hall_beat_a01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 arkady: "Мы можем поговорить об этом после ужина?"
 if background_slot != "BG95_shared"
 set background_slot = "BG95_shared"
 bg BG95_shared
 end
-set last_pose = "a1ad97a5c89d3ebc"
-show vera vera_bg95_hall_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "5fcd31a029f43245"
+show vera vera_bg95_hall_beat_a01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "После ужина ты скажешь, что мы устали."
 set last_pose = ""
 hide all
@@ -846,8 +974,8 @@ if background_slot != "BG213_tamara_group491"
 set background_slot = "BG213_tamara_group491"
 bg BG213_tamara_group491
 end
-set last_pose = "0ec87436cc4d017d"
-show tamara tamara_bg213_hall_reverse_bg01_t04_normal pos=center focusx=0.4570000 focusy=0.5783529 scale=1.3411765
+set last_pose = "e1b98cec9214949b"
+show tamara tamara_bg213_hall_reverse_bg01_t02_normal pos=center focusx=0.4570000 focusy=0.5783529 scale=1.3411765
 tamara: "Пальто сюда, Илья. На улице уже настоящая осень. Обувь можно не снимать, я постелила дорожку."
 if background_slot != "BG01_shared"
 set background_slot = "BG01_shared"
@@ -860,15 +988,15 @@ if background_slot != "BG213_tamara_group491"
 set background_slot = "BG213_tamara_group491"
 bg BG213_tamara_group491
 end
-set last_pose = "8b8a946f9d8e35ec"
-show tamara tamara_bg213_hall_reverse_bg01_t04_happy pos=center focusx=0.4570000 focusy=0.5783529 scale=1.3411765
+set last_pose = "40ecc23caff7ec5f"
+show tamara tamara_bg213_hall_reverse_bg01_t02_happy pos=center focusx=0.4570000 focusy=0.5783529 scale=1.3411765
 tamara: "Для ужина — вовремя. Для разговора о перестановке здесь любое время неудобное."
 if background_slot != "BG95_shared"
 set background_slot = "BG95_shared"
 bg BG95_shared
 end
-set last_pose = "59a0543b64cded85"
-show arkady arkady_bg95_hall_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b7ba5f68f60e78f4"
+show arkady arkady_bg95_hall_beat_a01r_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 arkady: "Илья Соколов! Входи. Очень надеюсь, что ты приехал отдыхать, а не проверять мои атрибуции."
 if background_slot != "BG01_shared"
 set background_slot = "BG01_shared"
@@ -881,52 +1009,52 @@ if background_slot != "BG95_shared"
 set background_slot = "BG95_shared"
 bg BG95_shared
 end
-set last_pose = "cb561bffd09c6186"
-show arkady arkady_bg95_hall_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "afe7de20b8f79cb1"
+show arkady arkady_bg95_hall_beat_a01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 arkady: "Осторожнее с обещаниями. Софья уже нашла работу даже на праздничный вечер."
 if background_slot != "BG96_shared"
 set background_slot = "BG96_shared"
 bg BG96_shared
 end
-set last_pose = "ba40b83c7ad2482f"
-show sofya sofya_bg96_landing_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f749059b733eeae2"
+show sofya sofya_bg96_landing_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Я нашла старый лак. Это ещё не работа, пока владелец не согласился."
 if background_slot != "BG96_shared"
 set background_slot = "BG96_shared"
 bg BG96_shared
 end
-set last_pose = "fc3092e8da6ae5aa"
-show nikita nikita_bg96_landing_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "80c80f39aa04c368"
+show nikita nikita_bg96_landing_beat_n02r_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "У нас сегодня любой разговор заканчивается согласием владельца."
 if background_slot != "BG95_shared"
 set background_slot = "BG95_shared"
 bg BG95_shared
 end
-set last_pose = "55322cec8a57bda1"
-show vera vera_bg95_hall_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "95613e0a49d66838"
+show vera vera_bg95_hall_beat_a01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Тогда начнём с простого. Илья, вы чай будете?"
 "Вера улыбается только глазами. На мгновение кажется, что дом тоже ждёт ответа на какой-то давно заданный вопрос."
 if background_slot != "BG01_shared"
 set background_slot = "BG01_shared"
 bg BG01_shared
 end
-set last_pose = "b8a2840672342065"
-show ilya ilya_bg01_hall_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "136770975161c477"
+show ilya ilya_bg01_hall_beat_i03r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Буду. Если не помешаю вам закончить разговор."
 if background_slot != "BG95_shared"
 set background_slot = "BG95_shared"
 bg BG95_shared
 end
-set last_pose = "55322cec8a57bda1"
-show vera vera_bg95_hall_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0915f4c6ee14e2b6"
+show vera vera_bg95_hall_beat_v03r_a01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Разговор никуда не денется. А чай может закончиться. Идёмте, я покажу, где оставить вещи."
 "У консоли стоит блюдце для ключей. Тамара кладёт рядом мой мокрый зонт, отодвигает его от деревянной ножки и только потом возвращается к пальто. Она движется без торопливости, но за это время успевает сделать больше, чем остальные, пока обсуждают, кому куда идти."
 if background_slot != "BG01_shared"
 set background_slot = "BG01_shared"
 bg BG01_shared
 end
-set last_pose = "b8a2840672342065"
-show ilya ilya_bg01_hall_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "136770975161c477"
+show ilya ilya_bg01_hall_beat_i03r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Красивый дом. С дороги казалось, что окон гораздо меньше."
 if background_slot != "BG213_tamara_group491"
 set background_slot = "BG213_tamara_group491"
@@ -939,37 +1067,37 @@ if background_slot != "BG96_shared"
 set background_slot = "BG96_shared"
 bg BG96_shared
 end
-set last_pose = "fc3092e8da6ae5aa"
-show nikita nikita_bg96_landing_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b48cfe683ef8c78a"
+show nikita nikita_bg96_landing_beat_n02l_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Зато не придётся придумывать, почему не хочешь гулять после ужина. Я всегда проигрываю этот спор."
 if background_slot != "BG95_shared"
 set background_slot = "BG95_shared"
 bg BG95_shared
 end
-set last_pose = "55322cec8a57bda1"
-show vera vera_bg95_hall_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "7945a71abb4c0326"
+show vera vera_bg95_hall_beat_a01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Потому что называешь прогулкой дорогу до машины."
 if background_slot != "BG96_shared"
 set background_slot = "BG96_shared"
 bg BG96_shared
 end
-set last_pose = "ecc003b1165bd7a5"
-show nikita nikita_bg96_landing_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "bc9442e954af6c93"
+show nikita nikita_bg96_landing_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Дорога тоже считается. Особенно обратно, если забыл телефон."
 "Вера впервые смеётся без усилия. Аркадий ждёт у галерейной двери, поглядывая то на меня, то на часы. Я знаком с ним по выставкам: там он всегда уверен, где стоять и что сказать. Здесь, среди своих вещей, он почему-то выглядит менее уверенным."
 if background_slot != "BG95_shared"
 set background_slot = "BG95_shared"
 bg BG95_shared
 end
-set last_pose = "cb561bffd09c6186"
-show arkady arkady_bg95_hall_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "36b5934b4d4c4edf"
+show arkady arkady_bg95_hall_beat_a01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 arkady: "Мы давно собирались показать Илье коллекцию спокойно. Без толпы, которая закрывает собой половину стены."
 if background_slot != "BG96_shared"
 set background_slot = "BG96_shared"
 bg BG96_shared
 end
-set last_pose = "1177f26e260284cf"
-show sofya sofya_bg96_landing_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "7c1ca53444730918"
+show sofya sofya_bg96_landing_beat_n01r_s01l_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "И без табличек, которые приходится читать через чужое плечо."
 if background_slot != "BG01_shared"
 set background_slot = "BG01_shared"
@@ -982,22 +1110,22 @@ if background_slot != "BG96_shared"
 set background_slot = "BG96_shared"
 bg BG96_shared
 end
-set last_pose = "7575ea07561e123f"
-show nikita nikita_bg96_landing_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f3a6b07d5c206894"
+show nikita nikita_bg96_landing_beat_n02r_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "А если человек хочет показать, что понял?"
 if background_slot != "BG01_shared"
 set background_slot = "BG01_shared"
 bg BG01_shared
 end
-set last_pose = "b8a2840672342065"
-show ilya ilya_bg01_hall_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "136770975161c477"
+show ilya ilya_bg01_hall_beat_i03r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда лучше спросить, что он увидел сам."
 if background_slot != "BG95_shared"
 set background_slot = "BG95_shared"
 bg BG95_shared
 end
-set last_pose = "55322cec8a57bda1"
-show vera vera_bg95_hall_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0915f4c6ee14e2b6"
+show vera vera_bg95_hall_beat_v03r_a01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Вот. Запомните, пожалуйста, этот принцип до ужина."
 "Она говорит легко, но Аркадий понимает, к чему это относится. Он открывает дверь шире и предлагает пройти первым. Из галереи тянет прохладой; в холле пахнет мокрой шерстью и чаем. На нижней ступени лестницы лежит яркая закладка. Тамара поднимает её и кладёт на консоль: потом кто-нибудь обязательно станет искать."
 if background_slot != "BG01_shared"
@@ -1011,36 +1139,36 @@ if background_slot != "BG96_shared"
 set background_slot = "BG96_shared"
 bg BG96_shared
 end
-set last_pose = "ba40b83c7ad2482f"
-show sofya sofya_bg96_landing_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f749059b733eeae2"
+show sofya sofya_bg96_landing_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Осматривала несколько вещей летом. Сейчас приехала обсудить, что действительно требует работы, а что просто пугает владельца возрастом."
 if background_slot != "BG95_shared"
 set background_slot = "BG95_shared"
 bg BG95_shared
 end
-set last_pose = "59a0543b64cded85"
-show arkady arkady_bg95_hall_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "166a31e1e2bfa8bf"
+show arkady arkady_bg95_hall_beat_a01l_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 arkady: "Это она обо мне или о картинах?"
 if background_slot != "BG96_shared"
 set background_slot = "BG96_shared"
 bg BG96_shared
 end
-set last_pose = "1177f26e260284cf"
-show sofya sofya_bg96_landing_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "7c1ca53444730918"
+show sofya sofya_bg96_landing_beat_n01r_s01l_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Пока о картинах. Для вас у меня нет нужной квалификации."
 if background_slot != "BG96_shared"
 set background_slot = "BG96_shared"
 bg BG96_shared
 end
-set last_pose = "fc3092e8da6ae5aa"
-show nikita nikita_bg96_landing_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "80c80f39aa04c368"
+show nikita nikita_bg96_landing_beat_n02r_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Хороший ответ. Надо записать."
 if background_slot != "BG01_shared"
 set background_slot = "BG01_shared"
 bg BG01_shared
 end
-set last_pose = "b8a2840672342065"
-show ilya ilya_bg01_hall_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "5396f65a8f19dab5"
+show ilya ilya_bg01_hall_beat_i05rpocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Блокнот пока останется в кармане. Я сегодня гость."
 "Аркадий кивает так, будто именно этого и ждал. Мы входим в галерею ещё не компанией, а несколькими отдельными людьми, которые постепенно привыкают к присутствию друг друга."
 goto s02
@@ -1060,44 +1188,44 @@ if background_slot != "BG16_arkady_group410"
 set background_slot = "BG16_arkady_group410"
 bg BG16_arkady_group410
 end
-set last_pose = "2e172ffe40073c28"
-show arkady arkady_bg16_gallery_evening_normal pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
+set last_pose = "da8f250e9332ee13"
+show arkady arkady_bg16_gallery_evening_beat_a02r_normal pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
 arkady: "Елена. Моя первая жена. Этот портрет появился в доме раньше почти всей коллекции."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "f764f53d3cc41fa9"
-show sofya sofya_bg18_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f6aef1dfb384ed8b"
+show sofya sofya_bg18_gallery_evening_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Свет хороший, но нижний край лучше осмотреть отдельно. Лак местами изменился."
 if background_slot != "BG16_arkady_group410"
 set background_slot = "BG16_arkady_group410"
 bg BG16_arkady_group410
 end
-set last_pose = "5fac4bad0adb4e68"
-show arkady arkady_bg16_gallery_evening_sad pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
+set last_pose = "7b4f40d3c8403be6"
+show arkady arkady_bg16_gallery_evening_beat_a05r_sad pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
 arkady: "Опять «отдельно». Сейчас все хотят что-нибудь с ним сделать."
 if background_slot != "BG223_shared"
 set background_slot = "BG223_shared"
 bg BG223_shared
 end
-set last_pose = "fdac02e8f739e7ec"
-show ilya ilya_bg223_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "aa99faf30ded2024"
+show ilya ilya_bg223_gallery_evening_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Осмотр и решение о переносе — разные вещи."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "f764f53d3cc41fa9"
-show sofya sofya_bg18_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6caf819d79fcecd6"
+show sofya sofya_bg18_gallery_evening_beat_n01r_s05l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Я не предлагаю сейчас ничего снимать. Посмотрите лучше, как меняется поверхность, если отойти от окна."
 "Я делаю два шага в сторону. Отражение уходит с лица женщины, зато на тёмном участке платья появляется мягкий янтарный отсвет. Старый лак не выглядит грязным. Он словно удерживает на себе вечерний свет, которого в комнате уже нет."
 if background_slot != "BG223_shared"
 set background_slot = "BG223_shared"
 bg BG223_shared
 end
-set last_pose = "fdac02e8f739e7ec"
-show ilya ilya_bg223_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "aa99faf30ded2024"
+show ilya ilya_bg223_gallery_evening_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "На фотографиях он кажется холоднее."
 if background_slot != "BG16_arkady_group410"
 set background_slot = "BG16_arkady_group410"
@@ -1110,8 +1238,8 @@ if background_slot != "BG223_shared"
 set background_slot = "BG223_shared"
 bg BG223_shared
 end
-set last_pose = "2e071299e19d9472"
-show vera vera_bg223_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "21816ca70649e5e2"
+show vera vera_bg223_gallery_evening_beat_v02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Фотографировать против окна и правда трудно. Мы могли бы переставить свет."
 if background_slot != "BG16_arkady_group410"
 set background_slot = "BG16_arkady_group410"
@@ -1124,30 +1252,30 @@ if background_slot != "BG223_shared"
 set background_slot = "BG223_shared"
 bg BG223_shared
 end
-set last_pose = "7bb577d670d40487"
-show vera vera_bg223_gallery_evening_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "d7c91769ec653861"
+show vera vera_bg223_gallery_evening_beat_v02l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Я вижу."
 "Софья опускает руку, которой собиралась указать на край рамы. В комнате становится слышно, как дождь касается высоких стёкол. Я рассматриваю окно, написанное на портрете: у него другая форма, чем у настоящих окон галереи. Значит, картина появилась не ради этого простенка. Она могла бы висеть и в другом месте — но произносить это сейчас было бы слишком просто."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "6a23686ad0651972"
-show nikita nikita_bg18_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebbc5285cf35d60b"
+show nikita nikita_bg18_gallery_evening_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "А почему портрет смотрит мимо? Художник не смог уговорить смотреть на него?"
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "f764f53d3cc41fa9"
-show sofya sofya_bg18_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6caf819d79fcecd6"
+show sofya sofya_bg18_gallery_evening_beat_n01r_s05l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Не обязательно. Так иногда оставляют пространство перед лицом. Кажется, что человек видит что-то за пределами картины."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "6a23686ad0651972"
-show nikita nikita_bg18_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebbc5285cf35d60b"
+show nikita nikita_bg18_gallery_evening_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Меня бы раздражало всю жизнь не знать, что именно."
 if background_slot != "BG16_arkady_group410"
 set background_slot = "BG16_arkady_group410"
@@ -1175,36 +1303,36 @@ if background_slot != "BG223_shared"
 set background_slot = "BG223_shared"
 bg BG223_shared
 end
-set last_pose = "fdac02e8f739e7ec"
-show ilya ilya_bg223_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "aa99faf30ded2024"
+show ilya ilya_bg223_gallery_evening_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Она действительно была такой серьёзной?"
 if background_slot != "BG16_arkady_group410"
 set background_slot = "BG16_arkady_group410"
 bg BG16_arkady_group410
 end
-set last_pose = "d2557e8cbc36965a"
-show arkady arkady_bg16_gallery_evening_happy pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
+set last_pose = "0d358e0dc6557ed6"
+show arkady arkady_bg16_gallery_evening_beat_a05r_happy pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
 arkady: "Совсем нет. Она говорила, что художник поймал единственные десять секунд, когда она молчала."
 if background_slot != "BG223_shared"
 set background_slot = "BG223_shared"
 bg BG223_shared
 end
-set last_pose = "81d2cedadabb24f3"
-show ilya ilya_bg223_gallery_evening_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "54bc5e56c51a3144"
+show ilya ilya_bg223_gallery_evening_beat_v01l_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда это довольно редкий портрет."
 if background_slot != "BG16_arkady_group410"
 set background_slot = "BG16_arkady_group410"
 bg BG16_arkady_group410
 end
-set last_pose = "5fac4bad0adb4e68"
-show arkady arkady_bg16_gallery_evening_sad pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
+set last_pose = "7b4f40d3c8403be6"
+show arkady arkady_bg16_gallery_evening_beat_a05r_sad pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
 arkady: "Иногда я помню именно картину. А её голос приходится вспоминать отдельно. Странная вещь, да?"
 if background_slot != "BG223_shared"
 set background_slot = "BG223_shared"
 bg BG223_shared
 end
-set last_pose = "fdac02e8f739e7ec"
-show ilya ilya_bg223_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "aa99faf30ded2024"
+show ilya ilya_bg223_gallery_evening_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Наверное, у картины нет обязанности хранить всё сразу."
 if background_slot != "BG16_arkady_group410"
 set background_slot = "BG16_arkady_group410"
@@ -1217,22 +1345,22 @@ if background_slot != "BG223_shared"
 set background_slot = "BG223_shared"
 bg BG223_shared
 end
-set last_pose = "fdac02e8f739e7ec"
-show ilya ilya_bg223_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "aa99faf30ded2024"
+show ilya ilya_bg223_gallery_evening_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Вы говорите о ней в прошедшем времени, а на картину смотрите так, будто разговор ещё идёт."
 if background_slot != "BG16_arkady_group410"
 set background_slot = "BG16_arkady_group410"
 bg BG16_arkady_group410
 end
-set last_pose = "5fac4bad0adb4e68"
-show arkady arkady_bg16_gallery_evening_sad pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
+set last_pose = "7b4f40d3c8403be6"
+show arkady arkady_bg16_gallery_evening_beat_a05r_sad pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
 arkady: "Сначала так было легче. Можно войти, постоять минуту и продолжить день. Потом минута стала длиннее, а я всё равно делал вид, что ничего не изменилось."
 if background_slot != "BG223_shared"
 set background_slot = "BG223_shared"
 bg BG223_shared
 end
-set last_pose = "fdac02e8f739e7ec"
-show ilya ilya_bg223_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "aa99faf30ded2024"
+show ilya ilya_bg223_gallery_evening_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Не уверен, что посторонний человек может подсказать правильную меру."
 if background_slot != "BG16_arkady_group410"
 set background_slot = "BG16_arkady_group410"
@@ -1270,8 +1398,8 @@ bg BG223_shared
 end
 end
 if conversation_slot == "BG15" || conversation_slot == "BG16"
-set last_pose = "fdac02e8f739e7ec"
-show ilya ilya_bg223_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "aa99faf30ded2024"
+show ilya ilya_bg223_gallery_evening_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Можно я запишу размер? Так мы завтра не будем обсуждать перенос на глаз."
 set portrait_camera = conversation_slot
@@ -1285,8 +1413,8 @@ bg BG18_shared
 end
 end
 if conversation_slot == "BG15" || conversation_slot == "BG16"
-set last_pose = "e3b696d9ad0cb9c9"
-show sofya sofya_bg18_gallery_evening_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2d01af462d902aa2"
+show sofya sofya_bg18_gallery_evening_beat_n01r_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Восемьдесят два на шестьдесят четыре, вместе с рамой. И вот угловые накладки. Их нельзя прижимать к стене при упаковке."
 set portrait_camera = conversation_slot
@@ -1300,8 +1428,8 @@ bg BG223_shared
 end
 end
 if conversation_slot == "BG15" || conversation_slot == "BG16"
-set last_pose = "fdac02e8f739e7ec"
-show ilya ilya_bg223_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "aa99faf30ded2024"
+show ilya ilya_bg223_gallery_evening_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Крепление снимается вверх, без отвёртки?"
 set portrait_camera = conversation_slot
@@ -1315,8 +1443,8 @@ bg BG18_shared
 end
 end
 if conversation_slot == "BG15" || conversation_slot == "BG16"
-set last_pose = "f764f53d3cc41fa9"
-show sofya sofya_bg18_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6caf819d79fcecd6"
+show sofya sofya_bg18_gallery_evening_beat_n01r_s05l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Да. Если знать, где поддержать. Но об этом знают не только реставраторы."
 set portrait_camera = conversation_slot
@@ -1346,8 +1474,8 @@ bg BG223_shared
 end
 end
 if conversation_slot == "BG15" || conversation_slot == "BG16"
-set last_pose = "fdac02e8f739e7ec"
-show ilya ilya_bg223_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "aa99faf30ded2024"
+show ilya ilya_bg223_gallery_evening_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "У верхнего края трудно понять, где заканчивается старый лак и начинается тень."
 set portrait_camera = conversation_slot
@@ -1361,8 +1489,8 @@ bg BG18_shared
 end
 end
 if conversation_slot == "BG15" || conversation_slot == "BG16"
-set last_pose = "f764f53d3cc41fa9"
-show sofya sofya_bg18_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6caf819d79fcecd6"
+show sofya sofya_bg18_gallery_evening_beat_n01r_s05l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Поэтому при первом осмотре я больше смотрю, чем трогаю. Когда очень хочется немедленно что-то исправить, полезно отойти на шаг."
 set portrait_camera = conversation_slot
@@ -1376,8 +1504,8 @@ bg BG223_shared
 end
 end
 if conversation_slot == "BG15" || conversation_slot == "BG16"
-set last_pose = "81d2cedadabb24f3"
-show ilya ilya_bg223_gallery_evening_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "54bc5e56c51a3144"
+show ilya ilya_bg223_gallery_evening_beat_v01l_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Для разговоров тоже годится."
 set portrait_camera = conversation_slot
@@ -1391,8 +1519,8 @@ bg BG18_shared
 end
 end
 if conversation_slot == "BG15" || conversation_slot == "BG16"
-set last_pose = "e3b696d9ad0cb9c9"
-show sofya sofya_bg18_gallery_evening_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2d01af462d902aa2"
+show sofya sofya_bg18_gallery_evening_beat_n01r_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Для разговоров мне такой инструмент пока не выдали."
 "Она показывает, как держать линейку, не касаясь поверхности, и ждёт, пока я закончу запись. Аркадий поправляет каталог на стойке. Осмотр проходит спокойно: никто не вытаскивает инструменты и не превращает разрешение посмотреть в разрешение начать работу."
@@ -1413,22 +1541,22 @@ if background_slot != "BG223_shared"
 set background_slot = "BG223_shared"
 bg BG223_shared
 end
-set last_pose = "2e071299e19d9472"
-show vera vera_bg223_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "37b347ff457af080"
+show vera vera_bg223_gallery_evening_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Если вы закончили, пойдёмте к столу. Там свет не музейный, зато еда ещё горячая."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "f764f53d3cc41fa9"
-show sofya sofya_bg18_gallery_evening_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f6aef1dfb384ed8b"
+show sofya sofya_bg18_gallery_evening_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Я только уберу листы, чтобы не положить на них чашку."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "1103ae696c18072b"
-show nikita nikita_bg18_gallery_evening_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "62af0606e57741c0"
+show nikita nikita_bg18_gallery_evening_beat_n01r_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "А я уберу себя от окна. От моего отражения на картине явно нет пользы."
 "Мы выходим не сразу. Аркадий задерживается у выключателя и спрашивает Тамару, не слишком ли ярко горит лампа. Она отвечает, что всегда горит так. Он оставляет её включённой. В холле разговор уже меняется: Никита хочет что-то спросить, но ждёт, пока остальные уйдут вперёд."
 goto s03
@@ -1449,15 +1577,15 @@ if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "e6ad217fae9d6105"
-show nikita nikita_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4d3912d2be8a36ca"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Ты ведь знаешь, сколько могут стоить небольшие вещи? Не для страховки. Просто примерно."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Какие именно?"
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
@@ -1471,58 +1599,58 @@ if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "e83436fc271ba2eb"
-show nikita nikita_bg18_pair_nikita_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f8763b610c16ee6d"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "У меня долг. Я хочу попросить дядю помочь, но сначала узнать, о какой сумме вообще можно говорить. Можешь хотя бы не начинать с лекции?"
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Я и не собирался. Ты сам подошёл с вопросом."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "e6ad217fae9d6105"
-show nikita nikita_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4d3912d2be8a36ca"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Обычно этим и заканчивается. Подходишь с вопросом, уходишь с десятью советами о взрослой жизни."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Сумму ты хотя бы понимаешь?"
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "e83436fc271ba2eb"
-show nikita nikita_bg18_pair_nikita_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f8763b610c16ee6d"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Понимаю. И платить собираюсь сам. Просто если сначала попросить денег, а потом объяснять, почему это не повторится, вторую часть уже никто не слушает."
 "Он убирает телефон со светлого пятна на столе. Я замечаю, как тщательно Никита выравнивает его по краю каталога. На выставке он бы сейчас шутил. Здесь ему приходится тратить силы на то, чтобы говорить ровно."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Ты хочешь просить подарок или долг?"
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "e6ad217fae9d6105"
-show nikita nikita_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4d3912d2be8a36ca"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Долг. Сроки, выплаты, всё как положено. Только не знаю, как начать. Дядя сегодня уже несколько раз сказал, что не любит разговоров о стоимости."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Стоимость картины не обязывает её владельца продавать. Даже ради близкого человека."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
@@ -1535,15 +1663,15 @@ if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "55eff98023d17f22"
-show ilya ilya_bg18_pair_nikita_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "199fce0326bcad01"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда не начинай с того, что в нём можно продать."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "e83436fc271ba2eb"
-show nikita nikita_bg18_pair_nikita_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f8763b610c16ee6d"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Поздно придумал. Уже спросил у тебя."
 "Из столовой зовут к ужину. Никита отвечает, что сейчас придёт, но не двигается. На экране снова загорается уведомление, и он переворачивает телефон. Я могу помочь ему сформулировать ограниченный запрос, за который он готов отвечать. А могу сначала остановить то, что уже выглядит как действие от имени владельца без его согласия."
 menu plain
@@ -1564,58 +1692,58 @@ if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Оценка возможна. Продажа без Аркадия — нет. Покажи, что ты хотел оценить, и подпишем снимок правильно."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "e6ad217fae9d6105"
-show nikita nikita_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4d3912d2be8a36ca"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Этот небольшой «Берег». Но цену мне пока не ответили."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда пиши: «Предварительная оценка, собственник решения не принимал». И приложи номер из каталога."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "80c200a3cc8c735f"
-show nikita nikita_bg18_pair_nikita_i01_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "94ccb3bfb332cb04"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Так звучит заметно приличнее, чем мой первый вариант."
 "Никита при мне исправляет запрос. Я видел его намерение сейчас, но не видел всей прежней переписки и не знаю, кому уже отправлены другие фотографии."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "e6ad217fae9d6105"
-show nikita nikita_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4d3912d2be8a36ca"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Я думал, достаточно спросить, сколько дадут. Оказывается, уже в самом вопросе можно наврать."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Можно нечаянно пообещать то, чего не решал. Лучше уточнить сейчас, чем объяснять потом."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "e83436fc271ba2eb"
-show nikita nikita_bg18_pair_nikita_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f8763b610c16ee6d"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "С дядей бы так получилось. Написать коротко, отправить и подождать, пока он прочитает до конца."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Он всё равно захочет поговорить."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
@@ -1629,16 +1757,16 @@ set price_request = true
 goto s03_after
 
 scene s03B
-if last_pose == "e83436fc271ba2eb"
-show nikita nikita_bg18_pair_nikita_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "f8763b610c16ee6d"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 set detail_shot = false
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Пожалуйста, сначала спроси дядю. По этим снимкам посторонний человек может решить, что тебе поручили продажу."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
@@ -1651,8 +1779,8 @@ if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда будет нетрудно приостановить запрос."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
@@ -1666,15 +1794,15 @@ if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "e6ad217fae9d6105"
-show nikita nikita_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4d3912d2be8a36ca"
+show nikita nikita_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Ты ведь не обязан рассказывать дяде каждый мой вопрос?"
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Нет. Но и подтверждать, что тебе поручили продажу, не стану."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
@@ -1708,8 +1836,8 @@ if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
 bg BG18_shared
 end
-set last_pose = "820697ed78be0ff0"
-show ilya ilya_bg18_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0acc2d22aebcdcbd"
+show ilya ilya_bg18_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Она скорее решит, что мы говорим о чём-то важном."
 if background_slot != "BG18_shared"
 set background_slot = "BG18_shared"
@@ -1749,8 +1877,8 @@ if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "259bd942ad5c1614"
-show sofya sofya_bg90_dinner_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "e916fcfafdc577d6"
+show sofya sofya_bg90_dinner_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Для реставрации мне тоже нужен отдельный ответ. Перенос в другую комнату и вывоз в мастерскую — два разных согласования."
 if background_slot != "BG82_shared"
 set background_slot = "BG82_shared"
@@ -1771,30 +1899,30 @@ if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "d6e3cef4c4690836"
-show tamara tamara_bg90_dinner_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "840d6beb5dee3c1b"
+show tamara tamara_bg90_dinner_beat_t02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Горячее остывает. Может, сначала поедим?"
 "Мы всё-таки садимся. Тамара ставит блюдо между Аркадием и Верой; обоим приходится немного отодвинуться, чтобы оставить для него место. Несколько минут разговор держится на дороге, погоде и том, в каком состоянии был поворот у старого моста."
 if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "3c848678047cb79a"
-show nikita nikita_bg90_dinner_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a80784064b703fe1"
+show nikita nikita_bg90_dinner_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Я последний километр ехал так, будто везу суп без крышки."
 if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "d6e3cef4c4690836"
-show tamara tamara_bg90_dinner_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "821a4b9af6eb44b3"
+show tamara tamara_bg90_dinner_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "А приехали так, что у меня посуда в буфете звякнула."
 if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "0f8f800f099af530"
-show nikita nikita_bg90_dinner_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "e02f41701e9033db"
+show nikita nikita_bg90_dinner_beat_t04_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Это было не от меня. Это дорога."
 if background_slot != "BG82_shared"
 set background_slot = "BG82_shared"
@@ -1821,8 +1949,8 @@ if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "259bd942ad5c1614"
-show sofya sofya_bg90_dinner_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "e916fcfafdc577d6"
+show sofya sofya_bg90_dinner_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Иногда старую вещь замечают заново после перестановки. Даже когда её саму не трогают, а просто освобождают соседнюю стену."
 if background_slot != "BG82_shared"
 set background_slot = "BG82_shared"
@@ -1911,8 +2039,8 @@ if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "259bd942ad5c1614"
-show sofya sofya_bg90_dinner_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "e916fcfafdc577d6"
+show sofya sofya_bg90_dinner_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Тогда на плане пишу: «Окончательного решения нет». И никаких переносов сегодня."
 if background_slot != "BG82_shared"
 set background_slot = "BG82_shared"
@@ -1947,8 +2075,8 @@ if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "259bd942ad5c1614"
-show sofya sofya_bg90_dinner_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "e916fcfafdc577d6"
+show sofya sofya_bg90_dinner_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Запишу именно так. Предварительный расчёт мастерской остаётся расчётом, не заказом."
 if background_slot != "BG82_shared"
 set background_slot = "BG82_shared"
@@ -1981,29 +2109,29 @@ if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "259bd942ad5c1614"
-show sofya sofya_bg90_dinner_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "e916fcfafdc577d6"
+show sofya sofya_bg90_dinner_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Здесь хороший суп. Что за приправа?"
 if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "44f79f1b083e3876"
-show tamara tamara_bg90_dinner_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "76051242555fd6fb"
+show tamara tamara_bg90_dinner_beat_t01_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Та, которая нашлась. По бумажке делаю первый раз, потом уже по памяти."
 if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "bb12abeab2198414"
-show nikita nikita_bg90_dinner_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "3128c61a960f2d58"
+show nikita nikita_bg90_dinner_beat_t04_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Значит, записать рецепт невозможно?"
 if background_slot != "BG90_shared"
 set background_slot = "BG90_shared"
 bg BG90_shared
 end
-set last_pose = "d6e3cef4c4690836"
-show tamara tamara_bg90_dinner_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "adb156d98e2b3fc6"
+show tamara tamara_bg90_dinner_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Возможно. Только готовить по нему всё равно будете вы, а не бумага."
 "На этот раз смеются все. Я замечаю, как сильно нуждался в самом обычном разговоре, который не требует выбрать сторону. Ужин заканчивается неторопливо. Вера помогает собрать чашки. Аркадий вспоминает о книге, которую хотел мне показать, и зовёт на минуту в кабинет."
 goto s05
@@ -2022,123 +2150,123 @@ if background_slot != "BG57_arkady_group556_8f0dcf1a"
 set background_slot = "BG57_arkady_group556_8f0dcf1a"
 bg BG57_arkady_group556_8f0dcf1a
 end
-set last_pose = "793a1ee75432af57"
-show arkady arkady_bg57_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "198924581e0b1812"
+show arkady arkady_bg57_study_conversation_beat_a02_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Ты спрашивал про старые усадебные коллекции. Возьми «Сады старой усадьбы». Там есть любопытный раздел о домашних галереях."
 if background_slot != "BG235_ilya_group444"
 set background_slot = "BG235_ilya_group444"
 bg BG235_ilya_group444
 end
-set last_pose = "32af8d1d24ffb98d"
-show ilya ilya_bg235_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "e927b519e5bd552e"
+show ilya ilya_bg235_study_conversation_beat_i05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "До утра?"
 if background_slot != "BG57_arkady_group556_8f0dcf1a"
 set background_slot = "BG57_arkady_group556_8f0dcf1a"
 bg BG57_arkady_group556_8f0dcf1a
 end
-set last_pose = "2089acb247783292"
-show arkady arkady_bg57_study_conversation_happy pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "c45599659d9a37ae"
+show arkady arkady_bg57_study_conversation_beat_a01_happy pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Хотя бы до завтрака. Он у меня в одном экземпляре, поэтому потом опять начну ревновать свои книги к читателям."
 "На диване лежит тёмное покрывало с неровной светлой заплатой. Я замечаю его только потому, что Аркадий освобождает край стола, чтобы положить альбом."
 if background_slot != "BG235_ilya_group444"
 set background_slot = "BG235_ilya_group444"
 bg BG235_ilya_group444
 end
-set last_pose = "32af8d1d24ffb98d"
-show ilya ilya_bg235_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "e927b519e5bd552e"
+show ilya ilya_bg235_study_conversation_beat_i05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Вы давно собираете книги о домах?"
 if background_slot != "BG57_arkady_group556_8f0dcf1a"
 set background_slot = "BG57_arkady_group556_8f0dcf1a"
 bg BG57_arkady_group556_8f0dcf1a
 end
-set last_pose = "793a1ee75432af57"
-show arkady arkady_bg57_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a9fa134015f2de1c"
+show arkady arkady_bg57_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Дольше, чем могу позволить себе их читать. Когда покупаешь, всё кажется просто: вот на выходных открою. Потом наступают выходные, и находится ещё что-нибудь срочное."
 if background_slot != "BG235_ilya_group444"
 set background_slot = "BG235_ilya_group444"
 bg BG235_ilya_group444
 end
-set last_pose = "32af8d1d24ffb98d"
-show ilya ilya_bg235_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "e927b519e5bd552e"
+show ilya ilya_bg235_study_conversation_beat_i05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "У меня так с выставочными каталогами. Они занимают всё больше места, а я продолжаю считать это рабочей необходимостью."
 if background_slot != "BG57_arkady_group556_8f0dcf1a"
 set background_slot = "BG57_arkady_group556_8f0dcf1a"
 bg BG57_arkady_group556_8f0dcf1a
 end
-set last_pose = "2089acb247783292"
-show arkady arkady_bg57_study_conversation_happy pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "c45599659d9a37ae"
+show arkady arkady_bg57_study_conversation_beat_a01_happy pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Хорошее оправдание. Возьму на вооружение."
 "Он вытаскивает из-под альбома два тонких конверта и ставит их между книгами. Это движение не похоже на уборку перед гостем. Скорее на попытку хотя бы на вечер освободить участок стола, который давно перестал быть столом."
 if background_slot != "BG235_ilya_group444"
 set background_slot = "BG235_ilya_group444"
 bg BG235_ilya_group444
 end
-set last_pose = "32af8d1d24ffb98d"
-show ilya ilya_bg235_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "e927b519e5bd552e"
+show ilya ilya_bg235_study_conversation_beat_i05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Мне понравилось, как у вас в библиотеке стоят кресла. Не напротив стены, а друг к другу."
 if background_slot != "BG57_arkady_group556_8f0dcf1a"
 set background_slot = "BG57_arkady_group556_8f0dcf1a"
 bg BG57_arkady_group556_8f0dcf1a
 end
-set last_pose = "793a1ee75432af57"
-show arkady arkady_bg57_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a9fa134015f2de1c"
+show arkady arkady_bg57_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Когда-то там постоянно спорили о прочитанном. Потом каждый стал читать у себя. Кресла остались."
 if background_slot != "BG235_ilya_group444"
 set background_slot = "BG235_ilya_group444"
 bg BG235_ilya_group444
 end
-set last_pose = "32af8d1d24ffb98d"
-show ilya ilya_bg235_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "e927b519e5bd552e"
+show ilya ilya_bg235_study_conversation_beat_i05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Можно вернуть им работу. Без предварительного согласования коллекции."
 if background_slot != "BG57_arkady_group556_8f0dcf1a"
 set background_slot = "BG57_arkady_group556_8f0dcf1a"
 bg BG57_arkady_group556_8f0dcf1a
 end
-set last_pose = "793a1ee75432af57"
-show arkady arkady_bg57_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "198924581e0b1812"
+show arkady arkady_bg57_study_conversation_beat_a02_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Попробуй завтра за завтраком предложить Никите обсудить книгу. Посмотрим на его лицо."
 if background_slot != "BG235_ilya_group444"
 set background_slot = "BG235_ilya_group444"
 bg BG235_ilya_group444
 end
-set last_pose = "7c30b371a7c3e3b7"
-show ilya ilya_bg235_study_conversation_happy pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "3f08ca2dc4e8e205"
+show ilya ilya_bg235_study_conversation_beat_i05_happy pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Только если вы обещаете не спрашивать его на оценку."
 if background_slot != "BG57_arkady_group556_8f0dcf1a"
 set background_slot = "BG57_arkady_group556_8f0dcf1a"
 bg BG57_arkady_group556_8f0dcf1a
 end
-set last_pose = "793a1ee75432af57"
-show arkady arkady_bg57_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a9fa134015f2de1c"
+show arkady arkady_bg57_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Обещаю."
 "За стеклом лампа отражается второй, менее яркой лампой. Несколько секунд я различаю только отражение комнаты и не вижу темноты снаружи. Аркадий проводит пальцем по корешку альбома, проверяет, не загнут ли край суперобложки, и передаёт мне книгу уже без шутки."
 if background_slot != "BG57_arkady_group556_8f0dcf1a"
 set background_slot = "BG57_arkady_group556_8f0dcf1a"
 bg BG57_arkady_group556_8f0dcf1a
 end
-set last_pose = "793a1ee75432af57"
-show arkady arkady_bg57_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a9fa134015f2de1c"
+show arkady arkady_bg57_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Возвращай, когда дочитаешь. До завтрака я, конечно, преувеличил."
 if background_slot != "BG235_ilya_group444"
 set background_slot = "BG235_ilya_group444"
 bg BG235_ilya_group444
 end
-set last_pose = "32af8d1d24ffb98d"
-show ilya ilya_bg235_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "e927b519e5bd552e"
+show ilya ilya_bg235_study_conversation_beat_i05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Тогда возьму закладку и перестану загибать углы."
 if background_slot != "BG57_arkady_group556_8f0dcf1a"
 set background_slot = "BG57_arkady_group556_8f0dcf1a"
 bg BG57_arkady_group556_8f0dcf1a
 end
-set last_pose = "8d4138cb020e5ed7"
-show arkady arkady_bg57_study_conversation_surprised pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "2bfc2f1e4ab0772d"
+show arkady arkady_bg57_study_conversation_beat_a01_surprised pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Надеюсь, это тоже была шутка."
 if background_slot != "BG235_ilya_group444"
 set background_slot = "BG235_ilya_group444"
 bg BG235_ilya_group444
 end
-set last_pose = "7c30b371a7c3e3b7"
-show ilya ilya_bg235_study_conversation_happy pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "3f08ca2dc4e8e205"
+show ilya ilya_bg235_study_conversation_beat_i05_happy pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Посмотрите при возврате."
 set last_pose = ""
 hide all
@@ -2152,15 +2280,15 @@ if background_slot != "BG47_shared"
 set background_slot = "BG47_shared"
 bg BG47_shared
 end
-set last_pose = "793ddda8cc5ecfa9"
-show tamara tamara_bg47_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "d33f32b3db93048e"
+show tamara tamara_bg47_pair_tamara_i01_beat_i05rpocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Полотенце на стуле. Библиотечная дверь иногда щёлкает: дерево разбухло от сырости. Если услышите, это не обязательно кто-то хлопает."
 if background_slot != "BG47_shared"
 set background_slot = "BG47_shared"
 bg BG47_shared
 end
-set last_pose = "0decce4572d5f42d"
-show ilya ilya_bg47_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "53890abcef8828fd"
+show ilya ilya_bg47_pair_tamara_i01_beat_i05rpocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Спасибо. Постараюсь не читать до утра."
 set last_pose = ""
 hide all
@@ -2201,8 +2329,8 @@ if background_slot != "BG49_ilya_group500"
 set background_slot = "BG49_ilya_group500"
 bg BG49_ilya_group500
 end
-set last_pose = "ee1c1e22546974c0"
-show ilya ilya_bg49_night_room_surprised pos=center focusx=0.5000000 focusy=0.5862353 scale=1.3764706
+set last_pose = "e6bf3d44991f31f1"
+show ilya ilya_bg49_night_room_beat_i01r_surprised pos=center focusx=0.5000000 focusy=0.5862353 scale=1.3764706
 ilya: "Кто-то ещё не спит."
 set last_pose = ""
 hide all
@@ -2214,8 +2342,8 @@ if background_slot != "BG49_ilya_group500"
 set background_slot = "BG49_ilya_group500"
 bg BG49_ilya_group500
 end
-set last_pose = "81c0b1e3d6be9c74"
-show ilya ilya_bg49_night_room_normal pos=center focusx=0.5000000 focusy=0.5862353 scale=1.3764706
+set last_pose = "78579cfd6cae2397"
+show ilya ilya_bg49_night_room_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5862353 scale=1.3764706
 ilya: "Тамара предупреждала про дверь. Ещё не повод устраивать ночной обход."
 set last_pose = ""
 hide all
@@ -2227,8 +2355,8 @@ if background_slot != "BG49_ilya_group500"
 set background_slot = "BG49_ilya_group500"
 bg BG49_ilya_group500
 end
-set last_pose = "81c0b1e3d6be9c74"
-show ilya ilya_bg49_night_room_normal pos=center focusx=0.5000000 focusy=0.5862353 scale=1.3764706
+set last_pose = "78579cfd6cae2397"
+show ilya ilya_bg49_night_room_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5862353 scale=1.3764706
 ilya: "Если останусь, надо хотя бы запомнить, что произошло на самом деле. Если пойду — не буду будить всех из-за любопытства."
 menu plain
 choice "Записать время и остаться в комнате" -> s06A
@@ -2253,8 +2381,8 @@ if background_slot != "BG49_ilya_group500"
 set background_slot = "BG49_ilya_group500"
 bg BG49_ilya_group500
 end
-set last_pose = "81c0b1e3d6be9c74"
-show ilya ilya_bg49_night_room_normal pos=center focusx=0.5000000 focusy=0.5862353 scale=1.3764706
+set last_pose = "78579cfd6cae2397"
+show ilya ilya_bg49_night_room_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5862353 scale=1.3764706
 ilya: "Утром спрошу, что скрипит. Сейчас и без меня все слышат дождь."
 "Свет в щели под дверью гаснет. Я остаюсь в комнате."
 set time_anchor = true
@@ -2281,15 +2409,15 @@ if background_slot != "BG04_shared"
 set background_slot = "BG04_shared"
 bg BG04_shared
 end
-set last_pose = "54b6a81cc625c2f7"
-show ilya ilya_bg04_night_vera_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "57da3faeb981d2a4"
+show ilya ilya_bg04_night_vera_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Из-за шагов. Всё в порядке?"
 if background_slot != "BG04_shared"
 set background_slot = "BG04_shared"
 bg BG04_shared
 end
-set last_pose = "6ce9bd2473dacc7b"
-show vera vera_bg04_night_vera_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4626d87dcc56c746"
+show vera vera_bg04_night_vera_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Да. Я взяла воду. Не люблю грозу."
 set last_pose = ""
 hide all
@@ -2349,23 +2477,23 @@ if background_slot != "BG21_shared"
 set background_slot = "BG21_shared"
 bg BG21_shared
 end
-set last_pose = "f5565148b206f59b"
-show arkady arkady_bg21_gallery_morning_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "9b7c55703f48a94d"
+show arkady arkady_bg21_gallery_morning_beat_a03r_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 arkady: "Как — нет?"
 if written
 if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "1b04d2867623b97a"
-show nikita nikita_bg220_gallery_morning_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a1a40195fcf03840"
+show nikita nikita_bg220_gallery_morning_beat_n01r_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "93d51d38e91e02fe"
-show nikita nikita_bg220_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8765c69cee8368a1"
+show nikita nikita_bg220_gallery_morning_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 nikita: "Может, Софья начала раньше?"
 if written
@@ -2373,23 +2501,23 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "89e84c862c51b9ee"
-show sofya sofya_bg220_gallery_morning_angry_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8411c4b87b64e264"
+show sofya sofya_bg220_gallery_morning_beat_n01r_s05l_angry_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "fc4749d03b059254"
-show sofya sofya_bg220_gallery_morning_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b7f911691eda9767"
+show sofya sofya_bg220_gallery_morning_beat_n01r_s05l_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Мне вчера при всех запретили снимать."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "e31a5083c1b29c48"
-show ilya ilya_bg219_gallery_morning_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2f8680d1e2c70edb"
+show ilya ilya_bg219_gallery_morning_beat_v01l_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Давайте не назначать человека по профессии. Сначала выясним, что произошло."
 set last_pose = ""
 hide all
@@ -2406,36 +2534,36 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "cad2769e665a9959"
-show vera vera_bg219_gallery_morning_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "427b74d71ea5298f"
+show vera vera_bg219_gallery_morning_beat_v01rnormal_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Аркадий, ты уверен, что сам никому не сказал перенести?"
 if background_slot != "BG21_shared"
 set background_slot = "BG21_shared"
 bg BG21_shared
 end
-set last_pose = "e4d44e4252583aeb"
-show arkady arkady_bg21_gallery_morning_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "94891079b39ac946"
+show arkady arkady_bg21_gallery_morning_beat_a03r_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 arkady: "Без моего ведома сняли личную вещь. Я уже сообщил о пропаже в полицию."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Что ответили?"
 if background_slot != "BG21_shared"
 set background_slot = "BG21_shared"
 bg BG21_shared
 end
-set last_pose = "826398865f869e74"
-show arkady arkady_bg21_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a3dd958251b110d8"
+show arkady arkady_bg21_gallery_morning_beat_a01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 arkady: "На подъездной дороге упало дерево. Проедут после расчистки. Илья, посмотри пока сам. Ты понимаешь в картинах лучше всех нас."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "В картинах — да. Но я не полицейский. Могу записать, что мы видели, и проверить несколько версий. Не обещаю угадать виновного."
 if background_slot != "BG21_shared"
 set background_slot = "BG21_shared"
@@ -2456,15 +2584,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "c7efa5c59ce57b19"
-show sofya sofya_bg220_gallery_morning_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "07fe0f0b60cf3990"
+show sofya sofya_bg220_gallery_morning_beat_n01r_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "499a5208927a467a"
-show sofya sofya_bg220_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "cf3520f705af4f17"
+show sofya sofya_bg220_gallery_morning_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Нет. Я после ужина к раме не подходила. Рабочие вещи оставила у стойки."
 if written
@@ -2472,15 +2600,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "53a4b7e01761aec8"
-show nikita nikita_bg220_gallery_morning_sad_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "cb7d4f9caaa074c9"
+show nikita nikita_bg220_gallery_morning_beat_n01r_sad_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "9cdefc6dc8fb6019"
-show nikita nikita_bg220_gallery_morning_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "23b16c3d597c064e"
+show nikita nikita_bg220_gallery_morning_beat_n01r_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 nikita: "Я не тебя обвинял. Просто ты единственная, кто вчера говорил о снятии."
 if written
@@ -2488,15 +2616,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "89e84c862c51b9ee"
-show sofya sofya_bg220_gallery_morning_angry_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8411c4b87b64e264"
+show sofya sofya_bg220_gallery_morning_beat_n01r_s05l_angry_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "fc4749d03b059254"
-show sofya sofya_bg220_gallery_morning_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b7f911691eda9767"
+show sofya sofya_bg220_gallery_morning_beat_n01r_s05l_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "А теперь это уже слышат как ответ."
 "Вера стоит чуть дальше остальных, у края дорожки. Аркадий смотрит на крепления, но не приближается. Я ловлю себя на том, что жду от него разрешения сделать обычные два шага. Пустой участок стены неожиданно управляет всей комнатой."
@@ -2504,8 +2632,8 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тамара, когда заметили?"
 if background_slot != "BG21_shared"
 set background_slot = "BG21_shared"
@@ -2518,22 +2646,22 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда пока ничего здесь не поправляйте. Даже если кажется, что стул стоит неудобно."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "862bdbea2f224505"
-show vera vera_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "692277433aafa989"
+show vera vera_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Нам всем оставаться?"
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Минуту. Сначала посмотрю, нет ли очевидного повреждения."
 "Я прохожу вдоль стены, стараясь не задевать столик. На паркете нет стекла. Крючки не перекошены. Рядом висит тяжёлая работа в широкой раме; чуть дальше — маленький «Берег», который Никита вчера показывал в каталоге. Пусто только одно место."
 if background_slot != "BG21_shared"
@@ -2547,8 +2675,8 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Понимаю. Но мне придётся посмотреть и на то, что осталось."
 if background_slot != "BG21_shared"
 set background_slot = "BG21_shared"
@@ -2561,22 +2689,22 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "cad2769e665a9959"
-show vera vera_bg219_gallery_morning_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "7683c367482e884e"
+show vera vera_bg219_gallery_morning_beat_v01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Можно хотя бы открыть дверь? Здесь душно."
 "Никита тут же делает шаг к окну. Вера уточняет: дверь в холл. Он останавливается, неловко улыбается и отходит. В обычное утро это была бы маленькая смешная ошибка. Сейчас никто не смеётся."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Давайте начнём спокойно. Мне нужно, чтобы вы могли вспомнить ночь, а не угадать, какой ответ я жду."
 goto s08
 
 scene s08
-if last_pose == "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 # 08. Сохранить вещи или зафиксировать слова
 set detail_shot = false
@@ -2584,37 +2712,37 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "До осмотра прошу ничего не переносить из галереи. Но всем стоять здесь несколько часов тоже бессмысленно. Начнём с одного общего правила."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "862bdbea2f224505"
-show vera vera_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "244af6854d5815b0"
+show vera vera_bg219_gallery_morning_beat_v02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "А что значит «всем»? Тамара должна заниматься домом, Софья собиралась работать. Я могу хотя бы взять свои вещи?"
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Конечно. Я не собираюсь никого запирать. Но если каждый продолжит утро как обычно, часть вопросов уже не восстановить."
 if written
 if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "1b04d2867623b97a"
-show nikita nikita_bg220_gallery_morning_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a1a40195fcf03840"
+show nikita nikita_bg220_gallery_morning_beat_n01r_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "93d51d38e91e02fe"
-show nikita nikita_bg220_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8765c69cee8368a1"
+show nikita nikita_bg220_gallery_morning_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 nikita: "Я могу написать сейчас, куда выходил. Только не хочу потом выяснять, что выбрал не те слова."
 if written
@@ -2622,15 +2750,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "c7efa5c59ce57b19"
-show sofya sofya_bg220_gallery_morning_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "07fe0f0b60cf3990"
+show sofya sofya_bg220_gallery_morning_beat_n01r_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "499a5208927a467a"
-show sofya sofya_bg220_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "cf3520f705af4f17"
+show sofya sofya_bg220_gallery_morning_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Писать стоит до общего обсуждения. Иначе люди начинают вспоминать одинаково даже то, чего вместе не видели."
 if background_slot != "BG21_shared"
@@ -2652,8 +2780,8 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "862bdbea2f224505"
-show vera vera_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "692277433aafa989"
+show vera vera_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Тогда скажи, зачем. Без фразы «чтобы никто ничего не спрятал»."
 if background_slot != "BG21_shared"
 set background_slot = "BG21_shared"
@@ -2666,15 +2794,15 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "862bdbea2f224505"
-show vera vera_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "692277433aafa989"
+show vera vera_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Так лучше."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Начну с того, что сейчас легче потерять. Остальное проверим по доступным источникам, даже если это будет дольше."
 "Я убираю со столика свою чашку, но замечаю движение и ставлю обратно на прежний след. Никита видит это и впервые с утра выдыхает. Неловко быть человеком, который просит всех ничего не менять и тут же делает это сам."
 menu plain
@@ -2695,38 +2823,38 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Закроем комнату для обычных дел. Кто должен войти — сначала скажет мне. Это не запрет уходить из дома, а защита места осмотра."
 if written
 if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "c7efa5c59ce57b19"
-show sofya sofya_bg220_gallery_morning_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "07fe0f0b60cf3990"
+show sofya sofya_bg220_gallery_morning_beat_n01r_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "499a5208927a467a"
-show sofya sofya_bg220_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "cf3520f705af4f17"
+show sofya sofya_bg220_gallery_morning_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Я оставлю линейку и чистую бумагу у двери. Ничего трогать не буду."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "e5fbd8de6a97b9ac"
-show vera vera_bg219_gallery_morning_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "31a916a85a58652f"
+show vera vera_bg219_gallery_morning_beat_v02l_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Теперь даже в собственной гостиной нужно отмечаться?"
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "47917f0e2c1aff1b"
-show ilya ilya_bg219_gallery_morning_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "98e7b7fd9dd8f42b"
+show ilya ilya_bg219_gallery_morning_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Только здесь и только до записи. Потом откроем."
 if background_slot != "BG21_shared"
 set background_slot = "BG21_shared"
@@ -2817,6 +2945,15 @@ else
 bg BG24
 end
 ilya: "Хотел посмотреть картины. Теперь главное — не начать видеть в людях только то, что подходит к первой догадке."
+set last_pose = ""
+hide all
+set background_slot = "BG24"
+if written
+set background_slot = "BG232"
+bg BG232
+else
+bg BG24
+end
 "Я закрываю блокнот, потому что стоять с открытой страницей и ждать вдохновения бессмысленно. Из холла слышится молния сумки. Утро идёт дальше, даже если я ещё не решил, как его расследовать."
 goto s09
 
@@ -2838,8 +2975,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "cb18d3ae36ac24fb"
-show ilya ilya_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f5976680367db4c3"
+show ilya ilya_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Это от галереи?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -2852,8 +2989,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "cb18d3ae36ac24fb"
-show ilya ilya_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f5976680367db4c3"
+show ilya ilya_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Я спросил о ключе, не о том, собирался ли ты его прятать."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -2867,22 +3004,22 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "cb18d3ae36ac24fb"
-show ilya ilya_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f5976680367db4c3"
+show ilya ilya_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Поручение можно проверить?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "c1af2dcd360c05a0"
-show nikita nikita_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "ae0729623b699f5b"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Можно. Но я не хочу, чтобы ты сначала позвал всех посмотреть на меня, а потом уточнял дату."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "cb18d3ae36ac24fb"
-show ilya ilya_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f5976680367db4c3"
+show ilya ilya_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Мне нужно не твоё обещание, а откуда ключ взялся. Это проверка, которую можно провести без чужой сумки наизнанку."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -2896,8 +3033,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "c1af2dcd360c05a0"
-show nikita nikita_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "ae0729623b699f5b"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Ключ могу положить отдельно, чтобы больше не выпадал. Только ты сначала скажи, что делаешь."
 set key_seen = true
 menu plain
@@ -2906,16 +3043,16 @@ choice "Записать, где лежит ключ" -> s09B
 end
 
 scene s09A
-if last_pose == "c1af2dcd360c05a0"
-show nikita nikita_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "ae0729623b699f5b"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 set detail_shot = false
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "cb18d3ae36ac24fb"
-show ilya ilya_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "c248ffad49dbb9af"
+show ilya ilya_bg13_pair_nikita_i01_beat_i03r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Давай проверим происхождение ключа. Не содержимое всей сумки. Есть старое сообщение дяди?"
 set last_pose = ""
 hide all
@@ -2945,49 +3082,49 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "cb18d3ae36ac24fb"
-show ilya ilya_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f5976680367db4c3"
+show ilya ilya_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Поручение действительно старое. Значит, ключ появился у тебя не этой ночью. Дальше нужно разбираться уже с тем, куда ты ходил."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "e544dfaf7f25bf5e"
-show nikita nikita_bg13_pair_nikita_i01_sad pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "c0731c2357299dcf"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_sad pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Понимаю. Спасибо, что не вывернул сумку перед всеми."
 set key_checked = true
 set nikita_help = true
 goto s09_after
 
 scene s09B
-if last_pose == "c1af2dcd360c05a0"
-show nikita nikita_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "ae0729623b699f5b"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 set detail_shot = false
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "cb18d3ae36ac24fb"
-show ilya ilya_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f5976680367db4c3"
+show ilya ilya_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Отмечу, где лежит ключ. Если понадобится уточнить поручение, спрошу тебя отдельно."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "c1af2dcd360c05a0"
-show nikita nikita_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "ae0729623b699f5b"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Хорошо. Пока оставлю его на скамье."
 set key_public = true
 set nikita_help = false
 goto s09_after
 
 scene s09_after
-if last_pose == "c1af2dcd360c05a0"
-show nikita nikita_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "ae0729623b699f5b"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
-if last_pose == "e544dfaf7f25bf5e"
-show nikita nikita_bg13_pair_nikita_i01_sad pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "c0731c2357299dcf"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_sad pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 "Ключ остаётся лежать отдельно. Никита проверяет, не зацепился ли шнур за молнию, и задвигает зарядку поглубже. Сборы, которые издали выглядели как готовность бежать, оказываются несколькими незавершёнными движениями у скамьи."
 set detail_shot = false
@@ -2995,22 +3132,22 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "cb18d3ae36ac24fb"
-show ilya ilya_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "c248ffad49dbb9af"
+show ilya ilya_bg13_pair_nikita_i01_beat_i03r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Дорогу пока не открыли. Если понадобится твой рассказ, где тебя найти?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "c1af2dcd360c05a0"
-show nikita nikita_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "ae0729623b699f5b"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Здесь или у себя. Я скажу, если куда-то отойду. Не надо просить меня делать это каждые пять минут."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "cb18d3ae36ac24fb"
-show ilya ilya_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f5976680367db4c3"
+show ilya ilya_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Не буду."
 "Он закрывает сумку и оставляет её на скамье. В противоположном конце холла Тамара пытается освободить место перед сундуком. Вещи, которые вчера не имели отношения друг к другу, сегодня неожиданно собрались в один ряд вопросов."
 goto s10
@@ -3019,11 +3156,11 @@ scene s10
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "c1af2dcd360c05a0"
-show nikita nikita_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "ae0729623b699f5b"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
-if last_pose == "cb18d3ae36ac24fb"
-show ilya ilya_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "f5976680367db4c3"
+show ilya ilya_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 # 10. То, что не хотят открывать
 if route_stories -> r10
@@ -3048,8 +3185,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "92d1bcd5ebdab530"
-show ilya ilya_bg13_pair_tamara_i02_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f3422fb69f50e71d"
+show ilya ilya_bg13_pair_tamara_i02_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Он должен куда-то уехать?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -3063,8 +3200,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "92d1bcd5ebdab530"
-show ilya ilya_bg13_pair_tamara_i02_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f3422fb69f50e71d"
+show ilya ilya_bg13_pair_tamara_i02_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Кто готовил сундук к отправке?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -3077,8 +3214,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "92d1bcd5ebdab530"
-show ilya ilya_bg13_pair_tamara_i02_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f3422fb69f50e71d"
+show ilya ilya_bg13_pair_tamara_i02_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Когда его должны забрать?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -3099,15 +3236,15 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "92d1bcd5ebdab530"
-show ilya ilya_bg13_pair_tamara_i02_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f3422fb69f50e71d"
+show ilya ilya_bg13_pair_tamara_i02_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Вчера не было причины проверять. Сейчас есть вопрос, который лучше не оставлять догадкой."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "543f7b9e9675af97"
-show tamara tamara_bg13_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "17236a8f3c5fa900"
+show tamara tamara_bg13_pair_tamara_i01_beat_t05l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 tamara: "Вопрос — спрашивайте. Но если заранее решили, что я что-то вынесу, зачем вам мой ответ?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -3139,8 +3276,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "92d1bcd5ebdab530"
-show ilya ilya_bg13_pair_tamara_i02_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f3422fb69f50e71d"
+show ilya ilya_bg13_pair_tamara_i02_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Откроем вместе? Вы сами вынете вещи в своём порядке. Если посмотрим сейчас, никто не будет весь день ходить вокруг сундука и додумывать, что там лежит."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -3182,15 +3319,15 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "543f7b9e9675af97"
-show tamara tamara_bg13_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "17236a8f3c5fa900"
+show tamara tamara_bg13_pair_tamara_i01_beat_t05l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 tamara: "Список составлен в четверг. Вот мастерская и пометка про сломанный выключатель."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "92d1bcd5ebdab530"
-show ilya ilya_bg13_pair_tamara_i02_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f3422fb69f50e71d"
+show ilya ilya_bg13_pair_tamara_i02_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Понятно. Здесь хозяйственные вещи, и список с ними сходится. Вопрос о самом сундуке можно закрыть. Остальное будем проверять отдельно."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -3236,8 +3373,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "92d1bcd5ebdab530"
-show ilya ilya_bg13_pair_tamara_i02_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f3422fb69f50e71d"
+show ilya ilya_bg13_pair_tamara_i02_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Я не уполномочен принуждать. Пока попрошу лишь не выносить сундук до приезда сотрудника."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -3250,8 +3387,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "92d1bcd5ebdab530"
-show ilya ilya_bg13_pair_tamara_i02_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f3422fb69f50e71d"
+show ilya ilya_bg13_pair_tamara_i02_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "В записи будет: содержимое не осмотрено. Ни подтверждения, ни опровержения."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -3311,8 +3448,8 @@ scene s11
 if last_pose == "35ec5d6385a636b5"
 show ilya ilya_bg203_single_reverse_bg13_i02_normal pos=center focusx=0.4780000 focusy=0.5818824 scale=1.2823529
 end
-if last_pose == "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+if last_pose == "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 # 11. Снять, не повредив
 if route_stories -> r11
@@ -3330,95 +3467,95 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ef12197468c8db44"
+show sofya sofya_bg30_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Шурупы не вырваны. Раму подняли и сняли целиком. Это всё, что крепления могут сообщить честно."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "А чего они сообщить не могут?"
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Кто держал раму. И было ли это сделано ради продажи, реставрации или перестановки. Никита перевешивал соседние вещи с дядей, Тамара помогала при уборке. Я не единственная, кто знает крепление."
 "Софья не сразу подходит к стене. Сначала отодвигает край собственного шарфа от рабочего столика и кладёт рядом чистый лист. Это обычная подготовка места, но после утреннего спора я невольно слежу даже за такими движениями."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Если будете записывать каждый раз, когда я протянула руку, мы до вечера здесь останемся."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Я, кажется, слишком внимательно смотрю."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Внимательно — хорошо. Просто смотрите на крепление тоже."
 "На стене видны две точки опоры и разница оттенка там, где рама закрывала свет. Софья показывает направление движения ладонью, не касаясь крючков. С её места всё выглядит просто. С моего — заметно, насколько важно сначала понять, за какую часть рамы можно взяться."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Я бы один не рискнул снимать, даже зная способ."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "95499b76e3199d7a"
+show sofya sofya_bg30_pair_sofya_i01_beat_s05l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Это разумно. Но другой человек может быть увереннее. Особенно если вещь давно принадлежит семье и её уже переносили."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Значит, аккуратность ещё не говорит, что действовал специалист."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Именно. И отсутствие повреждений не говорит, что человек никуда не торопился. Иногда просто повезло."
 "Я пробую встать в дверном проёме. Из него виден край стены, но не вся зона под креплением. Когда возвращаюсь, Софья смотрит уже не на меня, а на записанный заголовок."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Напишите сначала, что хотите проверить. Тогда проще заметить, на какой вопрос эта стена вообще способна ответить."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Размер и движение самой рамы. Либо то, что мог увидеть человек снаружи."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ef12197468c8db44"
+show sofya sofya_bg30_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Вот теперь можно работать."
 menu plain
 choice "Снять размеры и проверить путь переноса рамы" -> s11A
@@ -3450,8 +3587,8 @@ bg BG30_shared
 end
 end
 if conversation_slot == "BG19" || conversation_slot == "BG21"
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Такую раму можно пронести через библиотечную дверь, не поворачивая набок."
 set portrait_camera = conversation_slot
@@ -3465,8 +3602,8 @@ bg BG30_shared
 end
 end
 if conversation_slot == "BG19" || conversation_slot == "BG21"
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Можно. Как и через остальные двери первого этажа. Не превращайте подходящий размер в указатель направления."
 set portrait_camera = conversation_slot
@@ -3480,8 +3617,8 @@ bg BG30_shared
 end
 end
 if conversation_slot == "BG19" || conversation_slot == "BG21"
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Пока это только инструмент для поиска подходящего места."
 set last_pose = ""
@@ -3508,8 +3645,8 @@ bg BG30_shared
 end
 end
 if conversation_slot == "BG19" || conversation_slot == "BG21"
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08bdf2a02fe5e1e0"
+show ilya ilya_bg30_pair_sofya_i02_beat_i03r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "На плане всё помещается легко. В жизни человек ещё должен держать раму, открыть дверь и не задеть ручку."
 set portrait_camera = conversation_slot
@@ -3523,8 +3660,8 @@ bg BG30_shared
 end
 end
 if conversation_slot == "BG19" || conversation_slot == "BG21"
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ef12197468c8db44"
+show sofya sofya_bg30_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Поэтому сначала отмечайте сам предмет. Не рисуйте рядом человека, которого пока вообразили."
 "Я стираю со схемы стрелку, проведённую слишком уверенно. Остаются размер и форма, за которые действительно можно отвечать. Софья не хвалит и не поправляет дальше: просто даёт закончить измерение самому."
@@ -3630,15 +3767,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "9c5aca938ce4fd1a"
-show tamara tamara_bg220_pair_tamara_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b25e496f1521e93e"
+show tamara tamara_bg220_pair_tamara_i01_beat_t05l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "669dd37bb1d66806"
-show tamara tamara_bg220_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "e8a96931cac03b0d"
+show tamara tamara_bg220_pair_tamara_i01_beat_t05l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 tamara: "Вот именно. Я не видела, что он нёс. Я вообще не помню у него в руках вещи."
 if preserved==true
@@ -3682,8 +3819,8 @@ bg BG220_shared_table_moved
 end
 end
 if conversation_slot == "BG21"
-set last_pose = "43e4adab077a1165"
-show tamara tamara_bg21_gallery_solo_normal pos=center focusx=0.5085689 focusy=0.5894118 scale=1.2058824
+set last_pose = "bd6750e1d8cc0d24"
+show tamara tamara_bg21_gallery_solo_beat_t04r_normal pos=center focusx=0.5085689 focusy=0.5894118 scale=1.2058824
 elif conversation_slot == "BG24"
 if written
 set last_pose = "9c5aca938ce4fd1a"
@@ -3737,29 +3874,35 @@ set night_visit = true
 goto s11_after
 
 scene s11_after
+if last_pose == "08bdf2a02fe5e1e0"
+show ilya ilya_bg30_pair_sofya_i02_beat_i03r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
 if last_pose == "0fedf84c1e8e2017"
 show ilya ilya_bg219_gallery_solo_normal pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
-end
-if last_pose == "43e4adab077a1165"
-show tamara tamara_bg21_gallery_solo_normal pos=center focusx=0.5085689 focusy=0.5894118 scale=1.2058824
 end
 if last_pose == "669dd37bb1d66806"
 show tamara tamara_bg220_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
 if last_pose == "9c5aca938ce4fd1a"
 show tamara tamara_bg220_pair_tamara_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
-if last_pose == "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "a479aaa92ad34d43"
 show ilya ilya_bg220_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
+if last_pose == "b25e496f1521e93e"
+show tamara tamara_bg220_pair_tamara_i01_beat_t05l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
 if last_pose == "bae5b040ff26ed68"
 show ilya ilya_bg220_pair_tamara_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
+if last_pose == "bd6750e1d8cc0d24"
+show tamara tamara_bg21_gallery_solo_beat_t04r_normal pos=center focusx=0.5085689 focusy=0.5894118 scale=1.2058824
+end
+if last_pose == "e8a96931cac03b0d"
+show tamara tamara_bg220_pair_tamara_i01_beat_t05l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
+if last_pose == "ef12197468c8db44"
+show sofya sofya_bg30_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 set detail_shot = false
 set portrait_camera = conversation_slot
@@ -3773,8 +3916,8 @@ bg BG30_shared
 end
 end
 if conversation_slot == "BG19" || conversation_slot == "BG21" || conversation_slot == "BG24"
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Я вчера совсем иначе смотрел на эту комнату."
 set portrait_camera = conversation_slot
@@ -3788,8 +3931,8 @@ bg BG30_shared
 end
 end
 if conversation_slot == "BG19" || conversation_slot == "BG21" || conversation_slot == "BG24"
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Вчера здесь была картина. Сегодня вы разглядываете стену. Это разные занятия."
 set portrait_camera = conversation_slot
@@ -3803,8 +3946,8 @@ bg BG30_shared
 end
 end
 if conversation_slot == "BG19" || conversation_slot == "BG21" || conversation_slot == "BG24"
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "И люди вокруг почему-то кажутся другими."
 set portrait_camera = conversation_slot
@@ -3818,8 +3961,8 @@ bg BG30_shared
 end
 end
 if conversation_slot == "BG19" || conversation_slot == "BG21" || conversation_slot == "BG24"
-set last_pose = "9dbd5d10a8810187"
-show sofya sofya_bg30_pair_sofya_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751bad7b65dfe8e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s05l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 sofya: "Вот этого лучше не путать со следами на стене."
 "Она убирает линейку в тот же чехол и ждёт, пока я отойду от стола. На выходе я оглядываюсь: пустой участок виден сразу, все соседние работы приходится замечать заново. Осмотр комнаты закончился, но ощущение её неправильности осталось."
@@ -3839,8 +3982,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "78e1959792c86e2d"
-show tamara tamara_bg89_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b2e98c1c37322dac"
+show tamara tamara_bg89_solo_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Если хотите ещё чаю, сами налейте. Я через минуту занята буду."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -3853,8 +3996,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "78e1959792c86e2d"
-show tamara tamara_bg89_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b2e98c1c37322dac"
+show tamara tamara_bg89_solo_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Сяду, когда перестанут спрашивать, куда я пошла. Сейчас заберу чашки из холла."
 "Я наливаю воду и жду, пока чай немного остынет. Софья появляется за своими листами и замечает, что рабочий снимок лежит отдельно от папки. Нам приходится вернуться к нему до того, как он начнёт ходить по рукам."
 goto s12
@@ -3863,14 +4006,14 @@ scene s12
 if last_pose == "669dd37bb1d66806"
 show tamara tamara_bg220_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "78e1959792c86e2d"
-show tamara tamara_bg89_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
 if last_pose == "9c5aca938ce4fd1a"
 show tamara tamara_bg220_pair_tamara_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "a479aaa92ad34d43"
 show ilya ilya_bg220_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
+if last_pose == "b2e98c1c37322dac"
+show tamara tamara_bg89_solo_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "bae5b040ff26ed68"
 show ilya ilya_bg220_pair_tamara_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
@@ -3891,87 +4034,87 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "b2673b3effce533c"
-show sofya sofya_bg30_pair_sofya_i01_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "fe87010c0bf496b2"
+show sofya sofya_bg30_pair_sofya_i01_beat_s02l_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Где вы взяли снимок?"
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "95c0fb354a2b3880"
-show ilya ilya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "3f303f316fa65862"
+show ilya ilya_bg30_pair_sofya_i01_beat_i02r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Он лежал с рабочими листами у стойки. Здесь оборот портрета, крепления и размеры."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "1eb7f0747e94f919"
-show sofya sofya_bg30_pair_sofya_i01_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a38a202a1ab7c5b6"
+show sofya sofya_bg30_pair_sofya_i01_beat_s05l_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Это рабочая фотография. Пожалуйста, не раздавайте её как изображение подготовленной к краже вещи."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "95c0fb354a2b3880"
-show ilya ilya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "5506982eb95226c9"
+show ilya ilya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда давайте отделим назначение снимка от того, что по нему можно сделать."
 "Я держу лист за чистый угол. На снимке рама кажется незнакомой: вместо лица и окна — оборот, крепёж и нанесённые рядом цифры. От этого обычный рабочий документ действительно выглядит подозрительнее, чем если бы я видел, как его составляли."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "95c0fb354a2b3880"
-show ilya ilya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "5506982eb95226c9"
+show ilya ilya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Я не собирался раздавать. Просто не ожидал увидеть здесь готовую схему."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Для меня это не схема. Это возможность потом не гадать, какую именно вещь привезут и что потребуется для упаковки."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "95c0fb354a2b3880"
-show ilya ilya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "5506982eb95226c9"
+show ilya ilya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Но вы понимаете, почему я спросил."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "9dbd5d10a8810187"
-show sofya sofya_bg30_pair_sofya_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751bad7b65dfe8e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s05l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Понимаю. С утра я только и делаю, что понимаю чужие подозрения. Хотелось бы, чтобы кто-нибудь потратил столько же времени на моё объяснение."
 "Она не забирает снимок из рук, хотя могла бы. Подтягивает к себе папку и освобождает край стола. В папке аккуратно разложены листы; здесь ничего не надо угадывать по беспорядку. Нужно только решить, стану ли я читать их до конца."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "95c0fb354a2b3880"
-show ilya ilya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "5506982eb95226c9"
+show ilya ilya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Что на этой фотографии важно вам самой?"
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Состояние рамы. Места, куда нельзя давить. Размер. На лицевой стороне вы увидите картину, а я не пойму, как безопасно с ней работать."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "95c0fb354a2b3880"
-show ilya ilya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "5506982eb95226c9"
+show ilya ilya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда проблема не в том, что снимок существует."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Проблема начинается, когда к нему сразу придумывают действие, которого на нём нет."
 "В столовой слышны голоса. Фотографию можно принести туда и получить немедленную реакцию всех. А можно остаться у этого небольшого рабочего стола и проверить, откуда она появилась на самом деле."
 set photo_seen = true
@@ -3996,24 +4139,24 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Это рабочий снимок. Если понадобятся условия мастерской, там есть отдельное письмо."
 set photo_checked = true
 set sofia_help = true
 goto s12_after
 
 scene s12B
-if last_pose == "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 set detail_shot = false
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Я готовила рабочие материалы. Про сам снимок могу рассказать при всех, а полный ответ мастерской лучше прочитать отдельно."
 set photo_public = true
 set sofia_help = false
@@ -4043,8 +4186,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "78e1959792c86e2d"
-show tamara tamara_bg89_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b2e98c1c37322dac"
+show tamara tamara_bg89_solo_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Уже можно. Подстаканник только подвиньте."
 "Я передвигаю блюдце и в первый раз не чувствую, что каждое движение должно попасть в опись. Потом выхожу в холл и замечаю бумажные фрагменты у рук Веры."
 goto s13
@@ -4053,8 +4196,8 @@ scene s13
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "78e1959792c86e2d"
-show tamara tamara_bg89_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "b2e98c1c37322dac"
+show tamara tamara_bg89_solo_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 # 13. Недописанное примирение
 if route_stories -> r13
@@ -4073,22 +4216,22 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Это ваша записка?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "3ff3643808021942"
-show vera vera_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "c10ffb41dc773b06"
+show vera vera_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 vera: "Да. Личная. Пожалуйста, не делайте вид, что не понимаете разницы."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f42faf4e94e0bcf1"
+show ilya ilya_bg13_pair_vera_i01_beat_i03r_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Я вижу только обрывок и то, что вы хотите его убрать. Объясните, что я рискую упустить."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -4102,15 +4245,15 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "3ff3643808021942"
-show vera vera_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "c10ffb41dc773b06"
+show vera vera_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 vera: "Это некрасиво выглядит, да? Подбирать за собой после того, как все уже решили что-то искать."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Я ещё не решил, что означает эта бумага."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -4124,22 +4267,22 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Вы хотели, чтобы Аркадий прочитал это один?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "3ff3643808021942"
-show vera vera_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "c10ffb41dc773b06"
+show vera vera_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 vera: "Именно. Не оценил вместе с гостями, насколько хорошо я подобрала слова. Просто прочитал."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "А потом передумали."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -4152,22 +4295,22 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "На него или на себя?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "3ff3643808021942"
-show vera vera_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "b38a1164618340cf"
+show vera vera_bg13_pair_vera_i01_beat_v02l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 vera: "На обоих. Вы хотите, чтобы я выбрала одно и от этого всё стало понятнее?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "cd32a63c9cdc98d7"
-show ilya ilya_bg13_pair_vera_i02_sad pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "d148146a4a1b4b6c"
+show ilya ilya_bg13_pair_vera_i02_beat_v01l_sad pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Нет. Это был лишний вопрос."
 "Вера придвигает фрагменты ближе к себе. Она не запрещает смотреть, но и не приглашает. Мне придётся прямо сказать, хочу ли я проверить содержание или готов оставить его личным и искать подтверждения её маршрута иначе."
 menu plain
@@ -4176,16 +4319,16 @@ choice "Вернуть фрагменты и попросить Веру сам�
 end
 
 scene s13A
-if last_pose == "cd32a63c9cdc98d7"
-show ilya ilya_bg13_pair_vera_i02_sad pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "d148146a4a1b4b6c"
+show ilya ilya_bg13_pair_vera_i02_beat_v01l_sad pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 set detail_shot = false
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Не стану забирать без спроса. Но если вы согласны, восстановим текст вместе и запишем только его смысл, без чужих догадок."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -4209,22 +4352,22 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Это действительно попытка примирения. Время, когда вы оставили и забрали записку, текст не подтверждает."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "3ff3643808021942"
-show vera vera_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "c10ffb41dc773b06"
+show vera vera_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 vera: "Знаю. Но хотя бы перестаньте искать здесь заказ на уничтожение портрета."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Такого основания я не вижу."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -4237,31 +4380,31 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Конечно. Я записал смысл, не буду хранить чужое письмо как трофей."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "3ff3643808021942"
-show vera vera_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "c10ffb41dc773b06"
+show vera vera_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 vera: "Тогда подержите конверт. У меня мелкие кусочки разлетаются."
 "Мы собираем фрагменты вместе. Руки заняты простым делом, и Вера уже не смотрит, не подглядывает ли кто-нибудь из столовой. Когда бумага оказывается внутри, она тщательно загибает клапан. Содержание стало известно, но от этого записка не перестала быть личной."
 set note_checked = true
 goto s13_after
 
 scene s13B
-if last_pose == "cd32a63c9cdc98d7"
-show ilya ilya_bg13_pair_vera_i02_sad pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "d148146a4a1b4b6c"
+show ilya ilya_bg13_pair_vera_i02_beat_v01l_sad pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 set detail_shot = false
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f42faf4e94e0bcf1"
+show ilya ilya_bg13_pair_vera_i01_beat_i03r_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Я не буду читать личное письмо без вашего согласия. Но записать ваше объяснение могу. Позже отдельно проверим, когда вы входили в галерею."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -4274,30 +4417,30 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Да. Вопрос о содержании останется непроверенным. Это цена такого решения, и я не стану скрывать её в записях."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "3ff3643808021942"
-show vera vera_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "b38a1164618340cf"
+show vera vera_bg13_pair_vera_i01_beat_v02l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 vera: "Тогда я помогу с маршрутом. И покажу, почему разговор о переносе вообще начался."
 "Вера складывает фрагменты в конверт. Я не вижу полного текста и не получаю его в блокнот."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "3ff3643808021942"
-show vera vera_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "c10ffb41dc773b06"
+show vera vera_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 vera: "Вы не станете потом говорить, что дали мне уничтожить доказательство?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Скажу, что принял решение не читать. Это моё решение, не ваша хитрость."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
@@ -4368,15 +4511,15 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "e018e4e1e48a098d"
-show nikita nikita_bg89_breakfast_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "e1dd137c43d1616c"
+show nikita nikita_bg89_breakfast_beat_t04_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Мне кажется, я уже запутался, что рассказал сам, а что услышал за столом."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "7571182717954267"
-show sofya sofya_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "90c5d0ebd7349331"
+show sofya sofya_bg89_breakfast_beat_t04_s04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Тогда дальше разговаривать стоит по отдельности."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -4389,8 +4532,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Я оставлю чай здесь. Посуду потом уберу."
 "На часах одиннадцать. За окнами всё ещё идёт дождь, но ветер ослаб. В доме впервые слышно, как люди выбирают, что сказать друг другу."
 if background_slot != "BG81_shared"
@@ -4404,44 +4547,44 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Тогда помогите отнести хлеб. В одиночку я ещё два раза из холла возвращаться буду."
 "Я беру корзинку. Никита уступает мне дорогу и тут же подхватывает блюдца с противоположного края. Несколько минут у нас есть совершенно ясное общее дело: не уронить посуду и найти место на переполненном столе."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "c351829097ac9c4c"
-show nikita nikita_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "12f47564401277eb"
+show nikita nikita_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Вот так бы и разговаривать. Есть вопрос, есть блюдце. Подал — всё понятно."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "7571182717954267"
-show sofya sofya_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "90c5d0ebd7349331"
+show sofya sofya_bg89_breakfast_beat_t04_s04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "С блюдцами тоже ошибаются. Особенно если ставить на мои бумаги."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "da09cc4a63c6a2be"
-show nikita nikita_bg89_breakfast_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "fa116638e3fa71b7"
+show nikita nikita_bg89_breakfast_beat_t04_s04l_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Это чистый лист."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "7571182717954267"
-show sofya sofya_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "90c5d0ebd7349331"
+show sofya sofya_bg89_breakfast_beat_t04_s04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Пока чистый. Я собиралась на нём писать."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "c351829097ac9c4c"
-show nikita nikita_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "d3970ee229263bf5"
+show nikita nikita_bg89_breakfast_beat_t04_s04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Тогда спасён. Переставляю."
 "Софья придерживает лист, пока он убирает тарелку, и благодарит без насмешки. Я выбираю стул, с которого видно окно. Дождь движется уже почти вертикально. Вчера мы любовались бы тем, как хорошо здесь сидеть в непогоду. Теперь каждый взгляд наружу возвращает к дороге."
 if background_slot != "BG81_shared"
@@ -4483,8 +4626,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "И чай пить, пока горячий. Сколько можно про него говорить."
 "Первую половину чашки я выпиваю почти молча. Никита крошит хлеб и собирает крошки пальцем на край тарелки. Вера спрашивает Софью, можно ли потом сохранить часть старых материалов после работы с рамой. Софья отвечает, что это обсуждают заранее; в её голосе впервые нет защиты. Они говорят о работе, которой пока не было, и это на несколько минут возвращает дому обычное будущее."
 "Когда Тамара встаёт за чайником, я тоже поднимаюсь. Она отмахивается, но всё-таки отдаёт мне пустые чашки. На обратном пути я забираю свой блокнот с подоконника. Теперь можно продолжать, не делая вид, будто мы обязаны всё утро оставаться в одной тревожной минуте."
@@ -4821,8 +4964,8 @@ if book_room == "BG60_ilya_group500_8f0dcf1a"
 bg BG60_ilya_group500_8f0dcf1a
 end
 end
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -4830,8 +4973,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 menu plain
 choice "Продолжить расследование" -> s15
@@ -4894,22 +5037,22 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "c1af2dcd360c05a0"
-show nikita nikita_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "ae0729623b699f5b"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Я сначала решил, что дядя там. В щели был свет. С лестницы видно только полоску на полу. Я дошёл до гардероба и позвал."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "cb18d3ae36ac24fb"
-show ilya ilya_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f5976680367db4c3"
+show ilya ilya_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Позвал, потому что уже увидел его?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "c1af2dcd360c05a0"
-show nikita nikita_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "ae0729623b699f5b"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Нет. Потому что больше не знал, где искать. Не пиши, что я следил за ним. Я хотел попросить денег и выбирал момент, когда никто не услышит."
 set last_pose = ""
 hide all
@@ -4924,29 +5067,29 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4ae66131c62303a4"
-show nikita nikita_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "180c3c57db88d78b"
+show nikita nikita_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Ответили оттуда. «За альбомом зашёл. Утром поговорим». Я сперва отступил. А потом он обернулся."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "605f67e3d2553ddc"
-show ilya ilya_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2180b118dd15d943"
+show ilya ilya_bg35_pair_nikita_i01_beat_i03r_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "У меня записан щелчок в 00:40. Но я был наверху. Давай оставим в блокноте две строки: мой звук и твой разговор. Порядок между ними пока не знаем."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4ae66131c62303a4"
-show nikita nikita_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "180c3c57db88d78b"
+show nikita nikita_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Можно потом вернуться сюда? При всех я опять начну объяснять, зачем мне деньги, и мы до двери не дойдём."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "605f67e3d2553ddc"
-show ilya ilya_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "cef072bf3f3cc1c7"
+show ilya ilya_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Вернёмся к месту, где ты услышал ответ. Оттуда попробуем проверить, когда ты мог увидеть лицо."
 "На схеме холла я ставлю две точки вместо одной. Между ними всего несколько шагов. От этих шагов зависит, было у Никиты наблюдение или только догадка."
 "Из галереи доносится шелест бумаги. Софья ещё не убрала упаковку со стола. Я складываю схему и иду прямо туда."
@@ -4957,11 +5100,11 @@ set route_night = true
 goto s16
 
 scene s16
-if last_pose == "605f67e3d2553ddc"
-show ilya ilya_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
+if last_pose == "cef072bf3f3cc1c7"
+show ilya ilya_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 # 16. Упаковано заранее
 if route_night -> r16
@@ -4979,87 +5122,87 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Материалы действительно приготовлены до пропажи?"
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Да. По размеру я могла рассчитать их заранее. Использовать без разрешения не могла. Это разные действия."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Проверим сами предметы, а не только название заявки."
 "На столе всё выглядит гораздо внушительнее, чем на рабочей фотографии. Бумага, ткань, защитные уголки. Издалека кажется, что здесь уже всё готово к большому действию. Вблизи видно: часть упаковок даже не раскрыта."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Мне придётся спрашивать очевидные для вас вещи. Иначе я опять начну объяснять по внешнему виду."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Спрашивайте. Только не начинайте с «зачем так много». Объём пустой упаковки очень обманчив."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда почему разная ткань?"
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Потому что разные поверхности. Часть служит прокладкой, часть защищает снаружи. И не каждую вещь вообще можно класть на картину."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08bdf2a02fe5e1e0"
+show ilya ilya_bg30_pair_sofya_i02_beat_i03r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Вы можете представить, что я вижу это впервые?"
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "c2710ac00de3e45d"
-show sofya sofya_bg30_pair_sofya_i01_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2e9b2e9518b8de70"
+show sofya sofya_bg30_pair_sofya_i01_beat_s01l_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Я это и так вижу. Вы очень осторожно держитесь подальше от всего мягкого."
 "Я действительно убрал руки за спину, чтобы нечаянно ничего не тронуть. Софья пододвигает к краю стола линейку. Между рабочими предметами становится видно место, где можно положить собственный лист."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Есть два нормальных занятия. Проверить, что именно куплено и под какую заявку. Или понять, сколько места занимала бы безопасно упакованная рама. Только это не одно и то же."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Первое объяснит вашу подготовку. Второе поможет искать."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Да. Но во втором случае не подписывайте бумажный макет словами «так точно и несли». Мы ещё этого не знаем."
 "Она разглаживает край бумаги ладонью и ждёт моего ответа. Раздражение между нами никуда не делось, но теперь у разговора есть предмет, который можно измерить, а не только пересказать."
 menu plain
@@ -5083,8 +5226,8 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ef12197468c8db44"
+show sofya sofya_bg30_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Полного заказа нет. Вот исходный ответ мастерской: ждут согласия. Даже перевозчик указан как возможный, не назначенный."
 if restoration_refusal==true
 set detail_shot = false
@@ -5092,8 +5235,8 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "И это соответствует вчерашнему письменному запрету на снятие. Подготовительный расчёт проверен, разрешённый вывоз — нет."
 end
 if restoration_refusal==false
@@ -5102,15 +5245,15 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Документы подтверждают предварительную подготовку. Из того, что окончательного заказа нет, не следует, что никто не мог действовать самовольно."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Верно. Но из наличия бумаги тоже не следует, что ночью приехала машина."
 end
 set materials_checked = true
@@ -5133,8 +5276,8 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Если раму несли в ткани, какой объём она займёт? Хочу проверить подходящие места, а не назначить упаковщика виновным."
 if sofia_help==true
 set detail_shot = false
@@ -5142,15 +5285,15 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ef12197468c8db44"
+show sofya sofya_bg30_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Сделаем бумажный макет. Накладки добавят зазор по углам. Нельзя искать только по размеру самого холста."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "778540920f9fc16d"
+show ilya ilya_bg30_pair_sofya_i02_beat_i02r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Отмечаю минимальную высоту, ширину и толщину. По такому макету можно проверить нишу без перемещения настоящих вещей."
 end
 if sofia_help==false && corner==true
@@ -5159,8 +5302,8 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "9dbd5d10a8810187"
-show sofya sofya_bg30_pair_sofya_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751bad7b65dfe8e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s05l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "После общего обсуждения я сама собирать для вас реконструкцию не буду. Размер в карточке, материалы на столе. Можете измерить, не раскрывая новые пачки."
 "По собственной записи углов и линейке я строю бумажный контур. Он менее удобен, но его размеры проверяемы."
 end
@@ -5170,15 +5313,15 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "9dbd5d10a8810187"
-show sofya sofya_bg30_pair_sofya_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751bad7b65dfe8e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s05l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Могу назвать размер, но брать на себя вашу реконструкцию без точных исходных размеров не буду. Без записанной формы углов вы получите слишком грубый контур."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда отмечаю только гипотезу о габарите. Для направленного поиска этого пока мало."
 end
 set detail_shot = false
@@ -5186,8 +5329,8 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Цвет вашей новой ткани отличается от домашнего покрывала, которое я видел вечером. Но пока не найден свёрток, сравнивать с его упаковкой нечего."
 if sofia_help || corner
 set packing_map = true
@@ -5195,11 +5338,14 @@ end
 goto s16_after
 
 scene s16_after
-if last_pose == "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
+if last_pose == "ef12197468c8db44"
+show sofya sofya_bg30_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 "Мы возвращаем материалы на стол. Теперь я замечаю в них отдельные вещи, а не впечатляющую общую кучу. От этого вопрос не исчез, но стал точнее."
 set detail_shot = false
@@ -5207,23 +5353,29 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Когда закончится это утро, мне придётся заново объяснять, зачем я вообще всё привезла."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Не обязательно с самого начала. Вы уже объяснили часть мне."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "95499b76e3199d7a"
+show sofya sofya_bg30_pair_sofya_i01_beat_s05l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Тогда постарайтесь эту часть не потерять, если следующая покажется интереснее."
+if background_slot != "BG30_shared"
+set background_slot = "BG30_shared"
+bg BG30_shared
+end
+set last_pose = "99f75018a0a172f5"
+show sofya sofya_bg30_pair_sofya_i01_beat_i05rpocket_s05l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 "Я закрываю блокнот только после того, как перечитываю последнюю строку. Софья замечает это и больше ничего не добавляет. Из столовой зовут забрать оставленные листы. Нам обоим приятно на минуту заняться тем, что не требует защищаться."
 goto h16
 
@@ -5274,20 +5426,20 @@ show ilya ilya_bg81_private_normal pos=center focusx=0.5000000 focusy=0.5898235 
 goto s17
 
 scene s17
+if last_pose == "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
 if last_pose == "0525045fa92789c6"
 show ilya ilya_bg81_private_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "4ae66131c62303a4"
-show nikita nikita_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "180c3c57db88d78b"
+show nikita nikita_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "58e2bdba74d4abdd"
-show nikita nikita_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "34eca64f01859984"
+show nikita nikita_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
-if last_pose == "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 # 17. Дверь, о которой промолчали
 if route_night -> r17
@@ -5424,15 +5576,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 vera: "Вошла через холл. Положила записку на столик. Вышла. Вернулась минут через десять, потому что передумала. Портрет тогда ещё был на стене."
 if vera_seen==true
@@ -5442,15 +5594,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "В холле мы действительно встретились. Но я не видел, из какой двери вы вышли, и не видел портрет. Моя встреча подтверждает только ваше присутствие в холле."
 end
@@ -5461,15 +5613,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Независимого наблюдения именно вашего входа у меня нет. Проход возможен, но время и вид портрета пока подтверждены только вашим рассказом."
 if written
@@ -5477,15 +5629,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 vera: "Тамара могла видеть записку. Не меня возле рамы."
 if written
@@ -5493,15 +5645,15 @@ if background_slot != "BG220_tamara_group539_table_moved"
 set background_slot = "BG220_tamara_group539_table_moved"
 bg BG220_tamara_group539_table_moved
 end
-set last_pose = "4f7a34b9089ec8fd"
-show tamara tamara_bg220_threshold_t01_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+set last_pose = "b20a301fd606cb64"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 else
 if background_slot != "BG220_tamara_group539"
 set background_slot = "BG220_tamara_group539"
 bg BG220_tamara_group539
 end
-set last_pose = "12de71dfd5a5900b"
-show tamara tamara_bg220_threshold_t01_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+set last_pose = "a898feec04459e58"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 end
 tamara: "Бумага на столике ночью была. Я не читала и не трогала. Когда именно её забрали, не знаю."
 if written
@@ -5509,15 +5661,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Значит, существование записки на столике подтверждено. А ночное алиби — нет."
 end
@@ -5612,29 +5764,29 @@ if background_slot != "BG86_shared"
 set background_slot = "BG86_shared"
 bg BG86_shared
 end
-set last_pose = "4ed3547090045238"
-show ilya ilya_bg86_private_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6c8618fc18aaadcf"
+show ilya ilya_bg86_private_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Ночью я видел вас в холле. Если не хотите говорить о письме, можем ограничиться тем, куда вы шли."
 if background_slot != "BG86_shared"
 set background_slot = "BG86_shared"
 bg BG86_shared
 end
-set last_pose = "813d8210f4a11933"
-show vera vera_bg86_private_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6107554547e76651"
+show vera vera_bg86_private_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "К консоли. Я оставила письмо на виду, потом вернулась. Пока стояла там, услышала скрип из библиотеки. Такой бывает, когда секция шкафа идёт мимо стола. Решила, что Тамара убирает, и поднялась наверх."
 if background_slot != "BG86_shared"
 set background_slot = "BG86_shared"
 bg BG86_shared
 end
-set last_pose = "4ed3547090045238"
-show ilya ilya_bg86_private_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6c8618fc18aaadcf"
+show ilya ilya_bg86_private_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "От консоли вы могли видеть, кто был в комнате?"
 if background_slot != "BG86_shared"
 set background_slot = "BG86_shared"
 bg BG86_shared
 end
-set last_pose = "813d8210f4a11933"
-show vera vera_bg86_private_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6107554547e76651"
+show vera vera_bg86_private_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Только дверь. Если бы я видела человека, мы бы уже говорили о нём. Я могу показать, какую секцию имела в виду."
 set last_pose = ""
 hide all
@@ -5653,15 +5805,15 @@ if background_slot != "BG86_shared"
 set background_slot = "BG86_shared"
 bg BG86_shared
 end
-set last_pose = "813d8210f4a11933"
-show vera vera_bg86_private_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6107554547e76651"
+show vera vera_bg86_private_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Портрет я хотела поставить здесь, у стола. За дверцей его никто бы не видел. Пойдёмте сначала вдвоём. Если я ошиблась со звуком, пусть об этом узнаем только мы."
 if background_slot != "BG86_shared"
 set background_slot = "BG86_shared"
 bg BG86_shared
 end
-set last_pose = "4ed3547090045238"
-show ilya ilya_bg86_private_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6c8618fc18aaadcf"
+show ilya ilya_bg86_private_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "По одному звуку я никого туда не помещу. Но механизм проверить можно."
 "В холле Тамара несёт пустой поднос в сторону кабинета. Вера убирает план, а я догоняю Тамару у двери. Прежде чем открыть шкаф, мне ещё нужно понять, где хранят вещи из этой комнаты."
 set vera_route = true
@@ -5672,26 +5824,26 @@ set vera_private = true
 goto s18
 
 scene s17_after
-if last_pose == "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "12de71dfd5a5900b"
-show tamara tamara_bg220_threshold_t01_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+if last_pose == "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "4f7a34b9089ec8fd"
-show tamara tamara_bg220_threshold_t01_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
-end
-if last_pose == "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
-if last_pose == "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "a496da794b8cfe46"
 show vera vera_bg93_library_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "a898feec04459e58"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+end
+if last_pose == "b20a301fd606cb64"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+end
+if last_pose == "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if vera_help==true
 set detail_shot = false
@@ -5719,11 +5871,11 @@ end
 end
 if conversation_slot == "BG24"
 if written
-set last_pose = "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
-set last_pose = "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 elif conversation_slot == "BG31"
 set last_pose = "a496da794b8cfe46"
@@ -5754,11 +5906,11 @@ end
 end
 if conversation_slot == "BG24"
 if written
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 elif conversation_slot == "BG31"
 set last_pose = "1954a7a3a532d0df"
@@ -5792,15 +5944,15 @@ end
 end
 if conversation_slot == "BG24"
 if written
-set last_pose = "ecf4832edf0ff225"
-show vera vera_bg220_pair_vera_i01_sad_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4047f10d81ec081d"
+show vera vera_bg220_pair_vera_i01_beat_v01l_sad_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
-set last_pose = "a19f8d497197e884"
-show vera vera_bg220_pair_vera_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "3c986bdbca17f2f7"
+show vera vera_bg220_pair_vera_i01_beat_v01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 elif conversation_slot == "BG31"
-set last_pose = "89a7aacfeb77470a"
-show vera vera_bg93_library_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "9bee9726e4415f06"
+show vera vera_bg93_library_beat_v04l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 vera: "Остальное пока не хочу пересказывать. Сначала разберитесь с тем, что я сказала сама."
 end
@@ -5832,11 +5984,11 @@ end
 end
 if conversation_slot == "BG24"
 if written
-set last_pose = "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
-set last_pose = "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 elif conversation_slot == "BG31"
 set last_pose = "a496da794b8cfe46"
@@ -5867,11 +6019,11 @@ end
 end
 if conversation_slot == "BG24"
 if written
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 elif conversation_slot == "BG31"
 set last_pose = "1954a7a3a532d0df"
@@ -5902,15 +6054,15 @@ end
 end
 if conversation_slot == "BG24"
 if written
-set last_pose = "ecf4832edf0ff225"
-show vera vera_bg220_pair_vera_i01_sad_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "7c618d78f1821c71"
+show vera vera_bg220_pair_vera_i01_beat_v02l_sad_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
-set last_pose = "a19f8d497197e884"
-show vera vera_bg220_pair_vera_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "82f43957702882e7"
+show vera vera_bg220_pair_vera_i01_beat_v02l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 elif conversation_slot == "BG31"
-set last_pose = "89a7aacfeb77470a"
-show vera vera_bg93_library_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "9bee9726e4415f06"
+show vera vera_bg93_library_beat_v04l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 vera: "Поэтому мне иногда хочется сказать меньше. Не потому, что придумала лучшее объяснение. Потому, что каждое слово потом ходит по дому без меня."
 set portrait_camera = conversation_slot
@@ -5937,11 +6089,11 @@ end
 end
 if conversation_slot == "BG24"
 if written
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 elif conversation_slot == "BG31"
 set last_pose = "1954a7a3a532d0df"
@@ -5972,11 +6124,11 @@ end
 end
 if conversation_slot == "BG24"
 if written
-set last_pose = "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
-set last_pose = "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 elif conversation_slot == "BG31"
 set last_pose = "a496da794b8cfe46"
@@ -6007,38 +6159,38 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "78e1959792c86e2d"
-show tamara tamara_bg89_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "29337d1c9a53cb27"
+show tamara tamara_bg89_solo_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Место покажу. Идёмте, пока я сама не забыла, за чем собиралась в кабинет."
 goto s18
 
 scene s18
-if last_pose == "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "12de71dfd5a5900b"
-show tamara tamara_bg220_threshold_t01_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+if last_pose == "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "3ff3643808021942"
-show vera vera_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "29337d1c9a53cb27"
+show tamara tamara_bg89_solo_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "4ed3547090045238"
-show ilya ilya_bg86_private_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "4f7a34b9089ec8fd"
-show tamara tamara_bg220_threshold_t01_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+if last_pose == "6c8618fc18aaadcf"
+show ilya ilya_bg86_private_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "a898feec04459e58"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 end
-if last_pose == "78e1959792c86e2d"
-show tamara tamara_bg89_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "b20a301fd606cb64"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 end
-if last_pose == "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "b38a1164618340cf"
+show vera vera_bg13_pair_vera_i01_beat_v02l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
-if last_pose == "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 # 18. Путь домашней вещи
 if route_night -> r18
@@ -6055,58 +6207,58 @@ if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Тамара, где обычно хранят это покрывало?"
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "f8780fd51505a3b9"
+show tamara tamara_bg58_study_conversation_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Здесь. Старое, с заплатой. Домашние могут брать. Это не запертый шкаф с драгоценностями."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "А утром вы что-то убрали возле галереи?"
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "ba8ff841b233c13a"
-show tamara tamara_bg58_study_conversation_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "f3505da88b9ed715"
+show tamara tamara_bg58_study_conversation_beat_t05_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Небольшой обрывок ткани. Решила, мусор от старой упаковки. Потом услышала про пропажу и испугалась, что уничтожила важное."
 "Тамара говорит о лоскуте, глядя на край дивана, где лежало покрывало. Я не знаю, связывает ли она эти две вещи сама или просто ищет место, на котором можно остановить взгляд."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "37fd20b3e55f3a76"
+show ilya ilya_bg234_study_conversation_beat_i03_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Почему не сказали сразу, когда объявили о пропаже?"
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "ba8ff841b233c13a"
-show tamara tamara_bg58_study_conversation_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "f3505da88b9ed715"
+show tamara tamara_bg58_study_conversation_beat_t05_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Потому что уже убрала. И первым делом услышала бы: «Зачем трогали?» А я зашла утром делать то, что делаю каждое утро."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Вас кто-то просил промолчать?"
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Нет. Никто. Даже удобнее было бы, если бы просили, правда? Тогда хотя бы понятно, почему не сказала."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
@@ -6119,30 +6271,30 @@ if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "f8780fd51505a3b9"
+show tamara tamara_bg58_study_conversation_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "А я слишком быстро решила, что опять окажусь виноватой за весь беспорядок. Вот и встретились."
 "Она поправляет подушку на диване и тут же останавливается, будто теперь любое бытовое движение требует разрешения. Я говорю, что подушка не имеет отношения к осмотру. Тамара смотрит на меня и медленно заканчивает то, что начала."
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Здесь не все вещи ходят по списку. Кто-то взял, кто-то принёс обратно. Если бы я каждый раз спрашивала, что собираются делать с пледом, со мной бы давно перестали разговаривать."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Мне не нужен список всего дома. Только то, что вы сами можете вспомнить про эту ночь."
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "7f5b360b5e00ffbc"
+show tamara tamara_bg58_study_conversation_beat_t02_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Тогда решайте: рассказывать по памяти или показывать, откуда что берут. Иначе я сейчас начну ходить за вами из комнаты в комнату, а вы запишете ещё один подозрительный маршрут."
 "В её голосе появляется сухая насмешка. Она помогает разговору больше, чем моя попытка немедленно его смягчить."
 menu plain
@@ -6165,22 +6317,22 @@ if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "В двадцать пять минут первого Аркадий Сергеевич попросил старое покрывало. Я посмотрела на часы, потому что собиралась ложиться. Взяла здесь и передала ему в руки у кабинета."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "37fd20b3e55f3a76"
+show ilya ilya_bg234_study_conversation_beat_i03_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Не положили где-то по его просьбе — передали лично?"
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Лично. Он сказал: «Спасибо, дальше я сам». Куда потом понёс, не видела."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
@@ -6196,15 +6348,15 @@ if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "ba8ff841b233c13a"
-show tamara tamara_bg58_study_conversation_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "f3505da88b9ed715"
+show tamara tamara_bg58_study_conversation_beat_t05_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Про порядок работы покажу. А кто что просил ночью, после сцены с сундуком пересказывать не хочу. Потом окажется, что это я предложила спрятать картину."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Не стану записывать догадку вместо вашего показания. Если вернёмся к этому, сначала объясню, как отделю ваши слова от вывода."
 end
 set detail_shot = false
@@ -6212,15 +6364,15 @@ if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "А мусор можно осмотреть?"
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Утренняя корзина осталась. Маленький старый лоскут там, вместе с обычной бумагой. Я не могу доказать, от какой он вещи."
 set last_pose = ""
 hide all
@@ -6269,36 +6421,36 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "f00c68e083cf3edc"
-show ilya ilya_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "c6ef9f963383bce9"
+show ilya ilya_bg35_pair_tamara_clear_beat_i03r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Можно проверить эту часть мебели, не двигая весь шкаф?"
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "c46f25b873e04d41"
-show tamara tamara_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "011f714e2eab6adb"
+show tamara tamara_bg35_pair_tamara_clear_beat_i01r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Секция на петле, открывается от читального стола. Только не тяните за полку."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "f00c68e083cf3edc"
-show ilya ilya_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b99697183cbc5d8d"
+show ilya ilya_bg35_pair_tamara_clear_beat_i01r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "А след может быть от обычной уборки?"
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "c46f25b873e04d41"
-show tamara tamara_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "011f714e2eab6adb"
+show tamara tamara_bg35_pair_tamara_clear_beat_i01r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Может. Я открывала её раньше. Не скажу по пыли, вчера это было или неделю назад."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "f00c68e083cf3edc"
-show ilya ilya_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b99697183cbc5d8d"
+show ilya ilya_bg35_pair_tamara_clear_beat_i01r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда это направление поиска, не дата и не имя."
 set trace = true
 set niche_known = true
@@ -6309,11 +6461,11 @@ scene s18_after
 goto s19
 
 scene s19
-if last_pose == "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+if last_pose == "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
-if last_pose == "f00c68e083cf3edc"
-show ilya ilya_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "b99697183cbc5d8d"
+show ilya ilya_bg35_pair_tamara_clear_beat_i01r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 # 19. Светлая пыль
 if route_night -> r19
@@ -6340,87 +6492,87 @@ if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "37fd20b3e55f3a76"
+show ilya ilya_bg234_study_conversation_beat_i03_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "На рукаве и сзади светлый налёт. Вы сегодня что-то переносили?"
 if background_slot != "BG60_arkady_group556_8f0dcf1a"
 set background_slot = "BG60_arkady_group556_8f0dcf1a"
 bg BG60_arkady_group556_8f0dcf1a
 end
-set last_pose = "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "3cbcf8c824f3fc1e"
+show arkady arkady_bg60_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Старые книги. За ними вечно пыль. Отдам вместе с остальными вещами, когда можно будет выехать."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Пока попрошу оставить пиджак здесь до приезда сотрудника. Я не могу определить происхождение этого налёта на глаз."
 if background_slot != "BG60_arkady_group556_8f0dcf1a"
 set background_slot = "BG60_arkady_group556_8f0dcf1a"
 bg BG60_arkady_group556_8f0dcf1a
 end
-set last_pose = "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "3cbcf8c824f3fc1e"
+show arkady arkady_bg60_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Оставлю. Только не объявляйте его анализом."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Я не пытаюсь задержать все ваши вещи. Просто после чистки уже нельзя будет посмотреть, что было на ткани."
 if background_slot != "BG60_arkady_group556_8f0dcf1a"
 set background_slot = "BG60_arkady_group556_8f0dcf1a"
 bg BG60_arkady_group556_8f0dcf1a
 end
-set last_pose = "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "3cbcf8c824f3fc1e"
+show arkady arkady_bg60_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Понимаю. Хотя неприятно каждый раз слышать, что обычное действие теперь может помешать расследованию."
 "Пиджак висит боком. При комнатном свете налёт едва заметен; стоит мне переместиться к окну, и светлые полосы становятся отчётливее. На спине они шире, чем на рукаве. Это легко принять за готовый рисунок движения, если очень хочется его увидеть."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Вы заметили пыль, когда снимали?"
 if background_slot != "BG60_arkady_group556_8f0dcf1a"
 set background_slot = "BG60_arkady_group556_8f0dcf1a"
 bg BG60_arkady_group556_8f0dcf1a
 end
-set last_pose = "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "3cbcf8c824f3fc1e"
+show arkady arkady_bg60_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Тамара заметила бы раньше. Я только увидел, что надо почистить. После старых полок такое бывает."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Могу посмотреть на сами полки?"
 if background_slot != "BG60_arkady_group556_8f0dcf1a"
 set background_slot = "BG60_arkady_group556_8f0dcf1a"
 bg BG60_arkady_group556_8f0dcf1a
 end
-set last_pose = "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "3cbcf8c824f3fc1e"
+show arkady arkady_bg60_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Конечно. Только не вытряхивай книги ради сравнения. Они этого не заслужили."
 "В другой день я улыбнулся бы. Сейчас слышу, как легко дружеский тон начинает казаться способом отвести вопрос, если уже настроился искать уклонение. Но подозрение в тоне ещё ничего не объясняет. Я не беру образец, не тру рукав платком и не изображаю работу, которой делать не умею."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "37fd20b3e55f3a76"
+show ilya ilya_bg234_study_conversation_beat_i03_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Посмотрю, где такой налёт вообще встречается. На этом пока остановлюсь."
 if background_slot != "BG60_arkady_group556_8f0dcf1a"
 set background_slot = "BG60_arkady_group556_8f0dcf1a"
 bg BG60_arkady_group556_8f0dcf1a
 end
-set last_pose = "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "3cbcf8c824f3fc1e"
+show arkady arkady_bg60_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Договорились."
 set last_pose = ""
 hide all
@@ -6458,73 +6610,73 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "d2e06d16b77722e5"
-show ilya ilya_bg35_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2d1cf6c9088ac2a3"
+show ilya ilya_bg35_pair_sofya_i02_beat_i03r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Сотрудник ещё не выехал. Есть время на один аккуратный поиск. Можно проверить саму секцию шкафа или сначала сузить место по габариту свёртка."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "1fc9fb2bb76aa673"
-show sofya sofya_bg35_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2e118ae0913a2ed4"
+show sofya sofya_bg35_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Ничего тяжёлого не двигаем. Если механизм сопротивляется — останавливаемся."
 "В библиотеке светлее, чем было вечером. На нижней полке видны выцветшие корешки, у кресла — след, где ножка несколько раз проходила по одному месту. Здесь хочется задержаться просто так, не ради проверки. Мне жаль, что я впервые внимательно смотрю на комнату именно сейчас."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "d2e06d16b77722e5"
-show ilya ilya_bg35_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "c4e0e132c6e39655"
+show ilya ilya_bg35_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Представлял, как посижу здесь с альбомом. Пока только перемещаюсь между чужими вопросами."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "1fc9fb2bb76aa673"
-show sofya sofya_bg35_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "fe683f18031ec9d9"
+show sofya sofya_bg35_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Посидеть можно и сейчас. Секцию шкафа лучше открывать человеку, который не спешит доказать, что у него всё получилось."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "d2e06d16b77722e5"
-show ilya ilya_bg35_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6a5fe36685eccb4e"
+show ilya ilya_bg35_pair_sofya_i02_beat_i01r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Это настолько заметно?"
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "1fc9fb2bb76aa673"
-show sofya sofya_bg35_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2e118ae0913a2ed4"
+show sofya sofya_bg35_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Вы уже дважды посмотрели на часы. А за это время даже не подошли к ручке."
 "Я убираю часы из поля зрения. За окном вода медленно стекает с тяжёлой ветки, и тень на полу перестаёт дрожать. Комната не торопится вместе со мной. От этого легче увидеть, где заканчивается мебель и начинается стена."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "d2e06d16b77722e5"
-show ilya ilya_bg35_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6a5fe36685eccb4e"
+show ilya ilya_bg35_pair_sofya_i02_beat_i01r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Не хочется заставить людей снова ждать и ничего не найти."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "1fc9fb2bb76aa673"
-show sofya sofya_bg35_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "fe683f18031ec9d9"
+show sofya sofya_bg35_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Найти только то, что действительно есть, — уже нормальный результат. Даже если это просто пустое место."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "d2e06d16b77722e5"
-show ilya ilya_bg35_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2d1cf6c9088ac2a3"
+show ilya ilya_bg35_pair_sofya_i02_beat_i03r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Хорошо. Тогда не будем изображать перестановку всего шкафа."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "1fc9fb2bb76aa673"
-show sofya sofya_bg35_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "fe683f18031ec9d9"
+show sofya sofya_bg35_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "И не будем тянуть за полки. Они рассчитаны на книги, а не на вашу уверенность."
 "Мы освобождаем подход к читальному столу. Софья кладёт под рукой чистую прокладку, но не раскрывает её: сначала надо понять, понадобится ли опора вообще. Есть два способа продолжить. Проверить саму секцию сейчас или сначала сопоставить доступные размеры и признаки, чтобы не открывать мебель наугад."
 if vera_private
@@ -6565,8 +6717,8 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "166e95e3f3655825"
-show ilya ilya_bg36_pair_sofya_i02_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "12e65be872fe54b6"
+show ilya ilya_bg36_pair_sofya_i02_beat_s03l_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Здесь свёрток. Плоский, в тёмной ткани."
 set last_pose = ""
 hide all
@@ -6592,22 +6744,22 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "61f5135a1f3f73e0"
-show ilya ilya_bg36_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f50fd735dbfc3d7b"
+show ilya ilya_bg36_pair_sofya_i02_beat_i01r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Это он. Та же рама, тот же портрет. Кто его сюда принёс, ещё нужно понять."
 if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "07590beb3225194e"
-show sofya sofya_bg36_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "373d50c1ba0ec30e"
+show sofya sofya_bg36_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Подождите. Не тяните за тот угол, который уже освободили. Сначала найдём опору снизу."
 if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "61f5135a1f3f73e0"
-show ilya ilya_bg36_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f50fd735dbfc3d7b"
+show ilya ilya_bg36_pair_sofya_i02_beat_i01r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Вижу. Оставляю как лежит."
 "После первого узнавания хочется сразу достать портрет и показать всем, что он действительно здесь. Софья просит не торопиться, и приходится снова стать человеком, который внимательно смотрит на раму, а не на собственное облегчение. Мы проверяем, за что можно безопасно взяться, и пока ничего не перемещаем."
 set found = true
@@ -6643,8 +6795,8 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "166e95e3f3655825"
-show ilya ilya_bg36_pair_sofya_i02_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "12e65be872fe54b6"
+show ilya ilya_bg36_pair_sofya_i02_beat_s03l_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Габарит совпал не только на бумаге. В нише действительно лежит свёрток."
 set last_pose = ""
 hide all
@@ -6670,8 +6822,8 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "61f5135a1f3f73e0"
-show ilya ilya_bg36_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f50fd735dbfc3d7b"
+show ilya ilya_bg36_pair_sofya_i02_beat_i01r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Нашёл. Кто принёс его сюда, теперь придётся установить отдельно."
 set found = true
 set niche_known = true
@@ -6691,15 +6843,15 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "d2e06d16b77722e5"
-show ilya ilya_bg35_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6a5fe36685eccb4e"
+show ilya ilya_bg35_pair_sofya_i02_beat_i01r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "По этим данным я могу только предположить несколько подходящих мест. Этого мало, чтобы выбрать одно. Сейчас поиск по схеме не дал результата."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "1fc9fb2bb76aa673"
-show sofya sofya_bg35_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "fe683f18031ec9d9"
+show sofya sofya_bg35_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Тогда сохраните макет как предположение. К самой секции ещё можно вернуться, если останется время."
 "Я складываю макет. Секцию мы так и не открыли. Если останется время, я вернусь к шкафу и проверю его напрямую."
 set found = false
@@ -6719,8 +6871,8 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "bf96793e8b8a34c1"
-show vera vera_bg35_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "922350bc0caf34de"
+show vera vera_bg35_pair_vera_i01_beat_v02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Стойте у стола. Когда дверца пойдёт на вас, придержите её. Она останавливается у ручки соседнего шкафа."
 set last_pose = ""
 hide all
@@ -6758,15 +6910,15 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "3819671dd44d7173"
-show vera vera_bg36_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ceff8405c3794f88"
+show vera vera_bg36_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Вот где он весь день был. И мы ели в соседней комнате."
 if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "e32579f50ed1a23d"
-show ilya ilya_bg36_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "c7661210e9173ed6"
+show ilya ilya_bg36_pair_vera_i01_beat_i02r_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Я запишу место и то, что мы оба видели. Вы хотели бы сами сказать Аркадию?"
 if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
@@ -6786,15 +6938,15 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "15d213265e9667e1"
-show vera vera_bg36_return_with_host_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "06f7495c8d3c7383"
+show vera vera_bg36_return_with_host_beat_v02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Аркадий, когда ты ночью заходил в библиотеку, за чем?"
 if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "c624fdf0fb12c7ea"
-show arkady arkady_bg36_return_with_host_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "256d801d30785ef1"
+show arkady arkady_bg36_return_with_host_beat_a02r_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 arkady: "За «Садами старой усадьбы». За чем же ещё?"
 if background_slot != "BG233_ilya_group500"
 set background_slot = "BG233_ilya_group500"
@@ -6807,8 +6959,8 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "c624fdf0fb12c7ea"
-show arkady arkady_bg36_return_with_host_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "df47fb616604e671"
+show arkady arkady_bg36_return_with_host_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 arkady: "Да. А зачем вы отодвинули стол?"
 "Вера отходит, чтобы он увидел открытую секцию. Я записываю точный ответ рядом с находкой. Проверить, где той ночью был названный альбом, ещё предстоит."
 set found = true
@@ -6818,14 +6970,14 @@ set claim = true
 goto s20_after
 
 scene s20_after
-if last_pose == "1fc9fb2bb76aa673"
-show sofya sofya_bg35_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "df47fb616604e671"
+show arkady arkady_bg36_return_with_host_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "61f5135a1f3f73e0"
-show ilya ilya_bg36_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "f50fd735dbfc3d7b"
+show ilya ilya_bg36_pair_sofya_i02_beat_i01r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "c624fdf0fb12c7ea"
-show arkady arkady_bg36_return_with_host_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "fe683f18031ec9d9"
+show sofya sofya_bg35_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 "Я выпрямляюсь и замечаю, что слишком долго держал плечи напряжёнными. Софья убирает с прохода край бумаги, чтобы никто не наступил. Из холла спрашивают, можно ли пройти к шкафу за оставленной книгой."
 set detail_shot = false
@@ -6833,8 +6985,8 @@ if background_slot != "BG233_ilya_group500"
 set background_slot = "BG233_ilya_group500"
 bg BG233_ilya_group500
 end
-set last_pose = "cfd8bf037f3e202c"
-show ilya ilya_bg233_library_solo_i02_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "2422236d04fa4171"
+show ilya ilya_bg233_library_solo_i02_beat_i03r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 ilya: "Подождите немного, пожалуйста. Сначала закончим здесь, чтобы потом не восстанавливать, кто к чему подходил."
 "В ответ слышится короткое «хорошо». Никто не требует немедленного рассказа. У меня появляется редкая возможность спокойно закончить действие, не объясняя каждую секунду всем комнатам сразу."
 goto s21
@@ -7189,8 +7341,8 @@ if book_room == "BG60_ilya_group500_8f0dcf1a"
 bg BG60_ilya_group500_8f0dcf1a
 end
 end
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -7198,8 +7350,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 menu plain
 choice "Сверить вещи и документы" -> s22
@@ -7207,8 +7359,8 @@ choice "Сопоставить рассказы по отдельности" -> 
 choice "Открыть блокнот" -> review_s21
 end
 scene start_witnesses
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -7216,8 +7368,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 set route_witnesses = true
 goto s22
@@ -7228,8 +7380,8 @@ set journal_back = false
 goto journal_0
 
 scene s22
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -7237,8 +7389,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 # 22. Книга с единственным посвящением
 if route_witnesses -> r22
@@ -7359,15 +7511,15 @@ if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "37fd20b3e55f3a76"
+show ilya ilya_bg234_study_conversation_beat_i03_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Вчера вы одолжили мне «Сады старой усадьбы». У вас есть второй экземпляр?"
 if background_slot != "BG60_arkady_group556_8f0dcf1a"
 set background_slot = "BG60_arkady_group556_8f0dcf1a"
 bg BG60_arkady_group556_8f0dcf1a
 end
-set last_pose = "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "202c0ee9aa51c62b"
+show arkady arkady_bg60_study_conversation_beat_a02_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Нет. Один. С надписью на форзаце. А что?"
 set last_pose = ""
 hide all
@@ -7384,15 +7536,15 @@ if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Я восстанавливаю ночную последовательность. За чем вы заходили в библиотеку?"
 if background_slot != "BG60_arkady_group556_8f0dcf1a"
 set background_slot = "BG60_arkady_group556_8f0dcf1a"
 bg BG60_arkady_group556_8f0dcf1a
 end
-set last_pose = "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "3cbcf8c824f3fc1e"
+show arkady arkady_bg60_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "За этим альбомом. Не нашёл и вернулся. Видимо, забыл, что уже отдал тебе."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
@@ -7422,6 +7574,12 @@ end
 set last_pose = "8159d9d7fb1196bc"
 show ilya ilya_bg203_single_reverse_bg13_i02_sad pos=center focusx=0.4780000 focusy=0.5818824 scale=1.2823529
 ilya: "Нужно не стать человеком, которого начинают избегать в собственном доме."
+if background_slot != "BG203_ilya_group443"
+set background_slot = "BG203_ilya_group443"
+bg BG203_ilya_group443
+end
+set last_pose = "8159d9d7fb1196bc"
+show ilya ilya_bg203_single_reverse_bg13_i02_sad pos=center focusx=0.4780000 focusy=0.5818824 scale=1.2823529
 "Я спускаюсь, закрыв блокнот. Следующему собеседнику лучше сначала увидеть меня, а не раскрытую страницу со своим именем."
 goto h22
 
@@ -7446,14 +7604,14 @@ ilya: "Ещё один разговор проведём отдельно. По�
 goto s23
 
 scene s23
-if last_pose == "11b89f2880b25956"
-show tamara tamara_bg13_tamara_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
-end
-if last_pose == "2ab48f20b053b208"
-show ilya ilya_bg13_nikita_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
-end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
+if last_pose == "9513ebd6b3148195"
+show tamara tamara_bg13_tamara_walk_beat_i01r_t05l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+end
+if last_pose == "a4e4320ef3beb730"
+show ilya ilya_bg13_nikita_walk_beat_i01r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 # 23. Свидетель — не готовый вывод
 if route_witnesses -> r23
@@ -7494,8 +7652,8 @@ if background_slot != "BG228_nikita_group492"
 set background_slot = "BG228_nikita_group492"
 bg BG228_nikita_group492
 end
-set last_pose = "383bd805dae2b1ed"
-show nikita nikita_bg228_single_reverse_bg14_n03_sad pos=center focusx=0.4580000 focusy=0.5769412 scale=1.3647059
+set last_pose = "be7bc5c47aff23b8"
+show nikita nikita_bg228_single_reverse_bg14_n05_sad pos=center focusx=0.4580000 focusy=0.5769412 scale=1.3647059
 nikita: "Сумку закрою. Но не уеду молча."
 if background_slot != "BG225_tamara_waist"
 set background_slot = "BG225_tamara_waist"
@@ -7941,8 +8099,8 @@ if book_room == "BG60_ilya_group500_8f0dcf1a"
 bg BG60_ilya_group500_8f0dcf1a
 end
 end
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -7950,8 +8108,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 menu plain
 choice "Задать последний вопрос" -> s27
@@ -8313,8 +8471,8 @@ if book_room == "BG60_ilya_group500_8f0dcf1a"
 bg BG60_ilya_group500_8f0dcf1a
 end
 end
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -8322,8 +8480,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 menu plain title="С кем поговорить?"
 choice "Аркадий" -> s27_arkady
@@ -8339,8 +8497,8 @@ set journal_presenting = false
 set journal_back = false
 goto journal_0
 scene s27_arkady
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -8348,8 +8506,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 menu plain title="Какую деталь уточнить?"
 choice "Уточнить, о каком альбоме шла речь" -> s27B
@@ -8515,8 +8673,8 @@ set claim = true
 set book_checked = true
 goto s28
 scene s27A
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -8524,8 +8682,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 set detail_shot = false
 set portrait_camera = conversation_slot
@@ -8698,8 +8856,8 @@ end
 set denial = true
 goto s28
 scene s27_vera
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -8707,8 +8865,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 menu plain title="Какую деталь уточнить?"
 choice "Пройти от лестницы до консоли" -> s27_vera_path
@@ -8734,15 +8892,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 vera: "Вошла через холл. Положила записку на столик. Вышла. Вернулась минут через десять, потому что передумала. Портрет тогда ещё был на стене."
 if vera_seen==true
@@ -8752,15 +8910,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "В холле мы действительно встретились. Но я не видел, из какой двери вы вышли, и не видел портрет. Моя встреча подтверждает только ваше присутствие в холле."
 end
@@ -8771,15 +8929,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Независимого наблюдения именно вашего входа у меня нет. Проход возможен, но время и вид портрета пока подтверждены только вашим рассказом."
 if written
@@ -8787,15 +8945,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 vera: "Тамара могла видеть записку. Не меня возле рамы."
 if written
@@ -8803,15 +8961,15 @@ if background_slot != "BG220_tamara_group539_table_moved"
 set background_slot = "BG220_tamara_group539_table_moved"
 bg BG220_tamara_group539_table_moved
 end
-set last_pose = "4f7a34b9089ec8fd"
-show tamara tamara_bg220_threshold_t01_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+set last_pose = "b20a301fd606cb64"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 else
 if background_slot != "BG220_tamara_group539"
 set background_slot = "BG220_tamara_group539"
 bg BG220_tamara_group539
 end
-set last_pose = "12de71dfd5a5900b"
-show tamara tamara_bg220_threshold_t01_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+set last_pose = "a898feec04459e58"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 end
 tamara: "Бумага на столике ночью была. Я не читала и не трогала. Когда именно её забрали, не знаю."
 if written
@@ -8819,15 +8977,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Значит, существование записки на столике подтверждено. А ночное алиби — нет."
 end
@@ -8962,22 +9120,22 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "f6e06e682934c73a"
-show ilya ilya_bg35_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "810825312fcfe55e"
+show ilya ilya_bg35_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "План объясняет предполагаемое место. Но знание ниши не говорит, кто пользовался ею ночью."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "bf96793e8b8a34c1"
-show vera vera_bg35_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4be4c405384cb543"
+show vera vera_bg35_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Именно. Я не единственный человек, который живёт в этом доме."
 set plan = true
 set niche_known = true
 goto s28
 scene s27_nikita
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -8985,8 +9143,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 menu plain title="Какую деталь уточнить?"
 choice "Сверить переписку о цене" -> s27_nikita_buyer
@@ -9009,8 +9167,8 @@ if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "fc337f5d751ddbb3"
-show ilya ilya_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "53886f44a50e2aae"
+show ilya ilya_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Переписка подтверждает интерес к другой работе. Но ты не мог продавать и её без владельца."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
@@ -9023,15 +9181,15 @@ if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "fc337f5d751ddbb3"
-show ilya ilya_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "53886f44a50e2aae"
+show ilya ilya_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Первое мы проверили. Второе пока твоя версия."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "58e2bdba74d4abdd"
-show nikita nikita_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "34eca64f01859984"
+show nikita nikita_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Согласен. Если решишь проверять вечер, я отвечу отдельно."
 set buyer_checked = true
 set nikita_help = true
@@ -9051,43 +9209,43 @@ if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "fc337f5d751ddbb3"
-show ilya ilya_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "53886f44a50e2aae"
+show ilya ilya_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Хочу отдельную запись того, что ты видел. Не подгоняй её под найденное или ненайденное."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "58e2bdba74d4abdd"
-show nikita nikita_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "34eca64f01859984"
+show nikita nikita_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "У библиотеки был дядя. Я видел лицо, когда он ответил. У него был плоский тёмный свёрток. Внутри могло быть что угодно подходящего размера."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "fc337f5d751ddbb3"
-show ilya ilya_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "53886f44a50e2aae"
+show ilya ilya_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Фраза про альбом была его ответом тебе?"
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "58e2bdba74d4abdd"
-show nikita nikita_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "34eca64f01859984"
+show nikita nikita_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Да. «За альбомом зашёл. Не сейчас, утром поговорим». Слово «портрет» я не слышал."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "fc337f5d751ddbb3"
-show ilya ilya_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "53886f44a50e2aae"
+show ilya ilya_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Прочитай запись. Её задача — сохранить твоё наблюдение, и отделить его от моих догадок."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "58e2bdba74d4abdd"
-show nikita nikita_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "34eca64f01859984"
+show nikita nikita_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Так верно. Если я уже рассказывал, это тот же случай, а не ещё один перенос."
 set bundle = true
 set bundle_recorded = true
@@ -9095,8 +9253,8 @@ set album_hearsay = true
 set nikita_help = true
 goto s28
 scene s27_sofya
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -9104,8 +9262,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 menu plain title="Какую деталь уточнить?"
 choice "Посмотреть исходный рабочий снимок" -> s27_sofya_photo
@@ -9128,8 +9286,8 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Я сфотографировала раму с этого ракурса, чтобы сохранить расположение креплений. Время, когда портрет сняли со стены, по фотографии установить нельзя."
 set photo_seen = true
 goto s28
@@ -9149,8 +9307,8 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ef12197468c8db44"
+show sofya sofya_bg30_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Полного заказа нет. Вот исходный ответ мастерской: ждут согласия. Даже перевозчик указан как возможный, не назначенный."
 if restoration_refusal==true
 set detail_shot = false
@@ -9158,8 +9316,8 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "И это соответствует вчерашнему письменному запрету на снятие. Подготовительный расчёт проверен, разрешённый вывоз — нет."
 end
 if restoration_refusal==false
@@ -9168,15 +9326,15 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Документы подтверждают предварительную подготовку. Из того, что окончательного заказа нет, не следует, что никто не мог действовать самовольно."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Верно. Но из наличия бумаги тоже не следует, что ночью приехала машина."
 end
 set materials_checked = true
@@ -9184,8 +9342,8 @@ set restoration_checked = true
 set sofia_help = true
 goto s28
 scene s27_tamara
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -9193,8 +9351,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 menu plain title="Какую деталь уточнить?"
 choice "Посмотреть лоскут из корзины" -> s27_tamara_cloth
@@ -9239,11 +9397,11 @@ if conversation_slot == "BG58"
 set last_pose = "c819239324142dbc"
 show tamara tamara_bg58_study_solo_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 elif conversation_slot == "BG74" || conversation_slot == "BG78" || conversation_slot == "BG79"
-set last_pose = "78e1959792c86e2d"
-show tamara tamara_bg89_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b2e98c1c37322dac"
+show tamara tamara_bg89_solo_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG87"
-set last_pose = "d2dfe1b755175dc4"
-show tamara t04_normal_full_cool_day_wr_reverse pos=center focusx=0.477500 focusy=0.311765 scale=1.411765
+set last_pose = "e3974547fd5ad4f4"
+show tamara t04_normal_full_cool_day_wr_reverse pos=center focusx=0.476080 focusy=0.270177 scale=1.327934
 end
 tamara: "Я положила его в корзину до разговора о пропаже. Откуда он взялся, сказать не могу."
 set cloth_scrap = true
@@ -9263,15 +9421,15 @@ if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "49de93b79ec45901"
-show ilya ilya_bg234_study_conversation_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "78a4b1db95f50e44"
+show ilya ilya_bg234_study_conversation_beat_i03_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "После осмотра сундука вы не обязаны мне доверять. Но я должен исправить способ разговора: расскажите только то, что видели сами. Вы прочитаете запись до того, как я кому-то её покажу."
 if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Тогда без слов «вы должны были заметить». Я не следила за хозяином. Я выполняла просьбу."
 end
 if tamara_help==true
@@ -9280,8 +9438,8 @@ if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "4d1306517d32df26"
+show tamara tamara_bg66_study_conversation_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Давайте ещё раз по порядку, чтобы вы не соединили разные дела в одно."
 end
 set detail_shot = false
@@ -9289,36 +9447,36 @@ if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "После полуночи Аркадий Сергеевич попросил покрывало с дивана. Я принесла. Передала в руки у кабинета. На часах было 00:25, я посмотрела перед тем, как идти собирать чашки."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Вы узнаёте человека по встрече и разговору, а не предполагаете, кому вещь предназначалась?"
 if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Конечно. Он поблагодарил и сказал, что дальше сам. Но я не видела, чтобы он заворачивал в него портрет."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "37fd20b3e55f3a76"
+show ilya ilya_bg234_study_conversation_beat_i03_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Обрывок, который вы убрали, точно от этого покрывала?"
 if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Не знаю. Я этого не говорила."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
@@ -9334,26 +9492,26 @@ set tamara_help = true
 goto s28
 
 scene s28
-if last_pose == "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "12de71dfd5a5900b"
-show tamara tamara_bg220_threshold_t01_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+if last_pose == "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "4f7a34b9089ec8fd"
-show tamara tamara_bg220_threshold_t01_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "34eca64f01859984"
+show nikita nikita_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
-if last_pose == "58e2bdba74d4abdd"
-show nikita nikita_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "4be4c405384cb543"
+show vera vera_bg35_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
+end
+if last_pose == "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
@@ -9361,14 +9519,11 @@ end
 if last_pose == "6af85c21df1533fa"
 show arkady arkady_bg91_solo_normal pos=center focusx=0.5000000 focusy=0.5956471 scale=1.2588235
 end
-if last_pose == "715c5638e004cbc1"
-show ilya ilya_bg30_pair_sofya_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "6f003bf770236906"
+show ilya ilya_bg30_pair_sofya_i02_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "78e1959792c86e2d"
-show tamara tamara_bg89_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
-if last_pose == "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "8fe62f6e7c26d99f"
 show arkady a01_normal_full_cool_day_wr_reverse pos=center focusx=0.442500 focusy=0.311765 scale=1.411765
@@ -9376,23 +9531,20 @@ end
 if last_pose == "9cb773db07399741"
 show arkady a01_sad_full_cool_day_wr_reverse pos=center focusx=0.442500 focusy=0.311765 scale=1.411765
 end
-if last_pose == "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "a898feec04459e58"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 end
-if last_pose == "bf96793e8b8a34c1"
-show vera vera_bg35_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "b20a301fd606cb64"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+end
+if last_pose == "b2e98c1c37322dac"
+show tamara tamara_bg89_solo_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "c819239324142dbc"
 show tamara tamara_bg58_study_solo_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
-if last_pose == "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
 if last_pose == "ceb467a5813f923e"
 show arkady arkady_bg91_solo_angry pos=center focusx=0.5000000 focusy=0.5956471 scale=1.2588235
-end
-if last_pose == "d2dfe1b755175dc4"
-show tamara t04_normal_full_cool_day_wr_reverse pos=center focusx=0.477500 focusy=0.311765 scale=1.411765
 end
 if last_pose == "d2f04b2e623e732a"
 show arkady a03_angry_full_cool_day_wr_reverse pos=center focusx=0.442500 focusy=0.311765 scale=1.411765
@@ -9400,11 +9552,20 @@ end
 if last_pose == "d5ae84caf457f503"
 show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
 if last_pose == "e251fbaf0fded022"
 show arkady arkady_bg91_solo_sad pos=center focusx=0.5000000 focusy=0.5956471 scale=1.2588235
+end
+if last_pose == "e3974547fd5ad4f4"
+show tamara t04_normal_full_cool_day_wr_reverse pos=center focusx=0.476080 focusy=0.270177 scale=1.327934
+end
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
+if last_pose == "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
+if last_pose == "ef12197468c8db44"
+show sofya sofya_bg30_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 # 28. Куда вернуть вещь
 if found && (route_stories || route_night || route_witnesses) -> future
@@ -9423,8 +9584,8 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "d6fadf858fd6be49"
-show vera vera_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4430dd25020faae7"
+show vera vera_bg219_gallery_final_beat_v02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Что бы сейчас ни выяснилось, решение опять сведётся к тому, чтобы повесить всё как было?"
 if background_slot != "BG21_arkady_group410"
 set background_slot = "BG21_arkady_group410"
@@ -9437,29 +9598,29 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "c10b72480d6b5c7d"
-show ilya ilya_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8aebfabb5f60cf5f"
+show ilya ilya_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Сейчас время отделить её от вопроса о пропаже."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "d6fadf858fd6be49"
-show vera vera_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "431278cc1f45b3db"
+show vera vera_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Меня больше всего пугает слово «как раньше». Оно звучит так, будто всё остальное можно просто отменить."
 if background_slot != "BG21_arkady_group410"
 set background_slot = "BG21_arkady_group410"
 bg BG21_arkady_group410
 end
-set last_pose = "8237fd23b85cbe5b"
-show arkady arkady_bg21_gallery_solo_normal pos=center focusx=0.4990530 focusy=0.5882353 scale=1.1764706
+set last_pose = "0901765322ecc77c"
+show arkady arkady_bg21_gallery_solo_beat_a01r_normal pos=center focusx=0.4990530 focusy=0.5882353 scale=1.1764706
 arkady: "Я не говорил, что нужно всё отменить."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "ddc0088030ccde04"
-show vera vera_bg219_gallery_final_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0454de8b02063d7a"
+show vera vera_bg219_gallery_final_beat_v02l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Ты сказал, что сейчас не время. Это я уже слышала вчера."
 "Они стоят перед одной стеной, но смотрят в разные места. Вера — на свободный простенок. Аркадий — на крепления. Я начинаю понимать, как легко одному человеку говорить о комнате, а другому отвечать о памяти и считать, что предмет разговора у них общий."
 if written
@@ -9467,30 +9628,30 @@ if background_slot != "BG220_sofya_group458_table_moved"
 set background_slot = "BG220_sofya_group458_table_moved"
 bg BG220_sofya_group458_table_moved
 end
-set last_pose = "a4b28257089acb88"
-show sofya sofya_bg220_gallery_solo_normal_table_moved pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
+set last_pose = "2f3a426c9a77099e"
+show sofya sofya_bg220_gallery_solo_beat_s03r_normal_table_moved pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
 else
 if background_slot != "BG220_sofya_group458"
 set background_slot = "BG220_sofya_group458"
 bg BG220_sofya_group458
 end
-set last_pose = "0fab6b925de34a5a"
-show sofya sofya_bg220_gallery_solo_normal pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
+set last_pose = "1e653a27237d6742"
+show sofya sofya_bg220_gallery_solo_beat_s03r_normal pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
 end
 sofya: "Технически решение можно отложить. Ничего не требует срочно использовать эти крючки прямо сейчас."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "c10b72480d6b5c7d"
-show ilya ilya_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8aebfabb5f60cf5f"
+show ilya ilya_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "А вы, Вера, хотите, чтобы я участвовал в решении?"
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "d6fadf858fd6be49"
-show vera vera_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "431278cc1f45b3db"
+show vera vera_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Хочу, чтобы вы не объявляли его уже принятым. Этого достаточно."
 "Ответ застаёт меня врасплох. За день я привык, что людям нужно от меня действие: проверить, записать, позвать другого. Здесь от меня требуется вовремя остановиться. Но есть и соблазн закончить видимой переменой: вернуть привычный вид и считать, что хотя бы комната приведена в порядок."
 if background_slot != "BG21_arkady_group410"
@@ -9504,8 +9665,8 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "c10b72480d6b5c7d"
-show ilya ilya_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8aebfabb5f60cf5f"
+show ilya ilya_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда надо решить только то, что делать сейчас. Не всю вашу дальнейшую жизнь."
 menu plain
 choice "Сохранить нынешнее положение и оставить место для совместного решения" -> s28A
@@ -9513,8 +9674,8 @@ choice "Подготовить возвращение прежней разве�
 end
 
 scene s28A
-if last_pose == "c10b72480d6b5c7d"
-show ilya ilya_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "8aebfabb5f60cf5f"
+show ilya ilya_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if found==true
 set detail_shot = false
@@ -9522,23 +9683,23 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "c10b72480d6b5c7d"
-show ilya ilya_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8aebfabb5f60cf5f"
+show ilya ilya_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Не станем переносить портрет до фиксации находки и осмотра специалистом. А после вы оба решите, где он будет. Установить факт — не значит выбрать вам стену."
 if written
 if background_slot != "BG220_sofya_group458_table_moved"
 set background_slot = "BG220_sofya_group458_table_moved"
 bg BG220_sofya_group458_table_moved
 end
-set last_pose = "a4b28257089acb88"
-show sofya sofya_bg220_gallery_solo_normal_table_moved pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
+set last_pose = "2f3a426c9a77099e"
+show sofya sofya_bg220_gallery_solo_beat_s03r_normal_table_moved pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
 else
 if background_slot != "BG220_sofya_group458"
 set background_slot = "BG220_sofya_group458"
 bg BG220_sofya_group458
 end
-set last_pose = "0fab6b925de34a5a"
-show sofya sofya_bg220_gallery_solo_normal pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
+set last_pose = "1e653a27237d6742"
+show sofya sofya_bg220_gallery_solo_beat_s03r_normal pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
 end
 sofya: "Оставлю раму на безопасной опоре и подготовлю рекомендацию. Решение о развеске не входит в мою работу."
 end
@@ -9548,15 +9709,15 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "c10b72480d6b5c7d"
-show ilya ilya_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8aebfabb5f60cf5f"
+show ilya ilya_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Не будем ничего перевешивать вместо пропавшего до завершения осмотра. А вопрос о будущей стене оставим вам обоим, без моего решения за вас."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "d6fadf858fd6be49"
-show vera vera_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "431278cc1f45b3db"
+show vera vera_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Спасибо. Я хотя бы хочу участвовать в этом разговоре."
 end
 set detail_shot = false
@@ -9564,38 +9725,38 @@ if background_slot != "BG21_arkady_group410"
 set background_slot = "BG21_arkady_group410"
 bg BG21_arkady_group410
 end
-set last_pose = "8237fd23b85cbe5b"
-show arkady arkady_bg21_gallery_solo_normal pos=center focusx=0.4990530 focusy=0.5882353 scale=1.1764706
+set last_pose = "0901765322ecc77c"
+show arkady arkady_bg21_gallery_solo_beat_a01r_normal pos=center focusx=0.4990530 focusy=0.5882353 scale=1.1764706
 arkady: "Участвовать… Да. Я всё время слышал другое слово."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "c10b72480d6b5c7d"
-show ilya ilya_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8aebfabb5f60cf5f"
+show ilya ilya_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда не буду добавлять к нему своё."
 set tact = tact + 1
 set joint_place = true
 goto s28_after
 
 scene s28B
-if last_pose == "c10b72480d6b5c7d"
-show ilya ilya_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "8aebfabb5f60cf5f"
+show ilya ilya_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 set detail_shot = false
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "c10b72480d6b5c7d"
-show ilya ilya_bg219_gallery_final_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8aebfabb5f60cf5f"
+show ilya ilya_bg219_gallery_final_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Сначала восстановим прежний порядок. Портрет должен вернуться сюда; о переносе будете говорить после этого."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "6f40e780e5f8fe58"
-show vera vera_bg219_gallery_final_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "15d99206a9c1b68a"
+show vera vera_bg219_gallery_final_beat_v02l_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "«Должен»? Вы приехали разбираться с пропажей. Кто дал вам право снова решить за меня?"
 if found==true
 set detail_shot = false
@@ -9604,15 +9765,15 @@ if background_slot != "BG220_sofya_group458_table_moved"
 set background_slot = "BG220_sofya_group458_table_moved"
 bg BG220_sofya_group458_table_moved
 end
-set last_pose = "a4b28257089acb88"
-show sofya sofya_bg220_gallery_solo_normal_table_moved pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
+set last_pose = "2f3a426c9a77099e"
+show sofya sofya_bg220_gallery_solo_beat_s03r_normal_table_moved pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
 else
 if background_slot != "BG220_sofya_group458"
 set background_slot = "BG220_sofya_group458"
 bg BG220_sofya_group458
 end
-set last_pose = "0fab6b925de34a5a"
-show sofya sofya_bg220_gallery_solo_normal pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
+set last_pose = "1e653a27237d6742"
+show sofya sofya_bg220_gallery_solo_beat_s03r_normal pos=center focusx=0.4949329 focusy=0.5897059 scale=1.2058824
 end
 sofya: "До документирования я в любом случае раму не переношу. Могу подготовить чистое место у стены, но не распоряжение семье."
 end
@@ -9622,8 +9783,8 @@ if background_slot != "BG21_arkady_group410"
 set background_slot = "BG21_arkady_group410"
 bg BG21_arkady_group410
 end
-set last_pose = "8237fd23b85cbe5b"
-show arkady arkady_bg21_gallery_solo_normal pos=center focusx=0.4990530 focusy=0.5882353 scale=1.1764706
+set last_pose = "0901765322ecc77c"
+show arkady arkady_bg21_gallery_solo_beat_a01r_normal pos=center focusx=0.4990530 focusy=0.5882353 scale=1.1764706
 arkady: "Пока и возвращать нечего. Но требование я услышал."
 end
 set detail_shot = false
@@ -9631,15 +9792,15 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "6ebaea2b4645cec9"
-show ilya ilya_bg219_gallery_final_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "610573dbd430aa6b"
+show ilya ilya_bg219_gallery_final_beat_v01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Запишу это как своё предложение, не как согласие всех."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "ddc0088030ccde04"
-show vera vera_bg219_gallery_final_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0454de8b02063d7a"
+show vera vera_bg219_gallery_final_beat_v02l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Желательно было сделать это до слова «должен»."
 set joint_place = false
 goto s28_after
@@ -9668,72 +9829,72 @@ if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
 bg BG81_shared
 end
-set last_pose = "691a785010de35a3"
-show ilya ilya_bg81_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "905687317c972416"
+show ilya ilya_bg81_public_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 "Я оставляю блокнот раскрытым перед собой и поворачиваюсь к остальным."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
 bg BG81_shared
 end
-set last_pose = "691a785010de35a3"
-show ilya ilya_bg81_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "905687317c972416"
+show ilya ilya_bg81_public_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Я могу назвать версию и объяснить основания. Могу также сказать, что не установил виновного. Но окончательное обвинение — уже не пробный вопрос."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "59d2c21c740ec2a7"
-show nikita nikita_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "bbd415fb3c616f2c"
+show nikita nikita_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Ты сначала всё расскажешь или сразу назовёшь имя?"
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
 bg BG81_shared
 end
-set last_pose = "691a785010de35a3"
-show ilya ilya_bg81_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "905687317c972416"
+show ilya ilya_bg81_public_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Сначала скажу, к какому решению пришёл. Потом объясню основания. Если не пришёл — так и скажу."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "42c54344617bcbac"
-show sofya sofya_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a4d0b677f14859c5"
+show sofya sofya_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "И, пожалуйста, отделите мои слова от того, что они вам подсказали."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
 bg BG81_shared
 end
-set last_pose = "691a785010de35a3"
-show ilya ilya_bg81_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "905687317c972416"
+show ilya ilya_bg81_public_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Да. Это касается каждого."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "054df42cfef40283"
-show tamara tamara_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "66a19ceedec576c9"
+show tamara tamara_bg89_public_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Если я услышу не то, что говорила, можно будет поправить?"
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
 bg BG81_shared
 end
-set last_pose = "691a785010de35a3"
-show ilya ilya_bg81_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "905687317c972416"
+show ilya ilya_bg81_public_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Нужно будет."
 "Аркадий смотрит на пустое место перед собой. Вера держит ладонь на сложенной салфетке. Никита несколько раз начинает отодвигать чашку и возвращает обратно. Никто не похож на человека, которому хочется ещё раз повторить утро. Но желание закончить не может стать доводом против одного из них."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
 bg BG81_shared
 end
-set last_pose = "336ab46b31ded28d"
-show vera vera_bg81_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "7fc3a891bb528a64"
+show vera vera_bg81_public_beat_i04pocket_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Только не говорите, что это было нужно для нашей же пользы. Нам здесь самим жить после разговора."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
 bg BG81_shared
 end
-set last_pose = "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Не скажу."
 "Я ещё могу попросить одного человека пройти со мной в кабинет. Могу назвать обвинение здесь. Могу отказаться объявлять виновного. Любой из этих вариантов будет уже поступком перед людьми, а не стрелкой в блокноте."
 "Выбор завершит расследование. Можно вернуться к записи фактов; новые проверки уже закрыты."
@@ -9783,8 +9944,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "c1af2dcd360c05a0"
-show nikita nikita_bg13_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "ae0729623b699f5b"
+show nikita nikita_bg13_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Если понадобится поговорить про ночь, найдёшь меня у лестницы. Переписку я покажу тебе отдельно."
 set key_seen = true
 set nikita_help = true
@@ -9823,53 +9984,53 @@ if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "f8780fd51505a3b9"
+show tamara tamara_bg58_study_conversation_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Сундук оставался у входа. Я ходила между столовой и кабинетом. Если хотите, покажу, в каком порядке."
 menu plain
 choice "Попросить показать путь с бельём" -> r10A
 choice "Уточнить, когда Тамара заметила обрывок ткани" -> r10B
 end
 scene r10A
-if last_pose == "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+if last_pose == "f8780fd51505a3b9"
+show tamara tamara_bg58_study_conversation_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 set detail_shot = false
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Сначала отнесла чашки. Бельё убрала сюда. Дальше из кабинета видно только часть холла."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Порядок записал. Содержимое сундука здесь мы не проверили."
 set tamara_help = true
 set tamara_route = true
 goto s11
 scene r10B
-if last_pose == "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+if last_pose == "f8780fd51505a3b9"
+show tamara tamara_bg58_study_conversation_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 set detail_shot = false
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "ba8ff841b233c13a"
-show tamara tamara_bg58_study_conversation_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "f3505da88b9ed715"
+show tamara tamara_bg58_study_conversation_beat_t05_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Уже утром. Я смела его в корзину. Решила, что старый мусор от упаковки. Когда увидела пустую стену, вспомнила о нём."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Я пока знаю место и ваш рассказ. Сам лоскут нужно посмотреть отдельно."
 set tamara_help = true
 goto s11
@@ -10038,8 +10199,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "81007e4ee2510aae"
-show ilya ilya_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "3b1fa9f5ab18b0b0"
+show ilya ilya_bg13_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Отмечу только место встречи, если видел вас там сам. Ваш путь до консоли записан с ваших слов."
 set vera_route = true
 goto s14
@@ -10078,16 +10239,16 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4ae66131c62303a4"
-show nikita nikita_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "180c3c57db88d78b"
+show nikita nikita_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "До библиотеки я дошёл не сразу. Если хочешь проверить, где я мог увидеть лицо, начнём с двери."
 menu plain
 choice "Восстановить, откуда Никита видел лицо" -> r16A
 choice "Сверить, о какой картине говорил покупатель" -> r16B
 end
 scene r16A
-if last_pose == "4ae66131c62303a4"
-show nikita nikita_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "180c3c57db88d78b"
+show nikita nikita_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if night_replayed
 set last_pose = ""
@@ -10103,8 +10264,8 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "605f67e3d2553ddc"
-show ilya ilya_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2cb917e40c44afbd"
+show ilya ilya_bg35_pair_nikita_i01_beat_i05r_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Встань на первую отметку. Я буду говорить от шкафа. Если меня слышно, подними руку."
 "Руку он поднимает сразу. Когда я выхожу к столу, он просит меня остановиться. Делаю шаг назад, и лицо снова уходит из его поля зрения."
 set last_pose = ""
@@ -10126,22 +10287,22 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Отсюда мог быть виден край рамы?"
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "В руках у него было что-то тёмное и плоское. Всё. Если бы я видел раму, я бы тебе так и сказал."
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда так и запишу. Узнал Аркадия у стола, увидел свёрток. Время разговора и содержимое свёртка остаются неизвестны."
 "Никита читает запись и ставит рядом свои инициалы. Отдельная строка про щелчок остаётся на предыдущей странице. Он просит её ему не приписывать."
 set bundle = true
@@ -10162,15 +10323,15 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4b232b60e40fbf19"
-show ilya ilya_bg35_pair_nikita_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a54e8f6bd22c4347"
+show ilya ilya_bg35_pair_nikita_i01_beat_i03r_n01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Хочу записать твой рассказ отдельно. Скажи, что видел сам. Ты сможешь прочитать запись и исправить её."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4ae66131c62303a4"
-show nikita nikita_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "180c3c57db88d78b"
+show nikita nikita_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Тогда давай здесь. И не пиши, что я видел портрет. Не видел."
 end
 if nikita_help==true
@@ -10179,8 +10340,8 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4ae66131c62303a4"
-show nikita nikita_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "180c3c57db88d78b"
+show nikita nikita_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Покажу, где стоял. Только сразу: я видел свёрток, а не полотно под тканью."
 end
 set last_pose = ""
@@ -10195,22 +10356,22 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Я был у дверного косяка. Дядя повернулся ко мне. Свет шёл от стола, лицо было видно. Держал плоскую вещь примерно от пояса до груди. Я спросил о разговоре, он сказал про альбом и попросил вернуться утром."
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Рама могла помещаться внутри. Но форму углов ты видел?"
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Нет. Ткань закрывала края. И я не знаю, куда он положил свёрток после того, как я ушёл."
 if time_anchor==true
 set detail_shot = false
@@ -10218,8 +10379,8 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Моя запись фиксирует щелчок в 00:40. Она не даёт точного времени твоего разговора, но позволяет не путать его с утренним шумом."
 end
 if time_anchor==false
@@ -10228,15 +10389,15 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Точной минуты у нас нет. Оставим «после полуночи, до того, как дом затих». Не будем изображать минутную точность."
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Так и было. Дай прочитать."
 "Никита читает запись, вычёркивает слово «картина» и оставляет «плоский свёрток». Я сохраняю исправление."
 end
@@ -10262,8 +10423,8 @@ if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "fc337f5d751ddbb3"
-show ilya ilya_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "53886f44a50e2aae"
+show ilya ilya_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Переписка подтверждает интерес к другой работе. Но ты не мог продавать и её без владельца."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
@@ -10276,15 +10437,15 @@ if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "fc337f5d751ddbb3"
-show ilya ilya_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "53886f44a50e2aae"
+show ilya ilya_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Первое мы проверили. Второе пока твоя версия."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "58e2bdba74d4abdd"
-show nikita nikita_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "34eca64f01859984"
+show nikita nikita_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Согласен. Если решишь проверять вечер, я отвечу отдельно."
 set buyer_checked = true
 set nikita_help = true
@@ -10336,15 +10497,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 vera: "Вошла через холл. Положила записку на столик. Вышла. Вернулась минут через десять, потому что передумала. Портрет тогда ещё был на стене."
 if vera_seen==true
@@ -10354,15 +10515,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "В холле мы действительно встретились. Но я не видел, из какой двери вы вышли, и не видел портрет. Моя встреча подтверждает только ваше присутствие в холле."
 end
@@ -10373,15 +10534,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Независимого наблюдения именно вашего входа у меня нет. Проход возможен, но время и вид портрета пока подтверждены только вашим рассказом."
 if written
@@ -10389,15 +10550,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "8b92ee157f722e87"
-show vera vera_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "67185d5a45a8dfe3"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "c8e7c1e572f9936d"
-show vera vera_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "1f4a1ebf4f9faf81"
+show vera vera_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 vera: "Тамара могла видеть записку. Не меня возле рамы."
 if written
@@ -10405,15 +10566,15 @@ if background_slot != "BG220_tamara_group539_table_moved"
 set background_slot = "BG220_tamara_group539_table_moved"
 bg BG220_tamara_group539_table_moved
 end
-set last_pose = "4f7a34b9089ec8fd"
-show tamara tamara_bg220_threshold_t01_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+set last_pose = "b20a301fd606cb64"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal_table_moved pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 else
 if background_slot != "BG220_tamara_group539"
 set background_slot = "BG220_tamara_group539"
 bg BG220_tamara_group539
 end
-set last_pose = "12de71dfd5a5900b"
-show tamara tamara_bg220_threshold_t01_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
+set last_pose = "a898feec04459e58"
+show tamara tamara_bg220_threshold_t01_beat_t04r_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 end
 tamara: "Бумага на столике ночью была. Я не читала и не трогала. Когда именно её забрали, не знаю."
 if written
@@ -10421,15 +10582,15 @@ if background_slot != "BG220_shared_table_moved"
 set background_slot = "BG220_shared_table_moved"
 bg BG220_shared_table_moved
 end
-set last_pose = "50e46a6467c9247d"
-show ilya ilya_bg220_pair_vera_i01_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ebf44670ab2a00ad"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal_table_moved pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 else
 if background_slot != "BG220_shared"
 set background_slot = "BG220_shared"
 bg BG220_shared
 end
-set last_pose = "0bc423549af862cf"
-show ilya ilya_bg220_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "08466759ec77cd99"
+show ilya ilya_bg220_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 ilya: "Значит, существование записки на столике подтверждено. А ночное алиби — нет."
 end
@@ -10450,8 +10611,8 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "3ff3643808021942"
-show vera vera_bg13_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "b38a1164618340cf"
+show vera vera_bg13_pair_vera_i01_beat_v02l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 vera: "Вот почему мне трудно отвечать за то, чего я даже не могла видеть."
 set vera_route = true
 goto s18
@@ -10468,8 +10629,8 @@ if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Порядок домашних дел ещё помню. Минуты у каждой двери восстановить не смогу."
 menu plain
 choice "Уточнить рассказ Тамары о покрывале" -> r18A
@@ -10490,22 +10651,22 @@ if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "В двадцать пять минут первого Аркадий Сергеевич попросил старое покрывало. Я посмотрела на часы, потому что собиралась ложиться. Взяла здесь и передала ему в руки у кабинета."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "37fd20b3e55f3a76"
+show ilya ilya_bg234_study_conversation_beat_i03_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Не положили где-то по его просьбе — передали лично?"
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Лично. Он сказал: «Спасибо, дальше я сам». Куда потом понёс, не видела."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
@@ -10521,15 +10682,15 @@ if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "ba8ff841b233c13a"
-show tamara tamara_bg58_study_conversation_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "f3505da88b9ed715"
+show tamara tamara_bg58_study_conversation_beat_t05_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Про порядок работы покажу. А кто что просил ночью, после сцены с сундуком пересказывать не хочу. Потом окажется, что это я предложила спрятать картину."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Не стану записывать догадку вместо вашего показания. Если вернёмся к этому, сначала объясню, как отделю ваши слова от вывода."
 end
 set detail_shot = false
@@ -10537,15 +10698,15 @@ if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "А мусор можно осмотреть?"
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Утренняя корзина осталась. Маленький старый лоскут там, вместе с обычной бумагой. Я не могу доказать, от какой он вещи."
 set last_pose = ""
 hide all
@@ -10569,23 +10730,23 @@ set cleaning_seen = true
 set cloth_scrap = true
 goto s19
 scene r18B
-if last_pose == "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+if last_pose == "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 set detail_shot = false
 if background_slot != "BG58_tamara_group556_8f0dcf1a"
 set background_slot = "BG58_tamara_group556_8f0dcf1a"
 bg BG58_tamara_group556_8f0dcf1a
 end
-set last_pose = "9860ac7c5ff02445"
-show tamara tamara_bg58_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a317b83c06621b60"
+show tamara tamara_bg58_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Ключ Никите отдала я. Аркадий Сергеевич просил в среду. Больше за ключом не следила."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Кто его выдал, теперь записано отдельно. Где ключ был этой ночью, из этого не следует."
 goto s19
 scene r19
@@ -10604,23 +10765,23 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "2ee8037c23ec9462"
-show ilya ilya_bg13_night_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "22f76e5f1b3b8eb4"
+show ilya ilya_bg13_night_walk_beat_i03r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Ты будешь идти один. Я останусь там, где тебе впервые захотелось обернуться. Что лучше попробовать сначала?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "6410142476b32eaa"
-show nikita nikita_bg13_night_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f60fe0b384d0133c"
+show nikita nikita_bg13_night_walk_beat_i01r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Или сам встань у перил, или закрой дверь и послушай. У тебя сейчас две свободные руки. У меня тогда в одной был телефон, и я не смотрел поверх него всю дорогу."
 menu plain
 choice "Проверить вид от нижней ступени" -> reconstructionA
 choice "Разделить щелчок и шаги за дверью" -> reconstructionB
 end
 scene reconstructionA
-if last_pose == "6410142476b32eaa"
-show nikita nikita_bg13_night_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "f60fe0b384d0133c"
+show nikita nikita_bg13_night_walk_beat_i01r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 "Никита кладёт телефон на перила экраном вниз и становится у двери. Я вижу его левое плечо и руку. Он делает шаг за косяк. Рука исчезает, хотя я всё ещё вижу воротник. Стоит мне наклониться, и получается совсем другая картина."
 set detail_shot = false
@@ -10628,21 +10789,21 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "2ee8037c23ec9462"
-show ilya ilya_bg13_night_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "db8595d63c651663"
+show ilya ilya_bg13_night_walk_beat_i01r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Стой так. Если я поставлю здесь точку, завтра кто-нибудь решит, что я знаю, где именно стояли твои ноги. Лучше проведу полосу шириной в ступеньку."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "6410142476b32eaa"
-show nikita nikita_bg13_night_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "f60fe0b384d0133c"
+show nikita nikita_bg13_night_walk_beat_i01r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "На следующей схеме дай мне карандаш. Я сам отмечу, где пришлось поднять голову."
 set tested_view = true
 goto r19_notes
 scene reconstructionB
-if last_pose == "6410142476b32eaa"
-show nikita nikita_bg13_night_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "f60fe0b384d0133c"
+show nikita nikita_bg13_night_walk_beat_i01r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 "Никита берётся за ручку. Первый раз я слышу латунную защёлку, второй раз только его шаг по ковру. Оказывается, во второй раз он вообще не закрыл дверь. Я стоял к ней спиной и успел сам придумать привычный порядок звуков."
 set detail_shot = false
@@ -10650,15 +10811,15 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "2ee8037c23ec9462"
-show ilya ilya_bg13_night_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "22f76e5f1b3b8eb4"
+show ilya ilya_bg13_night_walk_beat_i03r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Давай я отвернусь ещё раз, а ты ничего не объясняй до конца."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "6410142476b32eaa"
-show nikita nikita_bg13_night_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "e1b4f9768e8d003f"
+show nikita nikita_bg13_night_walk_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Тогда я начну с паузы. Посмотрим, не впишешь ли ты шаг туда, где я просто стоял."
 "Я оставляю в строке пробел. Дневной опыт помогает сформулировать вопрос о слышимости, но не восстанавливает ночное положение двери."
 set tested_sound = true
@@ -10717,15 +10878,15 @@ if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "37fd20b3e55f3a76"
+show ilya ilya_bg234_study_conversation_beat_i03_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "На домашней фотографии кабинета это то покрывало, которое лежало здесь вечером?"
 if background_slot != "BG60_arkady_group556_8f0dcf1a"
 set background_slot = "BG60_arkady_group556_8f0dcf1a"
 bg BG60_arkady_group556_8f0dcf1a
 end
-set last_pose = "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "3cbcf8c824f3fc1e"
+show arkady arkady_bg60_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Да. Старое, с заплатой. Его все знают. Пользоваться могли домашние."
 if found==true
 set last_pose = ""
@@ -10775,8 +10936,8 @@ if conversation_slot == "BG36"
 set last_pose = "f34d4e3dabbba812"
 show ilya ilya_bg36_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG60"
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 ilya: "Пока могу записать лишь обычное место хранения. Где покрывало сейчас, осмотр ещё не установил."
 end
@@ -10810,8 +10971,8 @@ bg BG35_ilya_group500
 end
 end
 if conversation_slot == "BG31" || conversation_slot == "BG35"
-set last_pose = "010c14c8e0965912"
-show ilya ilya_bg35_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "4eef6c8c501b6c3c"
+show ilya ilya_bg35_library_solo_i03_beat_i02r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 end
 ilya: "Сам способ открыть шкаф не называет человека. Оставлю в блокноте устройство и место."
 set niche_access = true
@@ -10890,8 +11051,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "78e1959792c86e2d"
-show tamara tamara_bg89_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b2e98c1c37322dac"
+show tamara tamara_bg89_solo_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Я помню, что чашки убрала до того, как пошла в кабинет. На часы у дверей не смотрела."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -10916,15 +11077,15 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4b232b60e40fbf19"
-show ilya ilya_bg35_pair_nikita_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a54e8f6bd22c4347"
+show ilya ilya_bg35_pair_nikita_i01_beat_i03r_n01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Хочу записать твой рассказ отдельно. Скажи, что видел сам. Ты сможешь прочитать запись и исправить её."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4ae66131c62303a4"
-show nikita nikita_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "180c3c57db88d78b"
+show nikita nikita_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Тогда давай здесь. И не пиши, что я видел портрет. Не видел."
 end
 if nikita_help==true
@@ -10933,8 +11094,8 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4ae66131c62303a4"
-show nikita nikita_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "180c3c57db88d78b"
+show nikita nikita_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Покажу, где стоял. Только сразу: я видел свёрток, а не полотно под тканью."
 end
 set last_pose = ""
@@ -10949,22 +11110,22 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Я был у дверного косяка. Дядя повернулся ко мне. Свет шёл от стола, лицо было видно. Держал плоскую вещь примерно от пояса до груди. Я спросил о разговоре, он сказал про альбом и попросил вернуться утром."
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Рама могла помещаться внутри. Но форму углов ты видел?"
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Нет. Ткань закрывала края. И я не знаю, куда он положил свёрток после того, как я ушёл."
 if time_anchor==true
 set detail_shot = false
@@ -10972,8 +11133,8 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Моя запись фиксирует щелчок в 00:40. Она не даёт точного времени твоего разговора, но позволяет не путать его с утренним шумом."
 end
 if time_anchor==false
@@ -10982,15 +11143,15 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Точной минуты у нас нет. Оставим «после полуночи, до того, как дом затих». Не будем изображать минутную точность."
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Так и было. Дай прочитать."
 "Никита читает запись, вычёркивает слово «картина» и оставляет «плоский свёрток». Я сохраняю исправление."
 end
@@ -11014,15 +11175,15 @@ if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "49de93b79ec45901"
-show ilya ilya_bg234_study_conversation_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "78a4b1db95f50e44"
+show ilya ilya_bg234_study_conversation_beat_i03_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "После осмотра сундука вы не обязаны мне доверять. Но я должен исправить способ разговора: расскажите только то, что видели сами. Вы прочитаете запись до того, как я кому-то её покажу."
 if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Тогда без слов «вы должны были заметить». Я не следила за хозяином. Я выполняла просьбу."
 end
 if tamara_help==true
@@ -11031,8 +11192,8 @@ if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "4d1306517d32df26"
+show tamara tamara_bg66_study_conversation_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Давайте ещё раз по порядку, чтобы вы не соединили разные дела в одно."
 end
 set detail_shot = false
@@ -11040,36 +11201,36 @@ if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "После полуночи Аркадий Сергеевич попросил покрывало с дивана. Я принесла. Передала в руки у кабинета. На часах было 00:25, я посмотрела перед тем, как идти собирать чашки."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Вы узнаёте человека по встрече и разговору, а не предполагаете, кому вещь предназначалась?"
 if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Конечно. Он поблагодарил и сказал, что дальше сам. Но я не видела, чтобы он заворачивал в него портрет."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "37fd20b3e55f3a76"
+show ilya ilya_bg234_study_conversation_beat_i03_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Обрывок, который вы убрали, точно от этого покрывала?"
 if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Не знаю. Я этого не говорила."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
@@ -11097,84 +11258,84 @@ if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "11b89f2880b25956"
-show tamara tamara_bg13_tamara_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "ecf9b4c881a5c5e3"
+show tamara tamara_bg13_tamara_walk_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 tamara: "Вы её сотрите, пока карандаш мягкий. Я ведь не обещала вам, что начала свои дела вместе с ним."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "8582e4c4ebde42eb"
-show ilya ilya_bg13_tamara_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "04af0c22e07ea195"
+show ilya ilya_bg13_tamara_walk_beat_i03r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Сотру. Можно уточнить одну вещь так, чтобы вам не пришлось угадывать, что мне рассказал другой человек?"
 menu plain
 choice "Уточнить, к какому действию относится слово „потом“" -> discrepancyA
 choice "Спросить Никиту, когда он впервые посмотрел на дверь" -> discrepancyB
 end
 scene discrepancyA
-if last_pose == "8582e4c4ebde42eb"
-show ilya ilya_bg13_tamara_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "04af0c22e07ea195"
+show ilya ilya_bg13_tamara_walk_beat_i03r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 set detail_shot = false
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "11b89f2880b25956"
-show tamara tamara_bg13_tamara_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "ecf9b4c881a5c5e3"
+show tamara tamara_bg13_tamara_walk_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 tamara: "Когда я сказала «потом», я имела в виду, что руки у меня уже были свободны. Чашки я отнесла. А сколько простояла на кухне, выполаскивая полотенце, не помню."
 "Она берёт блюдце в одну руку и пытается поднять другой поднос. Приходится сначала поставить блюдце. В этом простом движении порядок дел виден точнее, чем на моей первой схеме."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "8582e4c4ebde42eb"
-show ilya ilya_bg13_tamara_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "04af0c22e07ea195"
+show ilya ilya_bg13_tamara_walk_beat_i03r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Можно я прочитаю вашу строку без чужих фамилий?"
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "11b89f2880b25956"
-show tamara tamara_bg13_tamara_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "9513ebd6b3148195"
+show tamara tamara_bg13_tamara_walk_beat_i01r_t05l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 tamara: "Вот эту прочитайте. И оставьте место в конце, если я сама вспомню, куда положила полотенце."
 set read_tamara = true
 goto discrepancy_readback
 scene discrepancyB
-if last_pose == "8582e4c4ebde42eb"
-show ilya ilya_bg13_tamara_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "04af0c22e07ea195"
+show ilya ilya_bg13_tamara_walk_beat_i03r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 set detail_shot = false
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "9ef8dd5a02d530f0"
-show nikita nikita_bg13_nikita_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "95c373ff447c99f1"
+show nikita nikita_bg13_nikita_walk_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Я поднял голову, когда услышал ответ. А в твоей строке я уже смотрю туда до этого. Вот откуда у нас лишняя секунда."
 "Он просит дать ему ластик. Я отдаю карандаш целиком. Никита стирает только глагол «увидел», оставляя между двумя словами светлый след."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "9ef8dd5a02d530f0"
-show nikita nikita_bg13_nikita_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "df7e00c7877dae43"
+show nikita nikita_bg13_nikita_walk_beat_i01r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 nikita: "Напиши сначала «обернулся». Если я тогда что-нибудь и увидел краем глаза, сейчас уже не отделю это от того, что видел потом."
 if background_slot != "BG13_shared"
 set background_slot = "BG13_shared"
 bg BG13_shared
 end
-set last_pose = "2ab48f20b053b208"
-show ilya ilya_bg13_nikita_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+set last_pose = "a4e4320ef3beb730"
+show ilya ilya_bg13_nikita_walk_beat_i01r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 ilya: "Оставим две строки и твою поправку между ними. Ты сможешь прочитать её перед общим разговором."
 set read_nikita = true
 goto discrepancy_readback
 scene discrepancy_readback
-if last_pose == "11b89f2880b25956"
-show tamara tamara_bg13_tamara_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "9513ebd6b3148195"
+show tamara tamara_bg13_tamara_walk_beat_i01r_t05l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
-if last_pose == "2ab48f20b053b208"
-show ilya ilya_bg13_nikita_walk_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
+if last_pose == "a4e4320ef3beb730"
+show ilya ilya_bg13_nikita_walk_beat_i01r_n01l_normal pos=center focusx=0.5000000 focusy=0.5921360 scale=1.3064950
 end
 if read_tamara
 "Тамара просит зачитать строку с самого начала. Я читаю ей только её слова. Она кивает и возвращается к подносу."
@@ -11196,15 +11357,15 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "bf96793e8b8a34c1"
-show vera vera_bg35_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4be4c405384cb543"
+show vera vera_bg35_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Я столько говорила о месте для портрета, а теперь, когда мы его нашли, боюсь даже показать пальцем. Вдруг так и запишут: Вера решила за всех."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "f6e06e682934c73a"
-show ilya ilya_bg35_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "810825312fcfe55e"
+show ilya ilya_bg35_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Раму оставим там, где нашли. Мы можем посмотреть только место. Или я могу закрыть блокнот и выслушать, зачем оно было вам нужно."
 menu plain
 choice "Проверить свет на месте мольберта" -> futureA
@@ -11223,23 +11384,23 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "bf96793e8b8a34c1"
-show vera vera_bg35_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4be4c405384cb543"
+show vera vera_bg35_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Я встану у полки. Здесь легче поймать отблеск."
 "Вместо рамы беру чистый лист. Когда держу его вертикально у края стола, на нём видно резкое пятно от окна. Вера делает шаг вдоль полки. На листе остаётся ровный свет. Из этого места видно кресло, а дверная ручка шкафа остаётся свободна."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "bf96793e8b8a34c1"
-show vera vera_bg35_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "4be4c405384cb543"
+show vera vera_bg35_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Я думала только о том, чтобы подходили по своей воле. Про свет даже не спросила. Оставьте лист Софье, пусть посмотрит здесь в другой час."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "f6e06e682934c73a"
-show ilya ilya_bg35_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "810825312fcfe55e"
+show ilya ilya_bg35_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Подпишу, когда мы стояли у окна. Место ещё можно обсуждать."
 set light_note = true
 goto future_return
@@ -11256,30 +11417,33 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "07443521043e3f5f"
-show ilya ilya_bg35_pair_vera_i02_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "048235d49396ac25"
+show ilya ilya_bg35_pair_vera_i02_beat_i05rpocket_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Я уберу карандаш. Можно пройтись до двери."
 "Я завязываю тесёмку. Вера поворачивает книгу так, чтобы её снова можно было читать с кресла, и рассказывает, как Елена иногда оставляла между страницами два билета в кино. Билеты находили через неделю, когда вечер был давно пропущен. Приходилось идти на другой сеанс."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "79e965c2a5997297"
-show vera vera_bg35_pair_vera_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6617ed63fe0f7f1f"
+show vera vera_bg35_pair_vera_i01_beat_i05rpocket_v01lnormal_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Я хотела, чтобы в этой комнате можно было что-нибудь пропустить, а потом наверстать. В галерее всё уже как будто решено. Вы это тоже должны записать?"
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "f6e06e682934c73a"
-show ilya ilya_bg35_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "827abd3bec4970c3"
+show ilya ilya_bg35_pair_vera_i01_beat_i05rpocket_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Нет. Когда вернёмся, вы сами решите, говорить ли об этом Аркадию."
 "На этот раз она первой открывает дверь и ждёт меня у порога."
 set vera_confidence = true
 goto future_return
 scene future_return
-if last_pose == "f6e06e682934c73a"
-show ilya ilya_bg35_pair_vera_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "810825312fcfe55e"
+show ilya ilya_bg35_pair_vera_i01_beat_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
+if last_pose == "827abd3bec4970c3"
+show ilya ilya_bg35_pair_vera_i01_beat_i05rpocket_v01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if light_note
 "Я оставляю Софье датированный лист у лампы. Раму мы не трогали."
@@ -11300,8 +11464,8 @@ if background_slot != "BG35_ilya_group500"
 set background_slot = "BG35_ilya_group500"
 bg BG35_ilya_group500
 end
-set last_pose = "010c14c8e0965912"
-show ilya ilya_bg35_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "fcf49ae956c2b9e6"
+show ilya ilya_bg35_library_solo_i03_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 ilya: "Теперь проверю, о какой части ночи говорит вторая запись. Пересказывать один ответ другому не буду."
 if bundle_recorded==false && night_replayed==false
 if bundle_recorded==false && night_replayed
@@ -11396,8 +11560,8 @@ ilya: "Кто-то мог заметить входившего, даже есл
 set door_view = true
 goto s24
 scene r23_order
-if last_pose == "010c14c8e0965912"
-show ilya ilya_bg35_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+if last_pose == "fcf49ae956c2b9e6"
+show ilya ilya_bg35_library_solo_i03_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 end
 set detail_shot = false
 if background_slot != "BG35_shared"
@@ -11430,15 +11594,15 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4b232b60e40fbf19"
-show ilya ilya_bg35_pair_nikita_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a54e8f6bd22c4347"
+show ilya ilya_bg35_pair_nikita_i01_beat_i03r_n01l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Хочу записать твой рассказ отдельно. Скажи, что видел сам. Ты сможешь прочитать запись и исправить её."
 if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4ae66131c62303a4"
-show nikita nikita_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "180c3c57db88d78b"
+show nikita nikita_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Тогда давай здесь. И не пиши, что я видел портрет. Не видел."
 end
 if nikita_help==true
@@ -11447,8 +11611,8 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "4ae66131c62303a4"
-show nikita nikita_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "180c3c57db88d78b"
+show nikita nikita_bg35_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Покажу, где стоял. Только сразу: я видел свёрток, а не полотно под тканью."
 end
 set last_pose = ""
@@ -11463,22 +11627,22 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Я был у дверного косяка. Дядя повернулся ко мне. Свет шёл от стола, лицо было видно. Держал плоскую вещь примерно от пояса до груди. Я спросил о разговоре, он сказал про альбом и попросил вернуться утром."
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Рама могла помещаться внутри. Но форму углов ты видел?"
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Нет. Ткань закрывала края. И я не знаю, куда он положил свёрток после того, как я ушёл."
 if time_anchor==true
 set detail_shot = false
@@ -11486,8 +11650,8 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Моя запись фиксирует щелчок в 00:40. Она не даёт точного времени твоего разговора, но позволяет не путать его с утренним шумом."
 end
 if time_anchor==false
@@ -11496,15 +11660,15 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Точной минуты у нас нет. Оставим «после полуночи, до того, как дом затих». Не будем изображать минутную точность."
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Так и было. Дай прочитать."
 "Никита читает запись, вычёркивает слово «картина» и оставляет «плоский свёрток». Я сохраняю исправление."
 end
@@ -11528,15 +11692,15 @@ if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "49de93b79ec45901"
-show ilya ilya_bg234_study_conversation_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "78a4b1db95f50e44"
+show ilya ilya_bg234_study_conversation_beat_i03_sad pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "После осмотра сундука вы не обязаны мне доверять. Но я должен исправить способ разговора: расскажите только то, что видели сами. Вы прочитаете запись до того, как я кому-то её покажу."
 if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Тогда без слов «вы должны были заметить». Я не следила за хозяином. Я выполняла просьбу."
 end
 if tamara_help==true
@@ -11545,8 +11709,8 @@ if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "4d1306517d32df26"
+show tamara tamara_bg66_study_conversation_beat_t05_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Давайте ещё раз по порядку, чтобы вы не соединили разные дела в одно."
 end
 set detail_shot = false
@@ -11554,36 +11718,36 @@ if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "После полуночи Аркадий Сергеевич попросил покрывало с дивана. Я принесла. Передала в руки у кабинета. На часах было 00:25, я посмотрела перед тем, как идти собирать чашки."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Вы узнаёте человека по встрече и разговору, а не предполагаете, кому вещь предназначалась?"
 if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Конечно. Он поблагодарил и сказал, что дальше сам. Но я не видела, чтобы он заворачивал в него портрет."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "37fd20b3e55f3a76"
+show ilya ilya_bg234_study_conversation_beat_i03_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "Обрывок, который вы убрали, точно от этого покрывала?"
 if background_slot != "BG66_tamara_group556_8f0dcf1a"
 set background_slot = "BG66_tamara_group556_8f0dcf1a"
 bg BG66_tamara_group556_8f0dcf1a
 end
-set last_pose = "5f78ccd9d89c41eb"
-show tamara tamara_bg66_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "673565292edef59b"
+show tamara tamara_bg66_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 tamara: "Не знаю. Я этого не говорила."
 if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
@@ -11611,8 +11775,8 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "605f67e3d2553ddc"
-show ilya ilya_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2cb917e40c44afbd"
+show ilya ilya_bg35_pair_nikita_i01_beat_i05r_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Встань на первую отметку. Я буду говорить от шкафа. Если меня слышно, подними руку."
 "Руку он поднимает сразу. Когда я выхожу к столу, он просит меня остановиться. Делаю шаг назад, и лицо снова уходит из его поля зрения."
 set last_pose = ""
@@ -11634,22 +11798,22 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Отсюда мог быть виден край рамы?"
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "В руках у него было что-то тёмное и плоское. Всё. Если бы я видел раму, я бы тебе так и сказал."
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда так и запишу. Узнал Аркадия у стола, увидел свёрток. Время разговора и содержимое свёртка остаются неизвестны."
 "Никита читает запись и ставит рядом свои инициалы. Отдельная строка про щелчок остаётся на предыдущей странице. Он просит её ему не приписывать."
 set bundle = true
@@ -11657,26 +11821,29 @@ set bundle_recorded = true
 set nikita_help = true
 goto s24
 scene s24
-if last_pose == "010c14c8e0965912"
-show ilya ilya_bg35_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+if last_pose == "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+if last_pose == "3cbcf8c824f3fc1e"
+show arkady arkady_bg60_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+end
+if last_pose == "4eef6c8c501b6c3c"
+show ilya ilya_bg35_library_solo_i03_beat_i02r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+end
+if last_pose == "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 if last_pose == "74e5900e299c3025"
 show ilya ilya_bg35_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "a85d1031db8f7421"
 show tamara tamara_bg36_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "d5ae84caf457f503"
 show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
-end
-if last_pose == "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "f34d4e3dabbba812"
 show ilya ilya_bg36_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
@@ -11838,8 +12005,8 @@ if background_slot != "BG35_ilya_group500"
 set background_slot = "BG35_ilya_group500"
 bg BG35_ilya_group500
 end
-set last_pose = "010c14c8e0965912"
-show ilya ilya_bg35_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "fcf49ae956c2b9e6"
+show ilya ilya_bg35_library_solo_i03_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 ilya: "Успею ещё одно действие. Сверю то, чего пока не хватает в записях."
 if found && cover_match==false
 if bundle_recorded==false && night_replayed==false
@@ -12010,8 +12177,8 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "d2d7348737d66fda"
-show ilya ilya_bg36_pair_sofya_i01_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "9a808da6cb3cacbb"
+show ilya ilya_bg36_pair_sofya_i01_beat_s03l_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "В нише свёрток. Видны рама и тёмная ткань."
 set last_pose = ""
 hide all
@@ -12037,8 +12204,8 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "530eda5bcb6b7d33"
-show ilya ilya_bg36_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "d9b205ff1c6e227f"
+show ilya ilya_bg36_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Теперь могу записать фактическую находку. Время, когда её положили сюда, по виду ткани не установить."
 end
 if found==true
@@ -12057,8 +12224,8 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "530eda5bcb6b7d33"
-show ilya ilya_bg36_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "f6c48a6bb767d94b"
+show ilya ilya_bg36_pair_sofya_i01_beat_i02r_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Фиксирую место для передачи сотруднику. Предположений о руках, которые переносили раму, в эту запись не добавляю."
 end
 set last_pose = ""
@@ -12075,8 +12242,8 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "07590beb3225194e"
-show sofya sofya_bg36_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "373d50c1ba0ec30e"
+show sofya sofya_bg36_pair_sofya_i01_beat_s02l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "При визуальном осмотре свежих повреждений не видно. Поднять лучше вдвоём за раму. Если переносить сейчас не нужно, оставим на опоре."
 set found = true
 set finding_preserved = true
@@ -12097,43 +12264,43 @@ if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "fc337f5d751ddbb3"
-show ilya ilya_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "53886f44a50e2aae"
+show ilya ilya_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Хочу отдельную запись того, что ты видел. Не подгоняй её под найденное или ненайденное."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "58e2bdba74d4abdd"
-show nikita nikita_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "34eca64f01859984"
+show nikita nikita_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "У библиотеки был дядя. Я видел лицо, когда он ответил. У него был плоский тёмный свёрток. Внутри могло быть что угодно подходящего размера."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "fc337f5d751ddbb3"
-show ilya ilya_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "53886f44a50e2aae"
+show ilya ilya_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Фраза про альбом была его ответом тебе?"
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "58e2bdba74d4abdd"
-show nikita nikita_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "34eca64f01859984"
+show nikita nikita_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Да. «За альбомом зашёл. Не сейчас, утром поговорим». Слово «портрет» я не слышал."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "fc337f5d751ddbb3"
-show ilya ilya_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "53886f44a50e2aae"
+show ilya ilya_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Прочитай запись. Её задача — сохранить твоё наблюдение, и отделить его от моих догадок."
 if background_slot != "BG87_shared"
 set background_slot = "BG87_shared"
 bg BG87_shared
 end
-set last_pose = "58e2bdba74d4abdd"
-show nikita nikita_bg87_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "34eca64f01859984"
+show nikita nikita_bg87_pair_nikita_i01_beat_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Так верно. Если я уже рассказывал, это тот же случай, а не ещё один перенос."
 set bundle = true
 set bundle_recorded = true
@@ -12141,17 +12308,23 @@ set album_hearsay = true
 set nikita_help = true
 goto s25
 scene s24C
-if last_pose == "010c14c8e0965912"
-show ilya ilya_bg35_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+if last_pose == "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+if last_pose == "3cbcf8c824f3fc1e"
+show arkady arkady_bg60_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+end
+if last_pose == "4eef6c8c501b6c3c"
+show ilya ilya_bg35_library_solo_i03_beat_i02r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+end
+if last_pose == "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 if last_pose == "74e5900e299c3025"
 show ilya ilya_bg35_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "a85d1031db8f7421"
 show tamara tamara_bg36_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
@@ -12159,11 +12332,11 @@ end
 if last_pose == "d5ae84caf457f503"
 show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
-if last_pose == "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
-end
 if last_pose == "f34d4e3dabbba812"
 show ilya ilya_bg36_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+end
+if last_pose == "fcf49ae956c2b9e6"
+show ilya ilya_bg35_library_solo_i03_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 end
 set detail_shot = false
 set portrait_camera = conversation_slot
@@ -12222,23 +12395,23 @@ set last_pose = "1c73972f2054bbb9"
 show ilya ilya_bg220_threshold_i03_normal pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
 end
 elif conversation_slot == "BG31"
-set last_pose = "f00c68e083cf3edc"
-show ilya ilya_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b99697183cbc5d8d"
+show ilya ilya_bg35_pair_tamara_clear_beat_i01r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG35" || conversation_slot == "BG42"
-set last_pose = "010c14c8e0965912"
-show ilya ilya_bg35_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "fcf49ae956c2b9e6"
+show ilya ilya_bg35_library_solo_i03_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG36"
 set last_pose = "f34d4e3dabbba812"
 show ilya ilya_bg36_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG43"
-set last_pose = "800e36147c9f020c"
-show ilya ilya_bg43_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "f6846bc84793a48f"
+show ilya ilya_bg43_library_solo_i03_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG60"
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 elif conversation_slot == "BG66"
-set last_pose = "92f24e4846036550"
-show ilya ilya_bg66_study_solo_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "9ec08fbf5c8ebbf6"
+show ilya ilya_bg66_study_solo_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 ilya: "Прошу ещё один точный источник о вещи из кабинета. Не нужно говорить, где она оказалась потом, если вы этого не видели."
 set portrait_camera = conversation_slot
@@ -12297,8 +12470,8 @@ set last_pose = "b62cfa8643280ff0"
 show tamara tamara_bg220_threshold_t04_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 end
 elif conversation_slot == "BG31"
-set last_pose = "c46f25b873e04d41"
-show tamara tamara_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "011f714e2eab6adb"
+show tamara tamara_bg35_pair_tamara_clear_beat_i01r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG35" || conversation_slot == "BG42"
 set last_pose = "a95af59e9d257ba6"
 show tamara tamara_bg35_library_solo_t04_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
@@ -12309,8 +12482,8 @@ elif conversation_slot == "BG43"
 set last_pose = "e4429e66a3ac3d6c"
 show tamara tamara_bg43_library_solo_t04_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG60"
-set last_pose = "1c93ecbcca0105da"
-show tamara tamara_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "ec4293ebf7111453"
+show tamara tamara_bg60_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 elif conversation_slot == "BG66"
 set last_pose = "0cbc918193d2254c"
 show tamara tamara_bg66_study_solo_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
@@ -12372,23 +12545,23 @@ set last_pose = "1c73972f2054bbb9"
 show ilya ilya_bg220_threshold_i03_normal pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
 end
 elif conversation_slot == "BG31"
-set last_pose = "f00c68e083cf3edc"
-show ilya ilya_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b99697183cbc5d8d"
+show ilya ilya_bg35_pair_tamara_clear_beat_i01r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG35" || conversation_slot == "BG42"
-set last_pose = "010c14c8e0965912"
-show ilya ilya_bg35_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "fcf49ae956c2b9e6"
+show ilya ilya_bg35_library_solo_i03_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG36"
 set last_pose = "f34d4e3dabbba812"
 show ilya ilya_bg36_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG43"
-set last_pose = "800e36147c9f020c"
-show ilya ilya_bg43_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "f6846bc84793a48f"
+show ilya ilya_bg43_library_solo_i03_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG60"
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 elif conversation_slot == "BG66"
-set last_pose = "92f24e4846036550"
-show ilya ilya_bg66_study_solo_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "9ec08fbf5c8ebbf6"
+show ilya ilya_bg66_study_solo_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 ilya: "Получателя не перепутали?"
 set portrait_camera = conversation_slot
@@ -12447,8 +12620,8 @@ set last_pose = "b62cfa8643280ff0"
 show tamara tamara_bg220_threshold_t04_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 end
 elif conversation_slot == "BG31"
-set last_pose = "c46f25b873e04d41"
-show tamara tamara_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "011f714e2eab6adb"
+show tamara tamara_bg35_pair_tamara_clear_beat_i01r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG35" || conversation_slot == "BG42"
 set last_pose = "a95af59e9d257ba6"
 show tamara tamara_bg35_library_solo_t04_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
@@ -12459,8 +12632,8 @@ elif conversation_slot == "BG43"
 set last_pose = "e4429e66a3ac3d6c"
 show tamara tamara_bg43_library_solo_t04_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG60"
-set last_pose = "1c93ecbcca0105da"
-show tamara tamara_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "ec4293ebf7111453"
+show tamara tamara_bg60_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 elif conversation_slot == "BG66"
 set last_pose = "0cbc918193d2254c"
 show tamara tamara_bg66_study_solo_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
@@ -12534,23 +12707,23 @@ set last_pose = "1c73972f2054bbb9"
 show ilya ilya_bg220_threshold_i03_normal pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
 end
 elif conversation_slot == "BG31"
-set last_pose = "f00c68e083cf3edc"
-show ilya ilya_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b99697183cbc5d8d"
+show ilya ilya_bg35_pair_tamara_clear_beat_i01r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG35" || conversation_slot == "BG42"
-set last_pose = "010c14c8e0965912"
-show ilya ilya_bg35_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "fcf49ae956c2b9e6"
+show ilya ilya_bg35_library_solo_i03_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG36"
 set last_pose = "f34d4e3dabbba812"
 show ilya ilya_bg36_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG43"
-set last_pose = "800e36147c9f020c"
-show ilya ilya_bg43_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "f6846bc84793a48f"
+show ilya ilya_bg43_library_solo_i03_beat_i01r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG60"
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 elif conversation_slot == "BG66"
-set last_pose = "92f24e4846036550"
-show ilya ilya_bg66_study_solo_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "9ec08fbf5c8ebbf6"
+show ilya ilya_bg66_study_solo_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 ilya: "Прочитайте. Если в записи больше, чем вы можете подтвердить, исправим сейчас."
 set portrait_camera = conversation_slot
@@ -12609,8 +12782,8 @@ set last_pose = "b62cfa8643280ff0"
 show tamara tamara_bg220_threshold_t04_normal pos=center focusx=0.5046856 focusy=0.5891176 scale=1.1941176
 end
 elif conversation_slot == "BG31"
-set last_pose = "c46f25b873e04d41"
-show tamara tamara_bg35_pair_tamara_clear_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "011f714e2eab6adb"
+show tamara tamara_bg35_pair_tamara_clear_beat_i01r_t04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG35" || conversation_slot == "BG42"
 set last_pose = "a95af59e9d257ba6"
 show tamara tamara_bg35_library_solo_t04_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
@@ -12621,8 +12794,8 @@ elif conversation_slot == "BG43"
 set last_pose = "e4429e66a3ac3d6c"
 show tamara tamara_bg43_library_solo_t04_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG60"
-set last_pose = "1c93ecbcca0105da"
-show tamara tamara_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "ec4293ebf7111453"
+show tamara tamara_bg60_study_conversation_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 elif conversation_slot == "BG66"
 set last_pose = "0cbc918193d2254c"
 show tamara tamara_bg66_study_solo_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
@@ -12658,22 +12831,22 @@ if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "07590beb3225194e"
-show sofya sofya_bg36_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "7d668e9146b1dadf"
+show sofya sofya_bg36_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Прежде чем позовёте остальных, хочу прочитать, что именно вы напишете. Если рядом со снимком будет слово «снятие», завтра все решат, что я его тогда и сняла."
 if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "530eda5bcb6b7d33"
-show ilya ilya_bg36_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "d9b205ff1c6e227f"
+show ilya ilya_bg36_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Снимок помогает опознать раму. Время переноса и человека, который перенёс её, оставлю отдельно."
 if background_slot != "BG36_shared"
 set background_slot = "BG36_shared"
 bg BG36_shared
 end
-set last_pose = "07590beb3225194e"
-show sofya sofya_bg36_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "7d668e9146b1dadf"
+show sofya sofya_bg36_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Тогда подпишу осмотр. Вы сможете показать запись, если позже кто-то попросит вынести портрет и сфотографировать уже на столе."
 set finding_preserved = true
 set finding_recorded = true
@@ -12692,8 +12865,8 @@ if background_slot != "BG35_shared"
 set background_slot = "BG35_shared"
 bg BG35_shared
 end
-set last_pose = "605f67e3d2553ddc"
-show ilya ilya_bg35_pair_nikita_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "2cb917e40c44afbd"
+show ilya ilya_bg35_pair_nikita_i01_beat_i05r_n01l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Встань на первую отметку. Я буду говорить от шкафа. Если меня слышно, подними руку."
 "Руку он поднимает сразу. Когда я выхожу к столу, он просит меня остановиться. Делаю шаг назад, и лицо снова уходит из его поля зрения."
 set last_pose = ""
@@ -12715,22 +12888,22 @@ if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Отсюда мог быть виден край рамы?"
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "77bf098164902f3d"
-show nikita nikita_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0303b1072302f9da"
+show nikita nikita_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "В руках у него было что-то тёмное и плоское. Всё. Если бы я видел раму, я бы тебе так и сказал."
 if background_slot != "BG43_shared"
 set background_slot = "BG43_shared"
 bg BG43_shared
 end
-set last_pose = "e2eb1febf1c458d4"
-show ilya ilya_bg43_replay_door_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8e0ec39f12e903e1"
+show ilya ilya_bg43_replay_door_beat_n01r_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Тогда так и запишу. Узнал Аркадия у стола, увидел свёрток. Время разговора и содержимое свёртка остаются неизвестны."
 "Никита читает запись и ставит рядом свои инициалы. Отдельная строка про щелчок остаётся на предыдущей странице. Он просит её ему не приписывать."
 set bundle = true
@@ -12802,20 +12975,20 @@ set last_pose = "1c73972f2054bbb9"
 show ilya ilya_bg220_threshold_i03_normal pos=center focusx=0.4995662 focusy=0.5882353 scale=1.1764706
 end
 elif conversation_slot == "BG31" || conversation_slot == "BG35" || conversation_slot == "BG42"
-set last_pose = "010c14c8e0965912"
-show ilya ilya_bg35_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "4eef6c8c501b6c3c"
+show ilya ilya_bg35_library_solo_i03_beat_i02r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG36"
-set last_pose = "3a5d9e8c5e1222e9"
-show ilya ilya_bg36_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "30406032f10667a8"
+show ilya ilya_bg36_library_solo_i03_beat_i02r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG43"
-set last_pose = "800e36147c9f020c"
-show ilya ilya_bg43_library_solo_i03_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
+set last_pose = "14362f6e194effc3"
+show ilya ilya_bg43_library_solo_i03_beat_i02r_normal pos=center focusx=0.5000000 focusy=0.5914118 scale=1.2294118
 elif conversation_slot == "BG60"
-set last_pose = "17362c5193f6e845"
-show ilya ilya_bg60_study_solo_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "a81511eefbafc4f2"
+show ilya ilya_bg60_study_solo_beat_i02_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 elif conversation_slot == "BG66"
-set last_pose = "92f24e4846036550"
-show ilya ilya_bg66_study_solo_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "facb1feb01d68142"
+show ilya ilya_bg66_study_solo_beat_i02_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 ilya: "Сам способ открыть шкаф не называет человека. Оставлю в блокноте устройство и место."
 set niche_access = true
@@ -12835,15 +13008,15 @@ if background_slot != "BG234_ilya_group444"
 set background_slot = "BG234_ilya_group444"
 bg BG234_ilya_group444
 end
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "37fd20b3e55f3a76"
+show ilya ilya_bg234_study_conversation_beat_i03_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 ilya: "На домашней фотографии кабинета это то покрывало, которое лежало здесь вечером?"
 if background_slot != "BG60_arkady_group556_8f0dcf1a"
 set background_slot = "BG60_arkady_group556_8f0dcf1a"
 bg BG60_arkady_group556_8f0dcf1a
 end
-set last_pose = "1c14c5d7ce92801b"
-show arkady arkady_bg60_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "3cbcf8c824f3fc1e"
+show arkady arkady_bg60_study_conversation_beat_a01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 arkady: "Да. Старое, с заплатой. Его все знают. Пользоваться могли домашние."
 if found==true
 set last_pose = ""
@@ -12893,8 +13066,8 @@ if conversation_slot == "BG36"
 set last_pose = "f34d4e3dabbba812"
 show ilya ilya_bg36_pair_tamara_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 elif conversation_slot == "BG60"
-set last_pose = "d5ae84caf457f503"
-show ilya ilya_bg234_study_conversation_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
+set last_pose = "619e27157a1c7c99"
+show ilya ilya_bg234_study_conversation_beat_i01_normal pos=center focusx=0.5000000 focusy=0.5948235 scale=1.2705882
 end
 ilya: "Пока могу записать лишь обычное место хранения. Где покрывало сейчас, осмотр ещё не установил."
 end
@@ -13235,8 +13408,8 @@ if book_room == "BG60_ilya_group500_8f0dcf1a"
 bg BG60_ilya_group500_8f0dcf1a
 end
 end
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -13244,8 +13417,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 menu plain title="Кого вы считаете виновным?"
 choice "Аркадий" -> choose_arkady
@@ -15250,8 +15423,8 @@ if book_room == "BG60_ilya_group500_8f0dcf1a"
 bg BG60_ilya_group500_8f0dcf1a
 end
 end
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -15259,8 +15432,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 set proof = (take_found && (found) && take_claim && (claim) && take_book_checked && (book_checked) && take_bundle && (bundle) && take_album_hearsay == false && take_handover == false && take_denial == false && take_cover_match == false && take_key_seen == false && take_photo_seen == false && take_note_checked == false && take_chest_checked == false && take_dust_seen == false && take_time_anchor == false && take_vera_seen == false && take_buyer_checked == false && take_restoration_checked == false && take_tamara_route == false && take_vera_route == false && take_door_view == false && take_niche_access == false && take_cloth_scrap == false) || (take_found && (found) && take_claim && (claim) && take_book_checked && (book_checked) && take_handover && (handover) && take_cover_match && (cover_match) && take_album_hearsay == false && take_denial == false && take_bundle == false && take_key_seen == false && take_photo_seen == false && take_note_checked == false && take_chest_checked == false && take_dust_seen == false && take_time_anchor == false && take_vera_seen == false && take_buyer_checked == false && take_restoration_checked == false && take_tamara_route == false && take_vera_route == false && take_door_view == false && take_niche_access == false && take_cloth_scrap == false) || (take_found && (found) && take_handover && (handover) && take_denial && (denial) && take_bundle && (bundle) && take_cover_match && (cover_match) && take_claim == false && take_album_hearsay == false && take_book_checked == false && take_key_seen == false && take_photo_seen == false && take_note_checked == false && take_chest_checked == false && take_dust_seen == false && take_time_anchor == false && take_vera_seen == false && take_buyer_checked == false && take_restoration_checked == false && take_tamara_route == false && take_vera_route == false && take_door_view == false && take_niche_access == false && take_cloth_scrap == false)
 set argument_extra = (take_found && (found) && take_claim && (claim) && take_book_checked && (book_checked) && take_bundle && (bundle)) || (take_found && (found) && take_claim && (claim) && take_book_checked && (book_checked) && take_handover && (handover) && take_cover_match && (cover_match)) || (take_found && (found) && take_handover && (handover) && take_denial && (denial) && take_bundle && (bundle) && take_cover_match && (cover_match))
@@ -15276,8 +15449,8 @@ if suspect == "tamara" -> accuse_tamara
 goto final_menu
 
 scene accuse_private
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -15285,8 +15458,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 set detail_shot = false
 set portrait_camera = conversation_slot
@@ -15397,8 +15570,8 @@ if tact >= 2 -> E1
 goto private_bridge
 
 scene accuse_public
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -15406,8 +15579,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 set detail_shot = false
 set portrait_camera = conversation_slot
@@ -15506,8 +15679,8 @@ if proof == false -> E7
 goto E2
 
 scene accuse_vera
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -15515,8 +15688,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if private_accusation
 set last_pose = ""
@@ -15631,8 +15804,8 @@ end
 goto E3
 
 scene accuse_nikita
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -15640,8 +15813,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if private_accusation
 set last_pose = ""
@@ -15756,8 +15929,8 @@ end
 goto E4
 
 scene accuse_sofya
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -15765,8 +15938,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if private_accusation
 set last_pose = ""
@@ -15881,8 +16054,8 @@ end
 goto E5
 
 scene accuse_tamara
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -15890,8 +16063,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if private_accusation
 set last_pose = ""
@@ -16006,8 +16179,8 @@ end
 goto E6
 
 scene accuse_refuse
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -16015,8 +16188,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 set detail_shot = false
 set portrait_camera = conversation_slot
@@ -16261,8 +16434,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "c350c3c2400da102"
-show nikita nikita_bg89_public_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "c74a08d1db483608"
+show nikita nikita_bg89_public_beat_t04_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "А мне весь день было стыдно даже открыть сумку."
 if background_slot != "BG91_arkady_group500"
 set background_slot = "BG91_arkady_group500"
@@ -16275,15 +16448,15 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "42c54344617bcbac"
-show sofya sofya_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a4d0b677f14859c5"
+show sofya sofya_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Я передам документы как документы. Снимать для реставрации смогу только после нового письменного согласия."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "d73bce08ef6b2786"
-show tamara tamara_bg89_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "8b52f222efa0d9fb"
+show tamara tamara_bg89_public_beat_t01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "А мне не надо больше вспоминать, как я что-то «не так заметила»?"
 if background_slot != "BG91_arkady_group500"
 set background_slot = "BG91_arkady_group500"
@@ -16332,8 +16505,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "59d2c21c740ec2a7"
-show nikita nikita_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "bbd415fb3c616f2c"
+show nikita nikita_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Можно теперь говорить о деньгах не сегодня?"
 if background_slot != "BG91_arkady_group500"
 set background_slot = "BG91_arkady_group500"
@@ -16346,8 +16519,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "5be94a33df14590a"
-show nikita nikita_bg89_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0f5b72b67aef541b"
+show nikita nikita_bg89_public_beat_t04_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Постарайся. Потому что мне самому теперь будет трудно их не смешивать."
 "Софья закрывает папку, но не собирает её окончательно. Тамара спрашивает, оставить ли чайник, и Вера просит ещё одну чашку. Никто не ведёт себя так, будто признание немедленно вернуло обычный день. Но люди перестают ждать следующего вопроса, чтобы решить, можно ли им встать."
 if background_slot != "BG81_shared"
@@ -16397,15 +16570,15 @@ if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "f2610081820d886b"
-show vera vera_bg219_gallery_final_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "c581cf31aeac5388"
+show vera vera_bg219_gallery_final_beat_v01l_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 vera: "Следом приходит сообщение Веры: «К пейзажам принимаем советы. Окончательное решение оставляем за собой»."
 if background_slot != "BG219_shared"
 set background_slot = "BG219_shared"
 bg BG219_shared
 end
-set last_pose = "1c8e6395075b0afe"
-show ilya ilya_bg219_gallery_final_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "663a4f4009618e68"
+show ilya ilya_bg219_gallery_final_beat_v01l_happy pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Я отвечаю: «В этот раз привезу чай. Блокнот всё равно возьму»."
 "Не всякое пустое место нужно немедленно заполнить. Иногда сначала стоит решить, кто будет выбирать."
 set last_pose = ""
@@ -16558,22 +16731,22 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "c350c3c2400da102"
-show nikita nikita_bg89_public_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "c74a08d1db483608"
+show nikita nikita_bg89_public_beat_t04_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Для нас разница получилась небольшая."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "42c54344617bcbac"
-show sofya sofya_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "7c11433bab5f6816"
+show sofya sofya_bg89_public_beat_t04_s04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Прошу исправить сообщение о случившемся и сохранить мои документы без приписанного им смысла."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "054df42cfef40283"
-show tamara tamara_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "016e77fdce361bf1"
+show tamara tamara_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "И сказать прямо, что я не прятала хозяйственный сундук с картиной. Там, где его проверяли, люди это слышали."
 if background_slot != "BG91_arkady_group500"
 set background_slot = "BG91_arkady_group500"
@@ -16615,8 +16788,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "59d2c21c740ec2a7"
-show nikita nikita_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "bbd415fb3c616f2c"
+show nikita nikita_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Мне завтра звонить или лучше подождать?"
 if background_slot != "BG91_arkady_group500"
 set background_slot = "BG91_arkady_group500"
@@ -16629,8 +16802,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "59d2c21c740ec2a7"
-show nikita nikita_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "bbd415fb3c616f2c"
+show nikita nikita_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Я спрашивал не разрешения. Хотел понять, сможем ли нормально разговаривать."
 if background_slot != "BG91_arkady_group500"
 set background_slot = "BG91_arkady_group500"
@@ -16644,8 +16817,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "42c54344617bcbac"
-show sofya sofya_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a4d0b677f14859c5"
+show sofya sofya_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Я оставлю рекомендации по сохранности. Работать дальше сегодня не стоит. Нам всем нужно перестать принимать решения в той же комнате, где только что спорили."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -16737,8 +16910,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "42c54344617bcbac"
-show sofya sofya_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a4d0b677f14859c5"
+show sofya sofya_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Ни спор, ни скрытый визит сами по себе не показывают снятие портрета."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -16824,8 +16997,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "ea1fd206f1daf8a3"
-show nikita nikita_bg89_public_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "7b0b8ac1aafe89fe"
+show nikita nikita_bg89_public_beat_t04_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Потому что у меня долг?"
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -16838,8 +17011,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "c350c3c2400da102"
-show nikita nikita_bg89_public_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "c74a08d1db483608"
+show nikita nikita_bg89_public_beat_t04_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Ты назвал моё имя. А где между этим и снятой картиной действие, которое я совершил?"
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -16852,8 +17025,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "c350c3c2400da102"
-show nikita nikita_bg89_public_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "c74a08d1db483608"
+show nikita nikita_bg89_public_beat_t04_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Для версии — может быть. Но ты сейчас назвал виновного. Открой переписку полностью, если ещё не открыл. Покупатель спрашивал про «Берег». Разрешения продавать у меня не было. Я собирался просить дядю, а не распоряжаться его вещами."
 if background_slot != "BG91_arkady_group500"
 set background_slot = "BG91_arkady_group500"
@@ -16866,15 +17039,15 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "5be94a33df14590a"
-show nikita nikita_bg89_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0f5b72b67aef541b"
+show nikita nikita_bg89_public_beat_t04_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Сейчас я не хочу. Хочу, чтобы меня перестали объяснять суммой долга."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "42c54344617bcbac"
-show sofya sofya_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "7c11433bab5f6816"
+show sofya sofya_bg89_public_beat_t04_s04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Умение снять раму и наличие ключа не доказывают ночного использования. Этого не подтверждает ни один осмотр."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -16887,15 +17060,15 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "59d2c21c740ec2a7"
-show nikita nikita_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "bbd415fb3c616f2c"
+show nikita nikita_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Именно. Я передам сообщения сотруднику сам. Без твоего пересказа того, что я «наверняка хотел»."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "59d2c21c740ec2a7"
-show nikita nikita_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "bbd415fb3c616f2c"
+show nikita nikita_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Я завтра позвоню покупателю при ком угодно. Отправлю переписку целиком. Только не проси меня ещё раз рассказать всё тебе так, будто мы снова начинаем с доверия."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -16908,8 +17081,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "5be94a33df14590a"
-show nikita nikita_bg89_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0f5b72b67aef541b"
+show nikita nikita_bg89_public_beat_t04_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Хорошо."
 "Он долго не может попасть молнией сумки в начало застёжки. Я делаю движение, чтобы помочь, и останавливаюсь. Никита замечает, но ничего не говорит. Этого короткого молчания мне запомнится больше, чем всех громких возражений за столом."
 set last_pose = ""
@@ -16946,8 +17119,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "be4e4d668ba25eff"
-show sofya sofya_bg89_public_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "6db0f565485e3722"
+show sofya sofya_bg89_public_beat_t04_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Вы утверждаете, что я перенесла портрет?"
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -16960,8 +17133,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "1d9cf41b128975ab"
-show sofya sofya_bg89_public_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "42712bee0e006805"
+show sofya sofya_bg89_public_beat_t04_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Да. Я готовила расчёт. Это была рабочая подготовка. По ней нельзя установить, кто снял раму."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -16974,8 +17147,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "42c54344617bcbac"
-show sofya sofya_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a4d0b677f14859c5"
+show sofya sofya_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Условия возможного вывоза. Вот полный ответ мастерской: без согласия владельца работы не начинать. Если вы его уже читали, вы знаете контекст. Если не читали — обвинение тем более преждевременно."
 if background_slot != "BG91_arkady_group500"
 set background_slot = "BG91_arkady_group500"
@@ -16988,8 +17161,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "1822de219f743d9f"
-show sofya sofya_bg89_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "683d28d5eb1d2646"
+show sofya sofya_bg89_public_beat_t04_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Тогда это и должно быть в записи. А не история, в которой профессиональная подготовка сама доказывает проступок."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -17002,15 +17175,15 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "42c54344617bcbac"
-show sofya sofya_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a4d0b677f14859c5"
+show sofya sofya_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Спасибо, что произнесли это вслух. Хотя лучше было до обвинения."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "42c54344617bcbac"
-show sofya sofya_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a4d0b677f14859c5"
+show sofya sofya_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Рекомендации по состоянию картины я всё равно оставлю. Они не должны зависеть от того, хочу ли я после этого разговора снова приехать."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -17023,8 +17196,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "1822de219f743d9f"
-show sofya sofya_bg89_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "683d28d5eb1d2646"
+show sofya sofya_bg89_public_beat_t04_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Это для вещи и её владельца. Пожалуйста, не считайте это согласием с тем, как вы вели проверку."
 "Она сверяет листы перед тем, как убрать их в папку. Движения те же, что утром, когда я впервые увидел рабочую фотографию. Теперь я могу точно назвать назначение каждого листа и всё равно не могу исправить вывод, который сделал вопреки этому знанию."
 set last_pose = ""
@@ -17042,22 +17215,22 @@ if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "a04d61fc99cbfbb0"
-show sofya sofya_bg30_pair_sofya_i01_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751a2ed4903483e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s03l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "И, пожалуйста, не называйте происходившее нашим совместным расследованием. Мы не согласовывали этот вывод."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "6659abbb4e1a0d45"
-show ilya ilya_bg30_pair_sofya_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "0622bd479f88df60"
+show ilya ilya_bg30_pair_sofya_i01_beat_s03l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 ilya: "Я принимаю. Извините за необоснованное обвинение."
 if background_slot != "BG30_shared"
 set background_slot = "BG30_shared"
 bg BG30_shared
 end
-set last_pose = "9dbd5d10a8810187"
-show sofya sofya_bg30_pair_sofya_i01_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "751bad7b65dfe8e8"
+show sofya sofya_bg30_pair_sofya_i01_beat_s05l_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Извинение услышала. Сотрудничество от этого не восстанавливается автоматически."
 set last_pose = ""
 hide all
@@ -17076,8 +17249,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "41e3aa668976dd36"
-show tamara tamara_bg89_public_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ea369c70943dc27f"
+show tamara tamara_bg89_public_beat_t04_surprised pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Я убрала портрет?"
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -17090,8 +17263,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "02c12b03cb513d79"
-show tamara tamara_bg89_public_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "9fc166c185628e61"
+show tamara tamara_bg89_public_beat_t04_angry pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Я здесь работаю. Если перевести мои обязанности на язык подозрения, так можно перечислять до вечера. Где вы видели, чтобы я несла раму?"
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -17104,8 +17277,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "d73bce08ef6b2786"
-show tamara tamara_bg89_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "b05bbce611a66c7a"
+show tamara tamara_bg89_public_beat_t04_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Про лоскут я сказала сама. Боялась, что лишилась важной вещи по невнимательности. Теперь выходит, что сказала — значит, прячу, не сказала — тоже прячу."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -17132,15 +17305,15 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "054df42cfef40283"
-show tamara tamara_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "016e77fdce361bf1"
+show tamara tamara_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Тогда скажите сотруднику ровно это. Без «но она ведь могла» в конце."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "054df42cfef40283"
-show tamara tamara_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "016e77fdce361bf1"
+show tamara tamara_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Лампу я ещё упакую обратно. Сейчас важнее, чтобы все подписанные листы лежали отдельно. Потом скажут, что у меня опять что-то перемешалось."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -17153,8 +17326,8 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "054df42cfef40283"
-show tamara tamara_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "016e77fdce361bf1"
+show tamara tamara_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Не надо. Вы можете помочь иначе: когда будут спрашивать, не делайте вид, что я сама во всём запуталась."
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -17193,8 +17366,8 @@ if background_slot != "BG225_tamara_waist"
 set background_slot = "BG225_tamara_waist"
 bg BG225_tamara_waist
 end
-set last_pose = "097c2ed9a8d9488a"
-show tamara tamara_bg225_single_reverse_bg13_t04_sad pos=center focusx=0.5745537 focusy=0.5536663 scale=3.7647059
+set last_pose = "1ba2db06b3e41b31"
+show tamara tamara_bg225_single_reverse_bg13_t04_sad pos=center focusx=0.5745567 focusy=0.5553882 scale=3.7647059
 tamara: "Лучше в следующий раз сначала спросите, что человек видел. Не что он должен оправдать."
 "Без Тамары дом не рушится. Просто все замечают, сколько привычного держалось на человеке, которого было удобнее не замечать до появления подозрений."
 set last_pose = ""
@@ -17208,8 +17381,8 @@ end
 if last_pose == "142b34f7102e073f"
 show arkady arkady_bg97_office_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "4f8dd9e95f160978"
-show tamara tamara_bg89_breakfast_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "3072af4bf8b62e0a"
+show ilya ilya_bg81_public_beat_i04pocket_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if last_pose == "5dc33ef383e11863"
 show ilya i04_normal_waist_cool_day_table_wr pos=center focusx=0.500000 focusy=0.732748 scale=0.529025
@@ -17220,8 +17393,8 @@ end
 if last_pose == "6ab7a2b528061893"
 show ilya ilya_bg81_solo_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
-if last_pose == "db97794647c1e90f"
-show ilya ilya_bg81_public_sad pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+if last_pose == "e7d38297872fd461"
+show tamara tamara_bg89_breakfast_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 end
 if private_accusation
 set last_pose = ""
@@ -17946,29 +18119,29 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "42c54344617bcbac"
-show sofya sofya_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a4d0b677f14859c5"
+show sofya sofya_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Документы я приложу в исходном виде."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "59d2c21c740ec2a7"
-show nikita nikita_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "ab33f3dbb1f90744"
+show nikita nikita_bg89_public_beat_t04_s04l_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Свой лист тоже оставлю. Если нужно будет уточнить — пусть спросят меня."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "054df42cfef40283"
-show tamara tamara_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "016e77fdce361bf1"
+show tamara tamara_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Я буду дома. Расскажу, что действительно видела."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "59d2c21c740ec2a7"
-show nikita nikita_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "bbd415fb3c616f2c"
+show nikita nikita_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 nikita: "Ты не боишься, что потом скажут: целый день смотрел и ничего не решил?"
 if background_slot != "BG81_shared"
 set background_slot = "BG81_shared"
@@ -17981,15 +18154,15 @@ if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "054df42cfef40283"
-show tamara tamara_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "016e77fdce361bf1"
+show tamara tamara_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 tamara: "Пусть спрашивают про то, что сделали, а не про то, насколько уверенно говорили."
 if background_slot != "BG89_shared"
 set background_slot = "BG89_shared"
 bg BG89_shared
 end
-set last_pose = "42c54344617bcbac"
-show sofya sofya_bg89_public_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
+set last_pose = "a4d0b677f14859c5"
+show sofya sofya_bg89_public_beat_t04_normal pos=center focusx=0.5000000 focusy=0.5898235 scale=1.2294118
 sofya: "Тогда подпишем, какие документы я передаю. Так будет проще вернуться к ним, если понадобится."
 "Мы несколько минут спокойно сверяем листы. Никто не ждёт от этой работы немедленной разгадки. Чашку больше не приходится отодвигать перед каждым новым вопросом. Впервые за день мне не нужно делать вид, что следующая строка обязательно закончит историю."
 set last_pose = ""

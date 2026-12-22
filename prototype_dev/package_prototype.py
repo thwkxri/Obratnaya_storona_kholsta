@@ -27,13 +27,8 @@ release=json.loads((DEV/'upstream/vn-vertical-engine-update/release-manifest.jso
 verified=[]
 for path,metadata in release['files'].items():
     data=(GAME/path).read_bytes()
-    if path=='index.html':
-        # The only local extension to the upstream page is our scene stylesheet.
-        link=b'  <link rel="stylesheet" href="scene-light.css" />\n</head>'
-        assert data.count(link)==1 and (GAME/'scene-light.css').stat().st_size>0
-        data=data.replace(link,b'</head>')
     assert hashlib.sha256(data).hexdigest()==metadata['sha256'],path
-    if path!='index.html':verified.append(path)
+    verified.append(path)
 archive=ROOT/'Obratnaya_storona_kholsta_prototype_v1.zip'
 temporary=archive.with_suffix(f'.{os.getpid()}.tmp')
 with zipfile.ZipFile(temporary,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=1) as z:
@@ -45,6 +40,6 @@ with zipfile.ZipFile(temporary) as z:
 temporary.replace(archive)
 with archive.open('rb') as file:
     digest=hashlib.file_digest(file,'sha256').hexdigest()
-report={'archive':archive.name,'size_bytes':archive.stat().st_size,'sha256':digest,'unchanged_system_files':verified,'index_extension':'scene-light.css','character_pngs':len({row['destination'] for row in manifest['characters'] if row.get('runtime',True)}),'scene_ready_pngs':104,'background_pngs':len(background_files)}
+report={'archive':archive.name,'size_bytes':archive.stat().st_size,'sha256':digest,'unchanged_system_files':verified,'character_pngs':len({row['destination'] for row in manifest['characters'] if row.get('runtime',True)}),'scene_ready_pngs':104,'background_pngs':len(background_files)}
 (DEV/'package_manifest.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf8')
 print(json.dumps({k:v for k,v in report.items() if k!='unchanged_system_files'}))
