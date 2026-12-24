@@ -6,10 +6,6 @@
   <a href="https://github.com/thwkxri/Obratnaya_storona_kholsta/releases/latest/download/Obratnaya_storona_kholsta.zip"><strong>Скачать игру</strong></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/thwkxri/Obratnaya_storona_kholsta/releases/download/final-2026-12-22/Obratnaya_storona_kholsta_presentation.pptx"><strong>Скачать презентацию (.pptx)</strong></a>
-</p>
-
 ## О чём игра
 
 Илья приезжает в усадьбу дождливым вечером. В галерее ему показывают портрет женщины у окна. Ночью он слышит шаги и щелчок двери, а утром на месте портрета остаётся светлый прямоугольник. Крепления целы, остальные картины на месте. На подъездную дорогу упало дерево, и пока её расчищают, хозяин просит Илью разобраться, куда делась картина.
